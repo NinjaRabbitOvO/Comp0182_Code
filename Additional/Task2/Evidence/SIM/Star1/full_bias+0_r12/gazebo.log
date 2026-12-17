@@ -1,0 +1,68 @@
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-11-15-03-06-000504-c3a0749dedd0-28
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [31]
+[INFO] [spawn_entity.py-2]: process started with pid [33]
+[INFO] [robot_state_publisher-3]: process started with pid [35]
+[INFO] [spawn_entity.py-4]: process started with pid [37]
+[INFO] [robot_state_publisher-5]: process started with pid [39]
+[robot_state_publisher-5] [INFO] [1797001386.348228511] [tb_lab8_b.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-5] [INFO] [1797001386.348362196] [tb_lab8_b.robot_state_publisher]: got segment base_link
+[robot_state_publisher-5] [INFO] [1797001386.348372398] [tb_lab8_b.robot_state_publisher]: got segment base_scan
+[robot_state_publisher-5] [INFO] [1797001386.348376707] [tb_lab8_b.robot_state_publisher]: got segment camera_link
+[robot_state_publisher-5] [INFO] [1797001386.348380599] [tb_lab8_b.robot_state_publisher]: got segment camera_optical_frame
+[robot_state_publisher-5] [INFO] [1797001386.348384555] [tb_lab8_b.robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-5] [INFO] [1797001386.348388078] [tb_lab8_b.robot_state_publisher]: got segment imu_link
+[robot_state_publisher-5] [INFO] [1797001386.348391718] [tb_lab8_b.robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-5] [INFO] [1797001386.348395325] [tb_lab8_b.robot_state_publisher]: got segment wheel_right_link
+[robot_state_publisher-3] [INFO] [1797001386.350539468] [tb_lab8_a.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-3] [INFO] [1797001386.350642292] [tb_lab8_a.robot_state_publisher]: got segment base_link
+[robot_state_publisher-3] [INFO] [1797001386.350650201] [tb_lab8_a.robot_state_publisher]: got segment base_scan
+[robot_state_publisher-3] [INFO] [1797001386.350652689] [tb_lab8_a.robot_state_publisher]: got segment camera_link
+[robot_state_publisher-3] [INFO] [1797001386.350654985] [tb_lab8_a.robot_state_publisher]: got segment camera_optical_frame
+[robot_state_publisher-3] [INFO] [1797001386.350657502] [tb_lab8_a.robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-3] [INFO] [1797001386.350659754] [tb_lab8_a.robot_state_publisher]: got segment imu_link
+[robot_state_publisher-3] [INFO] [1797001386.350662114] [tb_lab8_a.robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-3] [INFO] [1797001386.350664595] [tb_lab8_a.robot_state_publisher]: got segment wheel_right_link
+[spawn_entity.py-4] [INFO] [1797001386.597444450] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-4] [INFO] [1797001386.597716792] [spawn_entity]: Loading entity XML from file /tmp/tb_lab8_b__l4h11m9/model.sdf
+[spawn_entity.py-4] [INFO] [1797001386.598297923] [spawn_entity]: Waiting for service /spawn_entity, timeout = 180
+[spawn_entity.py-4] [INFO] [1797001386.598559548] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-2] [INFO] [1797001386.601200738] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-2] [INFO] [1797001386.601684162] [spawn_entity]: Loading entity XML from file /tmp/tb_lab8_a_491v7jhg/model.sdf
+[spawn_entity.py-2] [INFO] [1797001386.602535389] [spawn_entity]: Waiting for service /spawn_entity, timeout = 180
+[spawn_entity.py-2] [INFO] [1797001386.602839868] [spawn_entity]: Waiting for service /spawn_entity
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+[gzserver-1] ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+[gzserver-1] ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[gzserver-1] ALSA lib conf.c:5705:(snd_config_expand) Evaluate error: No such file or directory
+[gzserver-1] ALSA lib pcm.c:2664:(snd_pcm_open_noupdate) Unknown PCM default
+[gzserver-1] AL lib: (EE) ALCplaybackAlsa_open: Could not open playback device 'default': No such file or directory
+[spawn_entity.py-4] [INFO] [1797001386.851693526] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-2] [INFO] [1797001386.856620817] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1797001387.075755286] [tb_lab8_b.turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-4] [INFO] [1797001387.140715199] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [tb_lab8_b]
+[gzserver-1] [INFO] [1797001387.252619703] [tb_lab8_b.turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1797001387.252679865] [tb_lab8_b.turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1797001387.253505753] [tb_lab8_b.turtlebot3_diff_drive]: Subscribed to [/tb_lab8_b/cmd_vel]
+[gzserver-1] [INFO] [1797001387.254932842] [tb_lab8_b.turtlebot3_diff_drive]: Advertise odometry on [/tb_lab8_b/odom]
+[gzserver-1] [INFO] [1797001387.256760817] [tb_lab8_b.turtlebot3_diff_drive]: Publishing odom transforms between [tb_lab8_b/odom] and [tb_lab8_b/base_footprint]
+[gzserver-1] [INFO] [1797001387.264567647] [tb_lab8_b.turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1797001387.264613827] [tb_lab8_b.turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[INFO] [spawn_entity.py-4]: process has finished cleanly [pid 37]
+[gzserver-1] [INFO] [1797001387.518637953] [tb_lab8_a.turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-2] [INFO] [1797001387.579374151] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [tb_lab8_a]
+[gzserver-1] [INFO] [1797001387.683554719] [tb_lab8_a.turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1797001387.683605267] [tb_lab8_a.turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1797001387.683835040] [tb_lab8_a.turtlebot3_diff_drive]: Subscribed to [/tb_lab8_a/cmd_vel]
+[gzserver-1] [INFO] [1797001387.684104121] [tb_lab8_a.turtlebot3_diff_drive]: Advertise odometry on [/tb_lab8_a/odom]
+[gzserver-1] [INFO] [1797001387.684695066] [tb_lab8_a.turtlebot3_diff_drive]: Publishing odom transforms between [tb_lab8_a/odom] and [tb_lab8_a/base_footprint]
+[gzserver-1] [INFO] [1797001387.689689297] [tb_lab8_a.turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1797001387.689754251] [tb_lab8_a.turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[INFO] [spawn_entity.py-2]: process has finished cleanly [pid 33]

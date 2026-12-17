@@ -1,0 +1,73 @@
+{
+  "case": {
+    "case": 4,
+    "spawn_room": "R2",
+    "spawn_pose": [
+      1.6,
+      2.46,
+      -1.5707963267948966
+    ],
+    "expected": {
+      "R7": {
+        "id": 7,
+        "fruit": "banana",
+        "wall": "S"
+      },
+      "R5": {
+        "id": 23,
+        "fruit": "apple",
+        "wall": "E"
+      },
+      "R6": {
+        "id": 42,
+        "fruit": "strawberry",
+        "wall": "S"
+      }
+    },
+    "target": "strawberry",
+    "target_room": "R6",
+    "domain": 84,
+    "port": 11784
+  },
+  "visits": {
+    "R5": [
+      2.64324,
+      1.54277
+    ],
+    "R3": [
+      2.50167,
+      2.46621
+    ],
+    "R2": [
+      1.56881,
+      2.20455
+    ],
+    "R7": [
+      1.59581,
+      0.514469
+    ],
+    "R8": [
+      2.49989,
+      0.585318
+    ],
+    "R6": [
+      0.73179,
+      0.589727
+    ],
+    "R4": [
+      0.454363,
+      1.80922
+    ],
+    "R1": [
+      0.878503,
+      2.33453
+    ]
+  },
+  "state": "interrupted",
+  "passed": false,
+  "spawn": [
+    1.6,
+    2.46
+  ],
+  "error": "Command '['gz', 'model', '-m', 'tb_112', '-p']' died with <Signals.SIGABRT: 6>."
+}

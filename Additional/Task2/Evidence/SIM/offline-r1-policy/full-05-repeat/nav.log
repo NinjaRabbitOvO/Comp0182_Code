@@ -1,0 +1,263 @@
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-11-14-06-34-889130-69695f445e89-181
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_server-1]: process started with pid [185]
+[INFO] [velocity_smoother-2]: process started with pid [187]
+[INFO] [collision_monitor-3]: process started with pid [189]
+[INFO] [lifecycle_manager-4]: process started with pid [191]
+[INFO] [controller_server-5]: process started with pid [193]
+[INFO] [velocity_smoother-6]: process started with pid [195]
+[INFO] [collision_monitor-7]: process started with pid [197]
+[INFO] [lifecycle_manager-8]: process started with pid [199]
+[lifecycle_manager-4] [INFO] [1796997994.985966579] [tb_lab8_a.swap_lifecycle]: Creating
+[lifecycle_manager-4] [INFO] [1796997994.990334335] [tb_lab8_a.swap_lifecycle]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[velocity_smoother-2] [INFO] [1796997994.992320987] [tb_lab8_a.velocity_smoother]: 
+[velocity_smoother-2] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-2] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1796997994.994870626] [tb_lab8_b.swap_lifecycle]: Creating
+[lifecycle_manager-8] [INFO] [1796997994.998884730] [tb_lab8_b.swap_lifecycle]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-1] [INFO] [1796997994.996147953] [tb_lab8_a.controller_server]: 
+[controller_server-1] 	controller_server lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1796997994.998549086] [tb_lab8_a.controller_server]: Creating controller server
+[collision_monitor-3] [INFO] [1796997994.999529407] [tb_lab8_a.collision_monitor]: 
+[collision_monitor-3] 	collision_monitor lifecycle node launched. 
+[collision_monitor-3] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[velocity_smoother-6] [INFO] [1796997995.000362621] [tb_lab8_b.velocity_smoother]: 
+[velocity_smoother-6] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-6] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-7] [INFO] [1796997995.003102859] [tb_lab8_b.collision_monitor]: 
+[collision_monitor-7] 	collision_monitor lifecycle node launched. 
+[collision_monitor-7] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-5] [INFO] [1796997995.012741335] [tb_lab8_b.controller_server]: 
+[controller_server-5] 	controller_server lifecycle node launched. 
+[controller_server-5] 	Waiting on external lifecycle transitions to activate
+[controller_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1796997995.013675852] [tb_lab8_a.local_costmap.local_costmap]: 
+[controller_server-1] 	local_costmap lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1796997995.014122682] [tb_lab8_a.local_costmap.local_costmap]: Creating Costmap
+[controller_server-5] [INFO] [1796997995.015244746] [tb_lab8_b.controller_server]: Creating controller server
+[controller_server-5] [INFO] [1796997995.033796722] [tb_lab8_b.local_costmap.local_costmap]: 
+[controller_server-5] 	local_costmap lifecycle node launched. 
+[controller_server-5] 	Waiting on external lifecycle transitions to activate
+[controller_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-5] [INFO] [1796997995.034136172] [tb_lab8_b.local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1796997995.156901896] [tb_lab8_b.swap_lifecycle]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1796997995.156987029] [tb_lab8_b.swap_lifecycle]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-5] [INFO] [1796997995.157408369] [tb_lab8_b.controller_server]: Configuring controller interface
+[controller_server-5] [INFO] [1796997995.157831320] [tb_lab8_b.controller_server]: getting goal checker plugins..
+[controller_server-5] [INFO] [1796997995.157987178] [tb_lab8_b.controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-5] [INFO] [1796997995.158070813] [tb_lab8_b.local_costmap.local_costmap]: Configuring
+[controller_server-5] [INFO] [1796997995.165005818] [tb_lab8_b.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[lifecycle_manager-4] [INFO] [1796997995.166984975] [tb_lab8_a.swap_lifecycle]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-4] [INFO] [1796997995.167081475] [tb_lab8_a.swap_lifecycle]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-1] [INFO] [1796997995.167387211] [tb_lab8_a.controller_server]: Configuring controller interface
+[controller_server-1] [INFO] [1796997995.168756555] [tb_lab8_a.controller_server]: getting goal checker plugins..
+[controller_server-1] [INFO] [1796997995.168964577] [tb_lab8_a.controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-1] [INFO] [1796997995.169000416] [tb_lab8_a.local_costmap.local_costmap]: Configuring
+[controller_server-5] [INFO] [1796997995.169267635] [tb_lab8_b.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-5] [INFO] [1796997995.173340332] [tb_lab8_b.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-5] [INFO] [1796997995.173418656] [tb_lab8_b.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-5] [INFO] [1796997995.174903694] [tb_lab8_b.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-1] [INFO] [1796997995.186929671] [tb_lab8_a.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-5] [INFO] [1796997995.187058715] [tb_lab8_b.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-5] [INFO] [1796997995.188229933] [tb_lab8_b.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-5] [INFO] [1796997995.188958607] [tb_lab8_b.controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-5] [INFO] [1796997995.190094604] [tb_lab8_b.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1796997995.190665148] [tb_lab8_a.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-1] [INFO] [1796997995.197170531] [tb_lab8_a.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-1] [INFO] [1796997995.197219120] [tb_lab8_a.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-5] [INFO] [1796997995.198625393] [tb_lab8_b.controller_server]: Controller Server has FollowPath  controllers available.
+[controller_server-1] [INFO] [1796997995.198835101] [tb_lab8_a.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[lifecycle_manager-8] [INFO] [1796997995.211627785] [tb_lab8_b.swap_lifecycle]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-6] [INFO] [1796997995.211971467] [tb_lab8_b.velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-8] [INFO] [1796997995.217315237] [tb_lab8_b.swap_lifecycle]: [34m[1mConfiguring collision_monitor[0m[0m
+[controller_server-1] [INFO] [1796997995.217315601] [tb_lab8_a.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-1] [INFO] [1796997995.218446198] [tb_lab8_a.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[collision_monitor-7] [INFO] [1796997995.218439938] [tb_lab8_b.collision_monitor]: Configuring
+[controller_server-1] [INFO] [1796997995.219002582] [tb_lab8_a.controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-1] [INFO] [1796997995.219464855] [tb_lab8_a.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1796997995.230798246] [tb_lab8_a.controller_server]: Controller Server has FollowPath  controllers available.
+[collision_monitor-7] [INFO] [1796997995.231383613] [collision_monitor]: [Stop]: Creating Polygon
+[collision_monitor-7] [INFO] [1796997995.233325296] [collision_monitor]: [scan]: Creating Scan
+[lifecycle_manager-8] [INFO] [1796997995.244552222] [tb_lab8_b.swap_lifecycle]: [34m[1mActivating controller_server[0m[0m
+[controller_server-5] [INFO] [1796997995.244881211] [tb_lab8_b.controller_server]: Activating
+[controller_server-5] [INFO] [1796997995.244907123] [tb_lab8_b.local_costmap.local_costmap]: Activating
+[controller_server-5] [INFO] [1796997995.244914781] [tb_lab8_b.local_costmap.local_costmap]: Checking transform
+[controller_server-5] [INFO] [1796997995.244931093] [tb_lab8_b.local_costmap.local_costmap]: Timed out waiting for transform from tb_lab8_b/base_footprint to tb_lab8_b/odom to become available, tf error: Invalid frame ID "tb_lab8_b/odom" passed to canTransform argument target_frame - frame does not exist
+[lifecycle_manager-4] [INFO] [1796997995.245654036] [tb_lab8_a.swap_lifecycle]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-2] [INFO] [1796997995.245936179] [tb_lab8_a.velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-4] [INFO] [1796997995.249750213] [tb_lab8_a.swap_lifecycle]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-3] [INFO] [1796997995.250048077] [tb_lab8_a.collision_monitor]: Configuring
+[collision_monitor-3] [INFO] [1796997995.258803039] [collision_monitor]: [Stop]: Creating Polygon
+[collision_monitor-3] [INFO] [1796997995.261634179] [collision_monitor]: [scan]: Creating Scan
+[lifecycle_manager-4] [INFO] [1796997995.266112406] [tb_lab8_a.swap_lifecycle]: [34m[1mActivating controller_server[0m[0m
+[controller_server-1] [INFO] [1796997995.266358927] [tb_lab8_a.controller_server]: Activating
+[controller_server-1] [INFO] [1796997995.266401334] [tb_lab8_a.local_costmap.local_costmap]: Activating
+[controller_server-1] [INFO] [1796997995.266417773] [tb_lab8_a.local_costmap.local_costmap]: Checking transform
+[controller_server-1] [INFO] [1796997995.266551572] [tb_lab8_a.local_costmap.local_costmap]: Timed out waiting for transform from tb_lab8_a/base_footprint to tb_lab8_a/odom to become available, tf error: Invalid frame ID "tb_lab8_a/odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-5] [INFO] [1796997995.745009529] [tb_lab8_b.local_costmap.local_costmap]: Timed out waiting for transform from tb_lab8_b/base_footprint to tb_lab8_b/odom to become available, tf error: Invalid frame ID "tb_lab8_b/odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-1] [INFO] [1796997995.766933748] [tb_lab8_a.local_costmap.local_costmap]: start
+[controller_server-1] [INFO] [1796997995.867819027] [tb_lab8_a.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1796997995.867865757] [tb_lab8_a.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-4] [INFO] [1796997996.072925208] [tb_lab8_a.swap_lifecycle]: Server controller_server connected with bond.
+[lifecycle_manager-4] [INFO] [1796997996.072976077] [tb_lab8_a.swap_lifecycle]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-2] [INFO] [1796997996.073239060] [tb_lab8_a.velocity_smoother]: Activating
+[velocity_smoother-2] [INFO] [1796997996.073276703] [tb_lab8_a.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-4] [INFO] [1796997996.177607038] [tb_lab8_a.swap_lifecycle]: Server velocity_smoother connected with bond.
+[lifecycle_manager-4] [INFO] [1796997996.177697654] [tb_lab8_a.swap_lifecycle]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-3] [INFO] [1796997996.177926065] [tb_lab8_a.collision_monitor]: Activating
+[collision_monitor-3] [INFO] [1796997996.177950780] [tb_lab8_a.collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[controller_server-5] [INFO] [1796997996.245152534] [tb_lab8_b.local_costmap.local_costmap]: start
+[lifecycle_manager-4] [INFO] [1796997996.282914909] [tb_lab8_a.swap_lifecycle]: Server collision_monitor connected with bond.
+[lifecycle_manager-4] [INFO] [1796997996.282956430] [tb_lab8_a.swap_lifecycle]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-4] [INFO] [1796997996.282962717] [tb_lab8_a.swap_lifecycle]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-5] [INFO] [1796997996.346375767] [tb_lab8_b.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-5] [INFO] [1796997996.346421266] [tb_lab8_b.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796997996.451181935] [tb_lab8_b.swap_lifecycle]: Server controller_server connected with bond.
+[lifecycle_manager-8] [INFO] [1796997996.451226914] [tb_lab8_b.swap_lifecycle]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-6] [INFO] [1796997996.451500009] [tb_lab8_b.velocity_smoother]: Activating
+[velocity_smoother-6] [INFO] [1796997996.451550747] [tb_lab8_b.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796997996.555875988] [tb_lab8_b.swap_lifecycle]: Server velocity_smoother connected with bond.
+[lifecycle_manager-8] [INFO] [1796997996.555920905] [tb_lab8_b.swap_lifecycle]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-7] [INFO] [1796997996.556158844] [tb_lab8_b.collision_monitor]: Activating
+[collision_monitor-7] [INFO] [1796997996.556182979] [tb_lab8_b.collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796997996.660813558] [tb_lab8_b.swap_lifecycle]: Server collision_monitor connected with bond.
+[lifecycle_manager-8] [INFO] [1796997996.660867395] [tb_lab8_b.swap_lifecycle]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1796997996.660875256] [tb_lab8_b.swap_lifecycle]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-1] [INFO] [1796998002.881991832] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998012.232384615] [tb_lab8_a.controller_server]: Reached the goal!
+[controller_server-5] [INFO] [1796998012.696276428] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998014.596466475] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998014.596551617] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998015.034201955] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998019.434374718] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998019.434422234] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998019.895567431] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998024.395700316] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998024.395749663] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998024.847593230] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998029.697917962] [tb_lab8_a.controller_server]: Reached the goal!
+[controller_server-5] [INFO] [1796998030.233933231] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998035.184090379] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998035.184146383] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998035.674576184] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998044.724772471] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998044.724822459] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998045.179045677] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998052.929184014] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998052.929235742] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998053.375431096] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998058.025582488] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998058.025633739] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998058.477311851] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998068.527659777] [tb_lab8_b.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796998069.031483100] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998073.781640574] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998073.781683294] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998074.249633531] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998079.149929976] [tb_lab8_b.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796998079.638346726] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998084.438582663] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998084.438634029] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998084.890346410] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998089.990712398] [tb_lab8_b.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796998090.533497577] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998094.983691046] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998094.983734248] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998095.440510403] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998100.140664508] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998100.140717055] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998100.629512133] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998105.429694865] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998105.429756805] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998105.912923108] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998110.613157694] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998110.613215181] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998111.089468847] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998115.489635956] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998115.489688037] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998115.954602918] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998120.304733115] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998120.304775667] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998120.769524909] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998125.319742850] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998125.319828814] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998125.807714384] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998130.607884321] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998130.607965064] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998131.083402102] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998135.833542364] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998135.833587028] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998136.311062781] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998140.761356502] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998140.761451529] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998141.214039393] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998150.614353370] [tb_lab8_a.controller_server]: Reached the goal!
+[controller_server-5] [INFO] [1796998151.091522428] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998155.841683770] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998155.841728160] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998156.326128203] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998161.126426249] [tb_lab8_b.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796998161.657412330] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796998163.607693327] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998163.657692556] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998163.707719534] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998163.757737908] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998164.107705343] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998164.157690873] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998164.207699877] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998164.257687116] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998166.307642808] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998166.357693352] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998166.407689769] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998166.457690704] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1796998166.957698719] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1796998172.307575729] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998172.307630785] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998172.786002129] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998177.186141147] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998177.186202380] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998177.674415923] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998186.224588919] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998186.224644287] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998186.690231710] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998191.440367065] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998191.440421947] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998191.880550377] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998196.880769912] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998196.880818733] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998197.320785393] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998201.920950046] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998201.921017911] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998202.380595266] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998207.080760506] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998207.080808774] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998207.546583990] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998212.146720500] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998212.146773792] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998212.585735073] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998217.235882144] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998217.235938723] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998217.680554280] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998222.130692406] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998222.130746140] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998222.626574659] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998227.176739820] [tb_lab8_b.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-5] [INFO] [1796998227.176794085] [tb_lab8_b.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796998227.681449301] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998232.581605058] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998232.581650270] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998233.074317922] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998237.824696019] [tb_lab8_b.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796998238.325475506] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796998241.075736446] [tb_lab8_a.controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-1] [INFO] [1796998241.075788507] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-5] [INFO] [1796998241.511735831] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796998250.762058394] [tb_lab8_b.controller_server]: Reached the goal!

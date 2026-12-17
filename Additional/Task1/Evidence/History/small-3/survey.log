@@ -1,0 +1,53 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33msurvey-rooms[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: .env)
+  ROS_DOMAIN_ID: [33m112[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796860428.659821798] [tb_112.room_survey]: Opposite wall faces have insufficient measured span
+[INFO] [1796860428.674337792] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796860428.689288840] [tb_112.room_survey]: Nav2 goal (-1.45, 1.33)
+[INFO] [1796860458.581089508] [tb_112.room_survey]: LiDAR scale x=0.821 y=0.821, wall fit=0.88, L-wall support=1.00, orientation margin=0.229
+[INFO] [1796860458.594668972] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796860458.608455080] [tb_112.room_survey]: Nav2 goal (-4.00, 0.08)
+[INFO] [1796860493.945407295] [tb_112.room_survey]: LiDAR scale x=0.822 y=0.822, wall fit=0.85, L-wall support=1.00, orientation margin=0.211
+[INFO] [1796860493.993406439] [tb_112.room_survey]: Scanning R1
+[INFO] [1796860494.009613401] [tb_112.room_survey]: Nav2 goal (-3.45, 0.48)
+[INFO] [1796860529.410932797] [tb_112.room_survey]: R1: sweep complete, banana
+[INFO] [1796860529.454871380] [tb_112.room_survey]: Leaving R1 via the common aisle
+[INFO] [1796860529.469663508] [tb_112.room_survey]: Nav2 goal (-2.25, 0.13)
+[INFO] [1796860546.657352574] [tb_112.room_survey]: LiDAR scale x=0.823 y=0.822, wall fit=0.84, L-wall support=1.00, orientation margin=0.204
+[INFO] [1796860546.703631880] [tb_112.room_survey]: Scanning R4
+[INFO] [1796860546.715951737] [tb_112.room_survey]: Nav2 goal (-2.40, -0.87)
+[INFO] [1796860582.346032210] [tb_112.room_survey]: R4: sweep complete, no sign confirmed
+[INFO] [1796860582.392810163] [tb_112.room_survey]: Leaving R4 via the common aisle
+[INFO] [1796860582.408802059] [tb_112.room_survey]: Nav2 goal (-2.25, 0.13)
+[WARN] [1796860588.676624233] [tb_112.room_survey]: Navigation goal did not succeed
+[INFO] [1796860588.704734337] [tb_112.room_survey]: LiDAR scale x=0.823 y=0.822, wall fit=0.84, L-wall support=1.00, orientation margin=0.221
+[INFO] [1796860588.749077149] [tb_112.room_survey]: Scanning R6
+[INFO] [1796860588.764663213] [tb_112.room_survey]: Nav2 goal (-0.65, -1.17)
+[WARN] [1796860589.379028082] [tb_112.room_survey]: Navigation goal did not succeed
+[INFO] [1796860589.402891957] [tb_112.room_survey]: LiDAR scale x=0.822 y=0.822, wall fit=0.84, L-wall support=1.00, orientation margin=0.239
+[INFO] [1796860589.450997959] [tb_112.room_survey]: Scanning R2
+[INFO] [1796860589.465719787] [tb_112.room_survey]: Nav2 goal (-2.55, 1.63)
+[WARN] [1796860590.780161834] [tb_112.room_survey]: Navigation goal did not succeed
+Traceback (most recent call last):
+  File "/tmp/lab/scripts/survey_rooms.py", line 508, in <module>
+    rclpy.try_shutdown()
+  File "/tmp/lab/scripts/survey_rooms.py", line 491, in main
+    # Let KeyboardInterrupt reach the cancellation path while DDS is still alive.
+  File "/tmp/lab/scripts/survey_rooms.py", line 422, in run
+    choices.append((np.linalg.norm(goal-pos)+.7*len(failed[name]),name,goal))
+  File "/tmp/lab/scripts/survey_rooms.py", line 258, in inspect_room
+    if not self.move(dest):
+  File "/tmp/lab/scripts/survey_rooms.py", line 237, in move
+    raise RuntimeError("Three navigation attempts failed; check Nav2 start cell and clearance")
+RuntimeError: Three navigation attempts failed; check Nav2 start cell and clearance
+make: *** [Makefile:178: survey-rooms] Error 1

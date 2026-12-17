@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/out/policy/sim_executor.py", line 165, in <module>
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 119, in run_plan
+    self.aligner.align()
+  File "/out/policy/align_entry.py", line 152, in align
+    self.motion(heading)
+  File "/out/policy/align_entry.py", line 139, in motion
+    node.tick(enable=True)
+  File "/tmp/test/stack/run_once.py", line 118, in tick
+    if np.linalg.norm(np.array([x,y])-a-u*line)>.046: raise RuntimeError(n+" beyond route tolerance")
+RuntimeError: tb_lab8_a beyond route tolerance

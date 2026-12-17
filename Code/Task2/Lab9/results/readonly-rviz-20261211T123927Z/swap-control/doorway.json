@@ -1,0 +1,60 @@
+{
+  "total_frames": 101,
+  "paired_frames": 101,
+  "minimum_slice_width_p05_p50_p95_m": [
+    0.44382415263186004,
+    0.44932784564933625,
+    0.454099982597851
+  ],
+  "side_limits_m": [
+    0.6926462056102546,
+    1.1346897181023312
+  ],
+  "scan_height_only": true,
+  "method": "Per frame: nearest opposing returns in each of two overlapping-jamb y bands; take narrower paired width. Use one-sided repeated edge percentiles for route comparison.",
+  "fit_y_bands_m": [
+    [
+      2.0,
+      2.065
+    ],
+    [
+      2.095,
+      2.155
+    ]
+  ],
+  "limitations": "Repeated scans from one stationary viewpoint; span and percentiles do not include calibration, pose, wall-height or robot dimensional uncertainty. Vehicle sizes are the shared course model, not measurements of either physical unit.",
+  "raw_survey_sha256": "aa53f611cfd3bf97126ec70d746b41da2e5125daf00bd47cb38d5569c0cc5376",
+  "scan_to_snapshot_translation_m": [
+    0.0029525010431941112,
+    -0.0015951333655235267
+  ],
+  "axis_lane_x_m": 0.9173448590511656,
+  "body_model_width_m": 0.26,
+  "padded_width_m": 0.3,
+  "route_comparison": {
+    "old": {
+      "body_model": {
+        "left_m": 0.07764841839567893,
+        "right_m": 0.06675259192913363,
+        "any_yaw_m": 0.025841954993828575
+      },
+      "nav2_padded": {
+        "left_m": 0.055658091292110135,
+        "right_m": 0.044762264825564835,
+        "any_yaw_m": -0.0024423162536333087
+      }
+    },
+    "new": {
+      "body_model": {
+        "left_m": 0.08571372476472688,
+        "right_m": 0.08247303924701627,
+        "any_yaw_m": 0.03349709594266326
+      },
+      "nav2_padded": {
+        "left_m": 0.06496421402562702,
+        "right_m": 0.0617235285079164,
+        "any_yaw_m": 0.0052128246952013735
+      }
+    }
+  }
+}

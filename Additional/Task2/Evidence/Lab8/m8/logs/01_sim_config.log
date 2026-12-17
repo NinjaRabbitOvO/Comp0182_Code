@@ -1,0 +1,58 @@
+=================================================================
+M8 SIMULATION CONFIGURATION GENERATOR
+Version: 1.0
+=================================================================
+
+===== INPUT VALIDATION =====
+Robots: 2
+Grid: 18 x 18
+Resolution: 0.5 m
+SOC: 22
+Makespan: 12
+Input validation: PASS
+
+===== ROBOT CONFIGURATION =====
+
+Robot A
+  Name: tb_lab8_a
+  Start: [-3.0, -1.2]
+  Goal: [-0.5, 1.3]
+  Yaw (rad): 1.570796327
+  Yaw (deg): 90.000
+  Moves: 10
+  Waits: 2
+
+Robot B
+  Name: tb_lab8_b
+  Start: [-0.5, 1.3]
+  Goal: [-3.0, -1.2]
+  Yaw (rad): -1.570796327
+  Yaw (deg): -90.000
+  Moves: 10
+  Waits: 0
+
+===== ENDPOINT SAFETY =====
+Required separation: 0.424264069 m
+Initial separation: 3.535533906 m
+Final separation: 3.535533906 m
+Endpoint safety: PASS
+
+===== YAML VALIDATION =====
+/home/msc_iot/group36_ws/Lab8/config/extension_robots.yaml
+YAML read-back: PASS
+
+===== OUTPUT FILE CHECK =====
+PASS: config/extension_robots.yaml | 251 bytes
+PASS: results/m8/01_world_schedule.json | 7088 bytes
+PASS: results/m8/01_world_schedule.csv | 960 bytes
+PASS: results/m8/verification/01_sim_config_summary.json | 1260 bytes
+
+===== FINAL VALIDATION =====
+Robots: 2
+Timeline rows: 26
+Total moves: 20
+Total waits: 2
+SOC: 22
+Makespan: 12
+
+M8 SIMULATION CONFIGURATION: PASS

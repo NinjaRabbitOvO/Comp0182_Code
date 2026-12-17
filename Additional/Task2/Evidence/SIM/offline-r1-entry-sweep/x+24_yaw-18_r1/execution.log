@@ -1,0 +1,13 @@
+release 35 A
+Traceback (most recent call last):
+  File "/out/policy/sim_executor.py", line 148, in <module>
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 111, in run_plan
+    self.tick(enable=True)
+  File "/tmp/test/stack/run_once.py", line 105, in tick
+    sep=self.sample()
+  File "/out/policy/sim_executor.py", line 44, in sample
+    check_door_pose(x,y,h,DOOR["axis_lane_x_m"],DOOR["side_limits_m"],self.clears[k][1])
+  File "/out/policy/door_policy.py", line 75, in check_door_pose
+    raise ValueError("R1 pose or clearance guard")
+ValueError: R1 pose or clearance guard

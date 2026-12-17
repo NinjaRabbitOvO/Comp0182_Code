@@ -1,0 +1,84 @@
+[INFO] [1796314371.164733945] [m8_ros_feedback_interface]: Read-only ROS feedback interface created
+[INFO] [1796314371.164988166] [m8_ros_feedback_interface]: Robot movement commands enabled: NO
+=================================================================
+M8.2.2a ROS FEEDBACK INTERFACE
+=================================================================
+Version: 1.0.0
+Target samples: 100
+Target rate: 10.0 Hz
+Movement commands enabled: NO
+
+===== WAITING FOR ROS FEEDBACK =====
+Robot A feedback: AVAILABLE
+Robot B feedback: AVAILABLE
+Simulation clock: AVAILABLE
+
+===== SAMPLING =====
+Sample 001/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=True | Safe=True
+Sample 010/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=True | Safe=True
+Sample 020/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=True | Safe=True
+Sample 030/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=False | Safe=True
+Sample 040/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=False | Safe=True
+Sample 050/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=True | Safe=True
+Sample 060/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=False | Safe=True
+Sample 070/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=True | Safe=True
+Sample 080/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=False | Safe=True
+Sample 090/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=True | Safe=True
+Sample 100/100 | A=(-3.000, -1.200) | B=(-0.500, 1.300) | Separation=3.5355 m | Fresh=True | Safe=True
+
+===== FEEDBACK SUMMARY =====
+{
+    "version": "1.0.0",
+    "samples": 100,
+    "target_samples": 100,
+    "missing_samples": 0,
+    "fresh_samples": 62,
+    "safe_samples": 100,
+    "stationary_samples": 100,
+    "target_rate_hz": 10.0,
+    "actual_rate_hz": 9.720826062578467,
+    "sampling_duration_s": 10.184319662000007,
+    "required_separation_m": 0.4242640687119285,
+    "minimum_separation_m": 3.5355469917747686,
+    "minimum_safety_margin_m": 3.11128292306284,
+    "robots": {
+        "A": {
+            "mean_x_m": -2.99999999944247,
+            "mean_y_m": -1.2000092872153478,
+            "max_position_error_m": 9.317482825312032e-06,
+            "max_yaw_error_deg": 0.006903599548277334,
+            "max_linear_speed_mps": 7.194865711971844e-08,
+            "max_angular_speed_radps": 1.1906597249569016e-07,
+            "max_tf_age_s": 0.03000000000020009,
+            "max_odom_age_s": 0.03000000000020009
+        },
+        "B": {
+            "mean_x_m": -0.5000000005570198,
+            "mean_y_m": 1.3000092809166939,
+            "max_position_error_m": 9.311244055791821e-06,
+            "max_yaw_error_deg": 0.006899045435574412,
+            "max_linear_speed_mps": 7.299959723697277e-08,
+            "max_angular_speed_radps": 1.2634896694743655e-07,
+            "max_tf_age_s": 0.03300000000012915,
+            "max_odom_age_s": 0.03300000000012915
+        }
+    },
+    "checks": {
+        "sample_count": true,
+        "missing_feedback": true,
+        "feedback_freshness": false,
+        "stationary_robots": true,
+        "position_accuracy": true,
+        "yaw_accuracy": true,
+        "separation_safety": true,
+        "simulation_clock_progress": false
+    },
+    "movement_commands_sent": 0,
+    "result": "FAIL"
+}
+
+===== OUTPUT FILES =====
+results/m8/verification/06_ros_feedback_samples.csv
+results/m8/verification/06_ros_feedback_summary.json
+
+M8.2.2a ROS FEEDBACK INTERFACE: FAIL

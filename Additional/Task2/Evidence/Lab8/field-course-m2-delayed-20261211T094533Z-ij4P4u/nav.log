@@ -1,0 +1,377 @@
+[36m==>[0m Lab 8: Multi-agent path planning
+[36m==>[0m Command: [33mnav[0m
+
+Configuration: /tmp/course/.env
+Simulation robots: config/field_swap_r8_r1.yaml
+Map: /tmp/course/maps/field-320x300/field.yaml
+
+[36mROS variables:[0m
+  ROS_DOMAIN_ID: [33m116[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mfalse[0m (source: .env)
+  CAMERA: [33mfalse[0m (source: .env)
+  DEMO: [33mconcurrent[0m (source: Makefile default)
+
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-11-09-46-00-560571-247ad1c1d3c5-1037
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [planner_service.py-1]: process started with pid [1053]
+[INFO] [controller_server-2]: process started with pid [1055]
+[INFO] [planner_server-3]: process started with pid [1057]
+[INFO] [behavior_server-4]: process started with pid [1059]
+[INFO] [velocity_smoother-5]: process started with pid [1061]
+[INFO] [collision_monitor-6]: process started with pid [1063]
+[INFO] [bt_navigator-7]: process started with pid [1065]
+[INFO] [waypoint_follower-8]: process started with pid [1067]
+[INFO] [lifecycle_manager-9]: process started with pid [1069]
+[INFO] [planner_service.py-10]: process started with pid [1071]
+[INFO] [controller_server-11]: process started with pid [1073]
+[INFO] [planner_server-12]: process started with pid [1075]
+[INFO] [behavior_server-13]: process started with pid [1089]
+[INFO] [velocity_smoother-14]: process started with pid [1098]
+[INFO] [collision_monitor-15]: process started with pid [1106]
+[INFO] [bt_navigator-16]: process started with pid [1111]
+[INFO] [waypoint_follower-17]: process started with pid [1118]
+[INFO] [lifecycle_manager-18]: process started with pid [1248]
+[controller_server-2] [INFO] [1796982361.029533318] [tb_lab8_a.controller_server]: 
+[controller_server-2] 	controller_server lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1796982361.043189616] [tb_lab8_a.controller_server]: Creating controller server
+[planner_server-3] [INFO] [1796982361.042629970] [tb_lab8_a.planner_server]: 
+[planner_server-3] 	planner_server lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1796982361.043706344] [tb_lab8_a.planner_server]: Creating
+[velocity_smoother-5] [INFO] [1796982361.028636148] [tb_lab8_a.velocity_smoother]: 
+[velocity_smoother-5] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-5] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-6] [INFO] [1796982361.030763583] [tb_lab8_a.collision_monitor]: 
+[collision_monitor-6] 	collision_monitor lifecycle node launched. 
+[collision_monitor-6] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-11] [INFO] [1796982361.029498151] [tb_lab8_b.controller_server]: 
+[controller_server-11] 	controller_server lifecycle node launched. 
+[controller_server-11] 	Waiting on external lifecycle transitions to activate
+[controller_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-11] [INFO] [1796982361.043941310] [tb_lab8_b.controller_server]: Creating controller server
+[lifecycle_manager-9] [INFO] [1796982361.045185985] [tb_lab8_a.lifecycle_manager_navigation]: Creating
+[lifecycle_manager-9] [INFO] [1796982361.047716425] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[behavior_server-4] [INFO] [1796982361.051951479] [tb_lab8_a.behavior_server]: 
+[behavior_server-4] 	behavior_server lifecycle node launched. 
+[behavior_server-4] 	Waiting on external lifecycle transitions to activate
+[behavior_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-15] [INFO] [1796982361.056564060] [tb_lab8_b.collision_monitor]: 
+[collision_monitor-15] 	collision_monitor lifecycle node launched. 
+[collision_monitor-15] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1796982361.056890527] [tb_lab8_a.global_costmap.global_costmap]: 
+[planner_server-3] 	global_costmap lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1796982361.060545460] [tb_lab8_a.global_costmap.global_costmap]: Creating Costmap
+[waypoint_follower-8] [INFO] [1796982361.061030739] [tb_lab8_a.waypoint_follower]: 
+[waypoint_follower-8] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-8] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-8] [INFO] [1796982361.062583038] [tb_lab8_a.waypoint_follower]: Creating
+[waypoint_follower-17] [INFO] [1796982361.061626001] [tb_lab8_b.waypoint_follower]: 
+[waypoint_follower-17] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-17] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-17] [INFO] [1796982361.062670588] [tb_lab8_b.waypoint_follower]: Creating
+[velocity_smoother-14] [INFO] [1796982361.063182210] [tb_lab8_b.velocity_smoother]: 
+[velocity_smoother-14] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-14] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-12] [INFO] [1796982361.065558830] [tb_lab8_b.planner_server]: 
+[planner_server-12] 	planner_server lifecycle node launched. 
+[planner_server-12] 	Waiting on external lifecycle transitions to activate
+[planner_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-12] [INFO] [1796982361.066770435] [tb_lab8_b.planner_server]: Creating
+[bt_navigator-7] [INFO] [1796982361.081610325] [tb_lab8_a.bt_navigator]: 
+[bt_navigator-7] 	bt_navigator lifecycle node launched. 
+[bt_navigator-7] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-7] [INFO] [1796982361.081764605] [tb_lab8_a.bt_navigator]: Creating
+[behavior_server-13] [INFO] [1796982361.085908843] [tb_lab8_b.behavior_server]: 
+[behavior_server-13] 	behavior_server lifecycle node launched. 
+[behavior_server-13] 	Waiting on external lifecycle transitions to activate
+[behavior_server-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-16] [INFO] [1796982361.090428019] [tb_lab8_b.bt_navigator]: 
+[bt_navigator-16] 	bt_navigator lifecycle node launched. 
+[bt_navigator-16] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-16] [INFO] [1796982361.090523457] [tb_lab8_b.bt_navigator]: Creating
+[planner_server-12] [INFO] [1796982361.095020951] [tb_lab8_b.global_costmap.global_costmap]: 
+[planner_server-12] 	global_costmap lifecycle node launched. 
+[planner_server-12] 	Waiting on external lifecycle transitions to activate
+[planner_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-12] [INFO] [1796982361.095429178] [tb_lab8_b.global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-18] [INFO] [1796982361.097861706] [tb_lab8_b.lifecycle_manager_navigation]: Creating
+[controller_server-2] [INFO] [1796982361.103313846] [tb_lab8_a.local_costmap.local_costmap]: 
+[controller_server-2] 	local_costmap lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1796982361.103710864] [tb_lab8_a.local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-18] [INFO] [1796982361.104284374] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-11] [INFO] [1796982361.127144912] [tb_lab8_b.local_costmap.local_costmap]: 
+[controller_server-11] 	local_costmap lifecycle node launched. 
+[controller_server-11] 	Waiting on external lifecycle transitions to activate
+[controller_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-11] [INFO] [1796982361.127607200] [tb_lab8_b.local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-9] [INFO] [1796982361.302680390] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-9] [INFO] [1796982361.302724831] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-2] [INFO] [1796982361.303414703] [tb_lab8_a.controller_server]: Configuring controller interface
+[controller_server-2] [INFO] [1796982361.305440195] [tb_lab8_a.controller_server]: getting goal checker plugins..
+[controller_server-2] [INFO] [1796982361.305610854] [tb_lab8_a.controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-2] [INFO] [1796982361.305650963] [tb_lab8_a.local_costmap.local_costmap]: Configuring
+[lifecycle_manager-18] [INFO] [1796982361.304449851] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-18] [INFO] [1796982361.304481685] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-11] [INFO] [1796982361.305642599] [tb_lab8_b.controller_server]: Configuring controller interface
+[controller_server-11] [INFO] [1796982361.307500622] [tb_lab8_b.controller_server]: getting goal checker plugins..
+[controller_server-11] [INFO] [1796982361.308869693] [tb_lab8_b.controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-11] [INFO] [1796982361.308934340] [tb_lab8_b.local_costmap.local_costmap]: Configuring
+[controller_server-11] [INFO] [1796982361.329634081] [tb_lab8_b.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-11] [INFO] [1796982361.332671363] [tb_lab8_b.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-2] [INFO] [1796982361.332699853] [tb_lab8_a.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-2] [INFO] [1796982361.336300686] [tb_lab8_a.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-11] [INFO] [1796982361.340364810] [tb_lab8_b.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-11] [INFO] [1796982361.340411393] [tb_lab8_b.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-2] [INFO] [1796982361.342154640] [tb_lab8_a.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-2] [INFO] [1796982361.342181171] [tb_lab8_a.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-11] [INFO] [1796982361.344122105] [tb_lab8_b.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-2] [INFO] [1796982361.345375919] [tb_lab8_a.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-11] [INFO] [1796982361.362440808] [tb_lab8_b.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-2] [INFO] [1796982361.362515989] [tb_lab8_a.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-11] [INFO] [1796982361.364223513] [tb_lab8_b.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-2] [INFO] [1796982361.364254518] [tb_lab8_a.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-11] [INFO] [1796982361.365067751] [tb_lab8_b.controller_server]: Created goal checker : field_final_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-2] [INFO] [1796982361.365386931] [tb_lab8_a.controller_server]: Created goal checker : field_final_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-11] [INFO] [1796982361.366552404] [tb_lab8_b.controller_server]: Controller Server has goal_checker field_final_goal_checker  goal checkers available.
+[controller_server-2] [INFO] [1796982361.367110086] [tb_lab8_a.controller_server]: Controller Server has goal_checker field_final_goal_checker  goal checkers available.
+[controller_server-11] [INFO] [1796982361.367690464] [tb_lab8_b.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1796982361.367715975] [tb_lab8_a.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1796982361.375086357] [tb_lab8_a.controller_server]: Controller Server has FollowPath  controllers available.
+[controller_server-11] [INFO] [1796982361.381573646] [tb_lab8_b.controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-9] [INFO] [1796982361.387283934] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-3] [INFO] [1796982361.387789312] [tb_lab8_a.planner_server]: Configuring
+[planner_server-3] [INFO] [1796982361.387815805] [tb_lab8_a.global_costmap.global_costmap]: Configuring
+[lifecycle_manager-18] [INFO] [1796982361.393210321] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-12] [INFO] [1796982361.393535542] [tb_lab8_b.planner_server]: Configuring
+[planner_server-12] [INFO] [1796982361.393576817] [tb_lab8_b.global_costmap.global_costmap]: Configuring
+[planner_server-3] [INFO] [1796982361.399157108] [tb_lab8_a.global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-3] [INFO] [1796982361.403420153] [tb_lab8_a.global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-12] [INFO] [1796982361.403849137] [tb_lab8_b.global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-3] [INFO] [1796982361.405775376] [tb_lab8_a.global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-3] [INFO] [1796982361.405812964] [tb_lab8_a.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-3] [INFO] [1796982361.407437653] [tb_lab8_a.global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-12] [INFO] [1796982361.407575066] [tb_lab8_b.global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-12] [INFO] [1796982361.409277887] [tb_lab8_b.global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-12] [INFO] [1796982361.409306512] [tb_lab8_b.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-12] [INFO] [1796982361.410710669] [tb_lab8_b.global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-3] [INFO] [1796982361.412134839] [tb_lab8_a.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-3] [INFO] [1796982361.412165275] [tb_lab8_a.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-3] [INFO] [1796982361.413062156] [tb_lab8_a.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-12] [INFO] [1796982361.417103219] [tb_lab8_b.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-12] [INFO] [1796982361.417143716] [tb_lab8_b.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-12] [INFO] [1796982361.418745748] [tb_lab8_b.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-12] [INFO] [1796982361.435388370] [tb_lab8_b.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 140 X 132 at 0.025000 m/pix
+[planner_server-12] [INFO] [1796982361.435734754] [tb_lab8_b.planner_server]: Created global planner plugin Student of type planner/StudentPlanner
+[planner_server-12] [WARN] [1796982361.436161666] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[planner_server-3] [INFO] [1796982361.440279234] [tb_lab8_a.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 140 X 132 at 0.025000 m/pix
+[planner_server-3] [INFO] [1796982361.441267643] [tb_lab8_a.planner_server]: Created global planner plugin Student of type planner/StudentPlanner
+[planner_server-3] [WARN] [1796982361.442079035] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[planner_server-12] [INFO] [1796982361.455235661] [tb_lab8_b.planner_server]: Planner Server has Student  planners available.
+[planner_server-3] [INFO] [1796982361.461189387] [tb_lab8_a.planner_server]: Planner Server has Student  planners available.
+[lifecycle_manager-18] [INFO] [1796982361.472841160] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-13] [INFO] [1796982361.473338292] [tb_lab8_b.behavior_server]: Configuring
+[lifecycle_manager-9] [INFO] [1796982361.478885250] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-4] [INFO] [1796982361.479164071] [tb_lab8_a.behavior_server]: Configuring
+[behavior_server-13] [INFO] [1796982361.488188033] [tb_lab8_b.behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-13] [INFO] [1796982361.489889997] [tb_lab8_b.behavior_server]: Configuring spin
+[behavior_server-4] [INFO] [1796982361.492338428] [tb_lab8_a.behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-4] [INFO] [1796982361.492942631] [tb_lab8_a.behavior_server]: Configuring spin
+[behavior_server-13] [INFO] [1796982361.499843159] [tb_lab8_b.behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-13] [INFO] [1796982361.501636543] [tb_lab8_b.behavior_server]: Configuring backup
+[behavior_server-4] [INFO] [1796982361.503307678] [tb_lab8_a.behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-4] [INFO] [1796982361.503883380] [tb_lab8_a.behavior_server]: Configuring backup
+[behavior_server-13] [INFO] [1796982361.510841642] [tb_lab8_b.behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-13] [INFO] [1796982361.512525782] [tb_lab8_b.behavior_server]: Configuring wait
+[behavior_server-4] [INFO] [1796982361.513153876] [tb_lab8_a.behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-4] [INFO] [1796982361.513684052] [tb_lab8_a.behavior_server]: Configuring wait
+[lifecycle_manager-18] [INFO] [1796982361.520253358] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-14] [INFO] [1796982361.520714351] [tb_lab8_b.velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-9] [INFO] [1796982361.522790733] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-5] [INFO] [1796982361.523883532] [tb_lab8_a.velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-18] [INFO] [1796982361.527891609] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-15] [INFO] [1796982361.528304593] [tb_lab8_b.collision_monitor]: Configuring
+[lifecycle_manager-9] [INFO] [1796982361.530067541] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-6] [INFO] [1796982361.530399022] [tb_lab8_a.collision_monitor]: Configuring
+[collision_monitor-15] [INFO] [1796982361.539126435] [collision_monitor]: [Stop]: Creating Polygon
+[collision_monitor-15] [INFO] [1796982361.542790912] [collision_monitor]: [scan]: Creating Scan
+[collision_monitor-6] [INFO] [1796982361.543460768] [collision_monitor]: [Stop]: Creating Polygon
+[collision_monitor-6] [INFO] [1796982361.547981978] [collision_monitor]: [scan]: Creating Scan
+[lifecycle_manager-18] [INFO] [1796982361.547984520] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-16] [INFO] [1796982361.548287139] [tb_lab8_b.bt_navigator]: Configuring
+[lifecycle_manager-9] [INFO] [1796982361.553058084] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1796982361.553400179] [tb_lab8_a.bt_navigator]: Configuring
+[lifecycle_manager-9] [INFO] [1796982361.681944282] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-8] [INFO] [1796982361.682217071] [tb_lab8_a.waypoint_follower]: Configuring
+[lifecycle_manager-18] [INFO] [1796982361.682277315] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-17] [INFO] [1796982361.682529682] [tb_lab8_b.waypoint_follower]: Configuring
+[waypoint_follower-8] [INFO] [1796982361.698720549] [tb_lab8_a.waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[waypoint_follower-17] [INFO] [1796982361.698720522] [tb_lab8_b.waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[waypoint_follower-8] [INFO] [1796982361.699398841] [tb_lab8_a.waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[waypoint_follower-17] [INFO] [1796982361.699411340] [tb_lab8_b.waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[lifecycle_manager-18] [INFO] [1796982361.699975151] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[lifecycle_manager-9] [INFO] [1796982361.700150537] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-11] [INFO] [1796982361.700257641] [tb_lab8_b.controller_server]: Activating
+[controller_server-11] [INFO] [1796982361.700297885] [tb_lab8_b.local_costmap.local_costmap]: Activating
+[controller_server-11] [INFO] [1796982361.700312786] [tb_lab8_b.local_costmap.local_costmap]: Checking transform
+[controller_server-11] [INFO] [1796982361.700494128] [tb_lab8_b.local_costmap.local_costmap]: start
+[controller_server-2] [INFO] [1796982361.700327870] [tb_lab8_a.controller_server]: Activating
+[controller_server-2] [INFO] [1796982361.700351123] [tb_lab8_a.local_costmap.local_costmap]: Activating
+[controller_server-2] [INFO] [1796982361.700357472] [tb_lab8_a.local_costmap.local_costmap]: Checking transform
+[controller_server-2] [INFO] [1796982361.700373745] [tb_lab8_a.local_costmap.local_costmap]: Timed out waiting for transform from tb_lab8_a/base_footprint to tb_lab8_a/odom to become available, tf error: Could not find a connection between 'tb_lab8_a/odom' and 'tb_lab8_a/base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[controller_server-11] [INFO] [1796982361.801918444] [tb_lab8_b.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-11] [INFO] [1796982361.801968502] [tb_lab8_b.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796982361.908334540] [tb_lab8_b.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796982361.908397565] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-12] [INFO] [1796982361.908790484] [tb_lab8_b.planner_server]: Activating
+[planner_server-12] [INFO] [1796982361.908824202] [tb_lab8_b.global_costmap.global_costmap]: Activating
+[planner_server-12] [INFO] [1796982361.908833192] [tb_lab8_b.global_costmap.global_costmap]: Checking transform
+[planner_server-12] [INFO] [1796982361.908854183] [tb_lab8_b.global_costmap.global_costmap]: Timed out waiting for transform from tb_lab8_b/base_footprint to map to become available, tf error: Could not find a connection between 'map' and 'tb_lab8_b/base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[controller_server-2] [INFO] [1796982362.200694058] [tb_lab8_a.local_costmap.local_costmap]: start
+[controller_server-2] [INFO] [1796982362.302097402] [tb_lab8_a.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1796982362.302153873] [tb_lab8_a.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[planner_server-12] [INFO] [1796982362.409004252] [tb_lab8_b.global_costmap.global_costmap]: Timed out waiting for transform from tb_lab8_b/base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 3.857000 but the earliest data is at time 3.955000, when looking up transform from frame [tb_lab8_b/base_footprint] to frame [map]
+[lifecycle_manager-9] [INFO] [1796982362.409762590] [tb_lab8_a.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-9] [INFO] [1796982362.409795863] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-3] [INFO] [1796982362.410258333] [tb_lab8_a.planner_server]: Activating
+[planner_server-3] [INFO] [1796982362.410287223] [tb_lab8_a.global_costmap.global_costmap]: Activating
+[planner_server-3] [INFO] [1796982362.410294602] [tb_lab8_a.global_costmap.global_costmap]: Checking transform
+[planner_server-3] [INFO] [1796982362.410328666] [tb_lab8_a.global_costmap.global_costmap]: Timed out waiting for transform from tb_lab8_a/base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 3.862000 but the earliest data is at time 3.955000, when looking up transform from frame [tb_lab8_a/base_footprint] to frame [map]
+[planner_server-12] [INFO] [1796982362.909069772] [tb_lab8_b.global_costmap.global_costmap]: start
+[planner_server-3] [INFO] [1796982362.910635541] [tb_lab8_a.global_costmap.global_costmap]: start
+[planner_server-12] [INFO] [1796982363.411808107] [tb_lab8_b.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[planner_server-3] [INFO] [1796982363.413318537] [tb_lab8_a.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1796982363.517840009] [tb_lab8_a.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-9] [INFO] [1796982363.517885271] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[lifecycle_manager-18] [INFO] [1796982363.517844481] [tb_lab8_b.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796982363.517884880] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-4] [INFO] [1796982363.518210853] [tb_lab8_a.behavior_server]: Activating
+[behavior_server-4] [INFO] [1796982363.518230635] [tb_lab8_a.behavior_server]: Activating spin
+[behavior_server-4] [INFO] [1796982363.518238377] [tb_lab8_a.behavior_server]: Activating backup
+[behavior_server-4] [INFO] [1796982363.518243794] [tb_lab8_a.behavior_server]: Activating wait
+[behavior_server-4] [INFO] [1796982363.518251401] [tb_lab8_a.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[behavior_server-13] [INFO] [1796982363.518311182] [tb_lab8_b.behavior_server]: Activating
+[behavior_server-13] [INFO] [1796982363.518340950] [tb_lab8_b.behavior_server]: Activating spin
+[behavior_server-13] [INFO] [1796982363.518353192] [tb_lab8_b.behavior_server]: Activating backup
+[behavior_server-13] [INFO] [1796982363.518362963] [tb_lab8_b.behavior_server]: Activating wait
+[behavior_server-13] [INFO] [1796982363.518375696] [tb_lab8_b.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1796982363.622446810] [tb_lab8_a.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-9] [INFO] [1796982363.622490881] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-5] [INFO] [1796982363.622815683] [tb_lab8_a.velocity_smoother]: Activating
+[velocity_smoother-5] [INFO] [1796982363.622859458] [tb_lab8_a.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796982363.623474349] [tb_lab8_b.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796982363.623498322] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-14] [INFO] [1796982363.623960035] [tb_lab8_b.velocity_smoother]: Activating
+[velocity_smoother-14] [INFO] [1796982363.623999212] [tb_lab8_b.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1796982363.728236923] [tb_lab8_a.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-9] [INFO] [1796982363.728283210] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-6] [INFO] [1796982363.728683616] [tb_lab8_a.collision_monitor]: Activating
+[collision_monitor-6] [INFO] [1796982363.728714959] [tb_lab8_a.collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796982363.729706922] [tb_lab8_b.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-18] [INFO] [1796982363.729733676] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-15] [INFO] [1796982363.730275734] [tb_lab8_b.collision_monitor]: Activating
+[collision_monitor-15] [INFO] [1796982363.730299984] [tb_lab8_b.collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1796982363.834881978] [tb_lab8_a.lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-9] [INFO] [1796982363.834932542] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1796982363.835357158] [tb_lab8_a.bt_navigator]: Activating
+[lifecycle_manager-18] [INFO] [1796982363.836120932] [tb_lab8_b.lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-18] [INFO] [1796982363.836148032] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-16] [INFO] [1796982363.836727269] [tb_lab8_b.bt_navigator]: Activating
+[bt_navigator-16] [INFO] [1796982363.918869509] [tb_lab8_b.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[bt_navigator-7] [INFO] [1796982363.919589963] [tb_lab8_a.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796982364.026073242] [tb_lab8_b.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-18] [INFO] [1796982364.026117731] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-17] [INFO] [1796982364.026438332] [tb_lab8_b.waypoint_follower]: Activating
+[waypoint_follower-17] [INFO] [1796982364.026470340] [tb_lab8_b.waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1796982364.026723222] [tb_lab8_a.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-9] [INFO] [1796982364.026756184] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-8] [INFO] [1796982364.027200085] [tb_lab8_a.waypoint_follower]: Activating
+[waypoint_follower-8] [INFO] [1796982364.027226065] [tb_lab8_a.waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796982364.134411185] [tb_lab8_b.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-18] [INFO] [1796982364.134452511] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-18] [INFO] [1796982364.134459372] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[lifecycle_manager-9] [INFO] [1796982364.135320868] [tb_lab8_a.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-9] [INFO] [1796982364.135346006] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-9] [INFO] [1796982364.135351461] [tb_lab8_a.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-2] [INFO] [1796982378.216856166] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1796982395.817346578] [tb_lab8_a.controller_server]: Reached the goal!
+[controller_server-2] [INFO] [1796982396.743076144] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1796982437.693485665] [tb_lab8_a.controller_server]: Reached the goal!
+[controller_server-11] [INFO] [1796982438.586921709] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-11] [INFO] [1796982459.637238973] [tb_lab8_b.controller_server]: Reached the goal!
+[controller_server-11] [INFO] [1796982465.579919547] [tb_lab8_b.controller_server]: Received a goal, begin computing control effort.
+[controller_server-11] [INFO] [1796982509.630261855] [tb_lab8_b.controller_server]: Reached the goal!
+[controller_server-2] [INFO] [1796982510.521954596] [tb_lab8_a.controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [WARN] [1796982528.522224766] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982528.572254671] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982528.922204028] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982528.972258755] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982529.022273047] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982534.122216090] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982534.172253736] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982534.922176003] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982534.972240527] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982536.572250383] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982536.622252605] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982536.672196447] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982537.372231345] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982537.722187470] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982537.772253879] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982537.822271866] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982537.872176069] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982538.122201001] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982538.172266556] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.222222018] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.272179567] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.322207433] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.372321266] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.422256130] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.472248728] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.522259250] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.572298110] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.622234641] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.672242329] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.872320367] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.922252783] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982539.972339026] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982540.022201940] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982540.072236843] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982540.122302864] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982540.172492352] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982540.222252337] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982540.272339387] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982540.922214742] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982540.972421349] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.022249350] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.072226446] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.322187725] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.372197775] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.422200186] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.472285442] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.522277239] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.572215435] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.622300985] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.672244473] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.722240822] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.772249439] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.822225320] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [WARN] [1796982541.872248536] [tb_lab8_a.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-2] [ERROR] [1796982541.872303261] [tb_lab8_a.controller_server]: Controller patience exceeded
+[controller_server-2] [WARN] [1796982541.872376473] [tb_lab8_a.controller_server]: [follow_path] [ActionServer] Aborting handle.
+make: *** [Makefile:109: nav] Terminated

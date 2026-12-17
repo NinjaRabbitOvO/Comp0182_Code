@@ -1,0 +1,30 @@
+[36m==>[0m Lab 8: Multi-agent path planning
+[36m==>[0m Command: [33mrviz[0m
+
+Configuration: /home/msc_iot/lab8-extension.X7bPrDFo/.env
+Simulation robots: config/extension_robots.yaml
+Map: /home/msc_iot/lab8-extension.X7bPrDFo/maps/arena.yaml
+
+[36mROS variables:[0m
+  ROS_DOMAIN_ID: [33m116[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mfalse[0m (source: .env)
+  CAMERA: [33mfalse[0m (source: command line)
+  DEMO: [33mconcurrent[0m (source: Makefile default)
+
+[INFO] [launch]: All log files can be found below /home/msc_iot/.ros/log/2026-12-09-10-38-56-846049-MscIoT-22539
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rviz2-1]: process started with pid [22576]
+[rviz2-1] [INFO] [1796830737.343224842] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1796830737.343276097] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-1] [INFO] [1796830737.357705295] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1796830737.774322112] [rviz2]: Trying to create a map of size 186 x 186 using 1 swatches
+[rviz2-1] [ERROR] [1796830737.794308763] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+[rviz2-1] active samplers with a different type refer to the same texture image unit
+[rviz2-1] [INFO] [1796830748.003156356] [rviz]: Message Filter dropping message: frame 'tb_lab8_a/base_scan' at time 9.165 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [rviz2-1]: sending signal 'SIGINT' to process[rviz2-1]
+[rviz2-1] [INFO] [1796830913.421882142] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-1] [INFO] [1796830913.427312851] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [rviz2-1]: process has finished cleanly [pid 22576]

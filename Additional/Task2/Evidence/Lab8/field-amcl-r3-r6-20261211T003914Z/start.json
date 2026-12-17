@@ -1,0 +1,61 @@
+{
+  "captured_utc": "2026-12-11T00:40:56.363770+00:00",
+  "frame": "map",
+  "map": {
+    "width": 140,
+    "height": 132,
+    "resolution_m": 0.025,
+    "origin": [
+      -0.15,
+      -0.15,
+      0.0
+    ],
+    "matching_cells": 18480,
+    "pgm_sha256": "88eb900e9de889695b06a086ec15ffc53919f44768a6f4622dbd419b0b76e33d",
+    "world_sha256": "6085c37f57c1d15349e2f76ab197234dd9b37d2c9e8691e36a4ea6fc871124a7"
+  },
+  "robots": {
+    "A": {
+      "model": "tb_lab8_a",
+      "map_tf": [
+        2.2749999999992796,
+        2.1250003669357045,
+        -1.5707915803162924
+      ],
+      "tf_stamp_s": 78.897,
+      "tf_age_s": 0.0030000000000001137,
+      "cmd_vel_publishers": 1,
+      "odom_samples": 60,
+      "odom_window_s": [
+        76.925,
+        78.931
+      ],
+      "max_speed_mps": 7.308156197719925e-08,
+      "max_turn_radps": 1.1998859694442593e-07,
+      "max_odom_drift_m": 1.2108289910429013e-08
+    },
+    "B": {
+      "model": "tb_lab8_b",
+      "map_tf": [
+        0.9250000000009415,
+        0.9499996329000142,
+        1.570801076168432
+      ],
+      "tf_stamp_s": 78.927,
+      "tf_age_s": -0.027000000000001023,
+      "cmd_vel_publishers": 1,
+      "odom_samples": 60,
+      "odom_window_s": [
+        76.921,
+        78.927
+      ],
+      "max_speed_mps": 7.280476746092613e-08,
+      "max_turn_radps": 1.1511845827393556e-07,
+      "max_odom_drift_m": 1.2106301473663401e-08
+    }
+  },
+  "start_rooms": {
+    "A": "R3",
+    "B": "R6"
+  }
+}

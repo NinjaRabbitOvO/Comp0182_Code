@@ -1,0 +1,36 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33mmission[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: .env)
+  ROS_DOMAIN_ID: [33m112[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796828457.543277976] [tb_112.lab7_task2]: Waiting for fresh frames on /tb_112/vision/observations
+[INFO] [1796828465.087981459] [tb_112.lab7_task2]: MISSION START: target=banana
+[INFO] [1796828465.093541661] [tb_112.lab7_task2]: VISITING: room_1
+[INFO] [1796828465.114076074] [tb_112.lab7_task2]: NAV GOAL: x=-2.603, y=-0.216, yaw=2.374
+[INFO] [1796828487.700816755] [tb_112.lab7_task2]: NAV2 RESULT: SUCCEEDED
+[INFO] [1796828487.708376365] [tb_112.lab7_task2]: ARRIVAL VERIFIED: x=-2.522, y=-0.250, yaw=2.486; position_error=0.088 m, heading_error=0.112 rad
+[INFO] [1796828487.998473056] [tb_112.lab7_task2]: MARKER: room=room_1, id=23, label=apple, stamp_ns=45247000000
+[INFO] [1796828488.008877475] [tb_112.lab7_task2]: VISITING: room_2
+[INFO] [1796828488.020181322] [tb_112.lab7_task2]: NAV GOAL: x=-1.466, y=0.588, yaw=2.374
+[INFO] [1796828516.627043202] [tb_112.lab7_task2]: NAV2 RESULT: SUCCEEDED
+[INFO] [1796828516.633635293] [tb_112.lab7_task2]: ARRIVAL VERIFIED: x=-1.447, y=0.493, yaw=2.252; position_error=0.097 m, heading_error=0.122 rad
+[INFO] [1796828516.918392793] [tb_112.lab7_task2]: MARKER: room=room_2, id=7, label=banana, stamp_ns=71247000000
+[INFO] [1796828516.926777053] [tb_112.lab7_task2]: VISITING: room_3
+[INFO] [1796828516.934002624] [tb_112.lab7_task2]: NAV GOAL: x=-0.573, y=1.631, yaw=2.374
+[INFO] [1796828550.013497265] [tb_112.lab7_task2]: NAV2 RESULT: SUCCEEDED
+[INFO] [1796828550.020553161] [tb_112.lab7_task2]: ARRIVAL VERIFIED: x=-0.582, y=1.537, yaw=2.257; position_error=0.094 m, heading_error=0.117 rad
+[INFO] [1796828550.366733365] [tb_112.lab7_task2]: MARKER: room=room_3, id=42, label=strawberry, stamp_ns=101381000000
+[INFO] [1796828550.372637745] [tb_112.lab7_task2]: TARGET SELECTED: room_2
+[INFO] [1796828550.378769058] [tb_112.lab7_task2]: NAV GOAL: x=-2.436, y=1.641, yaw=2.374
+[INFO] [1796828582.937488049] [tb_112.lab7_task2]: NAV2 RESULT: SUCCEEDED
+[INFO] [1796828582.944601136] [tb_112.lab7_task2]: ARRIVAL VERIFIED: x=-2.387, y=1.565, yaw=2.226; position_error=0.090 m, heading_error=0.148 rad
+[INFO] [1796828582.950582890] [tb_112.lab7_task2]: PARKING VERIFIED: room_2
+[INFO] [1796828582.954795714] [tb_112.lab7_task2]: PASS: parked in Room 2 for banana

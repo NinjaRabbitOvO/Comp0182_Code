@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/out/policy/sim_executor.py", line 165, in <module>
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 119, in run_plan
+    self.aligner.align()
+  File "/out/policy/align_entry.py", line 164, in align
+    self.motion(heading)
+  File "/out/policy/align_entry.py", line 144, in motion
+    self.localise_at_rest()
+  File "/out/policy/align_entry.py", line 67, in localise_at_rest
+    node.tick()
+  File "/tmp/test/stack/run_once.py", line 105, in tick
+    sep=self.sample()
+  File "/out/policy/sim_executor.py", line 36, in sample
+    sep=super().sample()
+  File "/tmp/test/stack/run_once.py", line 77, in sample
+    if not -.2<age<.55 or now-received>.45: raise RuntimeError("Stale input for "+n)
+RuntimeError: Stale input for tb_lab8_a

@@ -1,0 +1,83 @@
+[36m==>[0m Lab 8: Multi-agent path planning
+[36m==>[0m Command: [33msim[0m
+
+Configuration: /tmp/course/.env
+Simulation robots: config/field_swap_r8_r1.yaml
+Map: /tmp/course/maps/field-320x300/field.yaml
+
+[36mROS variables:[0m
+  ROS_DOMAIN_ID: [33m116[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mfalse[0m (source: command line)
+  CAMERA: [33mfalse[0m (source: command line)
+  DEMO: [33mconcurrent[0m (source: Makefile default)
+
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-11-01-27-41-568282-00eb87fbb456-686
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [702]
+[INFO] [spawn_entity.py-2]: process started with pid [704]
+[INFO] [robot_state_publisher-3]: process started with pid [706]
+[INFO] [spawn_entity.py-4]: process started with pid [708]
+[INFO] [robot_state_publisher-5]: process started with pid [710]
+[robot_state_publisher-5] [INFO] [1796952461.956318462] [tb_lab8_b.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-5] [INFO] [1796952461.956426317] [tb_lab8_b.robot_state_publisher]: got segment base_link
+[robot_state_publisher-5] [INFO] [1796952461.956432432] [tb_lab8_b.robot_state_publisher]: got segment base_scan
+[robot_state_publisher-5] [INFO] [1796952461.956434815] [tb_lab8_b.robot_state_publisher]: got segment camera_link
+[robot_state_publisher-5] [INFO] [1796952461.956437195] [tb_lab8_b.robot_state_publisher]: got segment camera_optical_frame
+[robot_state_publisher-5] [INFO] [1796952461.956439706] [tb_lab8_b.robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-5] [INFO] [1796952461.956441847] [tb_lab8_b.robot_state_publisher]: got segment imu_link
+[robot_state_publisher-5] [INFO] [1796952461.956444038] [tb_lab8_b.robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-5] [INFO] [1796952461.956446154] [tb_lab8_b.robot_state_publisher]: got segment wheel_right_link
+[robot_state_publisher-3] [INFO] [1796952461.956484181] [tb_lab8_a.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-3] [INFO] [1796952461.956563277] [tb_lab8_a.robot_state_publisher]: got segment base_link
+[robot_state_publisher-3] [INFO] [1796952461.956569268] [tb_lab8_a.robot_state_publisher]: got segment base_scan
+[robot_state_publisher-3] [INFO] [1796952461.956571561] [tb_lab8_a.robot_state_publisher]: got segment camera_link
+[robot_state_publisher-3] [INFO] [1796952461.956573866] [tb_lab8_a.robot_state_publisher]: got segment camera_optical_frame
+[robot_state_publisher-3] [INFO] [1796952461.956576323] [tb_lab8_a.robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-3] [INFO] [1796952461.956578563] [tb_lab8_a.robot_state_publisher]: got segment imu_link
+[robot_state_publisher-3] [INFO] [1796952461.956580871] [tb_lab8_a.robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-3] [INFO] [1796952461.956583084] [tb_lab8_a.robot_state_publisher]: got segment wheel_right_link
+[spawn_entity.py-2] [INFO] [1796952462.172309468] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-2] [INFO] [1796952462.172663968] [spawn_entity]: Loading entity XML from file /tmp/tb_lab8_a_jyuqzuzg/model.sdf
+[spawn_entity.py-2] [INFO] [1796952462.173486370] [spawn_entity]: Waiting for service /spawn_entity, timeout = 180
+[spawn_entity.py-2] [INFO] [1796952462.173655864] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-4] [INFO] [1796952462.180183263] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-4] [INFO] [1796952462.180442623] [spawn_entity]: Loading entity XML from file /tmp/tb_lab8_b_c62rpjad/model.sdf
+[spawn_entity.py-4] [INFO] [1796952462.180984424] [spawn_entity]: Waiting for service /spawn_entity, timeout = 180
+[spawn_entity.py-4] [INFO] [1796952462.181240182] [spawn_entity]: Waiting for service /spawn_entity
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+[gzserver-1] ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+[gzserver-1] ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[gzserver-1] ALSA lib conf.c:5705:(snd_config_expand) Evaluate error: No such file or directory
+[gzserver-1] ALSA lib pcm.c:2664:(snd_pcm_open_noupdate) Unknown PCM default
+[gzserver-1] AL lib: (EE) ALCplaybackAlsa_open: Could not open playback device 'default': No such file or directory
+[spawn_entity.py-2] [INFO] [1796952463.428344065] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-4] [INFO] [1796952463.436635256] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1796952463.633520345] [tb_lab8_a.turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-2] [INFO] [1796952463.682246325] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [tb_lab8_a]
+[gzserver-1] [INFO] [1796952463.795900610] [tb_lab8_a.turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1796952463.795956311] [tb_lab8_a.turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1796952463.796990987] [tb_lab8_a.turtlebot3_diff_drive]: Subscribed to [/tb_lab8_a/cmd_vel]
+[gzserver-1] [INFO] [1796952463.798534818] [tb_lab8_a.turtlebot3_diff_drive]: Advertise odometry on [/tb_lab8_a/odom]
+[gzserver-1] [INFO] [1796952463.800527809] [tb_lab8_a.turtlebot3_diff_drive]: Publishing odom transforms between [tb_lab8_a/odom] and [tb_lab8_a/base_footprint]
+[gzserver-1] [INFO] [1796952463.809378050] [tb_lab8_a.turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1796952463.809429153] [tb_lab8_a.turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[INFO] [spawn_entity.py-2]: process has finished cleanly [pid 704]
+[gzserver-1] [INFO] [1796952464.054439719] [tb_lab8_b.turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-4] [INFO] [1796952464.115755270] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [tb_lab8_b]
+[gzserver-1] [INFO] [1796952464.220199906] [tb_lab8_b.turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1796952464.220249897] [tb_lab8_b.turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1796952464.220504562] [tb_lab8_b.turtlebot3_diff_drive]: Subscribed to [/tb_lab8_b/cmd_vel]
+[gzserver-1] [INFO] [1796952464.220788396] [tb_lab8_b.turtlebot3_diff_drive]: Advertise odometry on [/tb_lab8_b/odom]
+[gzserver-1] [INFO] [1796952464.222231595] [tb_lab8_b.turtlebot3_diff_drive]: Publishing odom transforms between [tb_lab8_b/odom] and [tb_lab8_b/base_footprint]
+[gzserver-1] [INFO] [1796952464.227734413] [tb_lab8_b.turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1796952464.227777432] [tb_lab8_b.turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[INFO] [spawn_entity.py-4]: process has finished cleanly [pid 708]

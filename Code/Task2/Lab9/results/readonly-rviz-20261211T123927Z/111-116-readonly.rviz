@@ -1,0 +1,66 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: inspection_layout
+    Background Color: 27; 35; 43
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Diagnostic grid (1 m)
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 18
+      Alpha: 0.28
+      Plane: XY
+    - Class: rviz_default_plugins/LaserScan
+      Name: tb_111 live laser
+      Enabled: true
+      Topic:
+        Value: /inspection/tb_111/scan
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Depth: 5
+        History Policy: Keep Last
+      Color Transformer: FlatColor
+      Color: 38; 222; 255
+      Style: Flat Squares
+      Size (m): 0.047
+      Decay Time: 0
+    - Class: rviz_default_plugins/LaserScan
+      Name: tb_116 live laser
+      Enabled: true
+      Topic:
+        Value: /inspection/tb_116/scan
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Depth: 5
+        History Policy: Keep Last
+      Color Transformer: FlatColor
+      Color: 255; 162; 48
+      Style: Flat Squares
+      Size (m): 0.047
+      Decay Time: 0
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Odometry positions and headings
+      Enabled: true
+      Topic:
+        Value: /inspection/labels_and_poses
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 10
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Independent odometry (display separation only)
+      Angle: 0
+      Scale: 62
+      X: 0
+      Y: 0
+Window Geometry:
+  Width: 1240
+  Height: 760

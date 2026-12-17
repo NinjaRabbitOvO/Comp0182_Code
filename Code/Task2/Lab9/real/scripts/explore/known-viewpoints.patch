@@ -1,0 +1,267 @@
+--- a/explore/src/explore.cpp
++++ b/explore/src/explore.cpp
+@@ -39,15 +39,7 @@
+ #include <explore/explore.h>
+ 
+ #include <thread>
+-
+-inline static bool same_point(const geometry_msgs::msg::Point& one,
+-                              const geometry_msgs::msg::Point& two)
+-{
+-  double dx = one.x - two.x;
+-  double dy = one.y - two.y;
+-  double dist = sqrt(dx * dx + dy * dy);
+-  return dist < 0.01;
+-}
++#include "sim_viewpoint.hpp"
+ 
+ namespace explore
+ {
+@@ -228,81 +220,70 @@
+ 
+ void Explore::makePlan()
+ {
+-  // find frontiers
+-  auto pose = costmap_client_.getRobotPose();
+-  // get frontiers sorted according to cost
+-  auto frontiers = search_.searchFrom(pose.position);
+-  RCLCPP_DEBUG(logger_, "found %lu frontiers", frontiers.size());
+-  for (size_t i = 0; i < frontiers.size(); ++i) {
+-    RCLCPP_DEBUG(logger_, "frontier %zd cost: %f", i, frontiers[i].cost);
+-  }
+-
+-  if (frontiers.empty()) {
+-    RCLCPP_WARN(logger_, "No frontiers found, stopping.");
+-    auto status_msg = explore_lite_msgs::msg::ExploreStatus();
+-    status_msg.status = explore_lite_msgs::msg::ExploreStatus::EXPLORATION_COMPLETE;
+-    status_pub_->publish(status_msg);
++  if (exploring_timer_->is_canceled()) return;
++  geometry_msgs::msg::Point position;
++  try {
++    const auto tf = tf_buffer_.lookupTransform(costmap_client_.getGlobalFrameID(),
++                                               robot_base_frame_, tf2::TimePointZero);
++    if (std::abs((now() - rclcpp::Time(tf.header.stamp, get_clock()->get_clock_type())).seconds()) > 1.0) {
++      RCLCPP_WARN_THROTTLE(logger_, *get_clock(), 5000, "Waiting for fresh map-to-robot TF");
++      return;
++    }
++    position.x = tf.transform.translation.x;
++    position.y = tf.transform.translation.y;
++  } catch (const tf2::TransformException& error) {
++    RCLCPP_WARN_THROTTLE(logger_, *get_clock(), 5000, "%s", error.what());
++    return;
++  }
++  auto& grid = *costmap_client_.getCostmap();
++  unsigned int rx, ry;
++  if (!grid.worldToMap(position.x, position.y, rx, ry) ||
++      grid.getCost(rx, ry) >= 253) {
++    RCLCPP_WARN_THROTTLE(logger_, *get_clock(), 5000, "Waiting for a traversable robot cell");
++    return;
++  }
++  if (goal_active_) {
++    const double remaining = std::hypot(position.x - prev_goal_.x,
++                                        position.y - prev_goal_.y);
++    if (remaining + 0.05 < prev_distance_) {
++      prev_distance_ = remaining;
++      last_progress_ = now();
++    }
++    if ((now() - last_progress_).seconds() > progress_timeout_ && !cancel_pending_) {
++      frontier_blacklist_.push_back(prev_goal_);
++      cancel_pending_ = true;
++      move_base_client_->async_cancel_all_goals();
++    }
++    return;
++  }
++
++  const auto frontiers = search_.searchFrom(position);
++  if (visualize_) visualizeFrontiers(frontiers);
++  SimViewpoint view;
++  if (!selectViewpoint(grid, position, frontiers,
++          [this](const auto& point) { return goalOnBlacklist(point); }, view)) {
++    // Require several fresh planning cycles during initial map growth.
++    if (++empty_plans_ < 4) return;
++    RCLCPP_INFO(logger_, "No unvisited reachable frontier viewpoint remains");
++    auto status = explore_lite_msgs::msg::ExploreStatus();
++    status.status = status.EXPLORATION_COMPLETE;
++    status_pub_->publish(status);
+     stop(true);
+     return;
+   }
+-
+-  // publish frontiers as visualization markers
+-  if (visualize_) {
+-    visualizeFrontiers(frontiers);
+-  }
+-
+-  // find non blacklisted frontier
+-  auto frontier =
+-      std::find_if_not(frontiers.begin(), frontiers.end(),
+-                       [this](const frontier_exploration::Frontier& f) {
+-                         return goalOnBlacklist(f.centroid);
+-                       });
+-  if (frontier == frontiers.end()) {
+-    RCLCPP_WARN(logger_, "All frontiers traversed/tried out, stopping.");
+-    auto status_msg = explore_lite_msgs::msg::ExploreStatus();
+-    status_msg.status = explore_lite_msgs::msg::ExploreStatus::EXPLORATION_COMPLETE;
+-    status_pub_->publish(status_msg);
+-    stop(true);
+-    return;
+-  }
+-  geometry_msgs::msg::Point target_position = frontier->centroid;
+-
+-  // time out if we are not making any progress
+-  bool same_goal = same_point(prev_goal_, target_position);
+-
++  empty_plans_ = 0;
++  const auto target_position = view.position;
+   prev_goal_ = target_position;
+-  if (!same_goal || prev_distance_ > frontier->min_distance) {
+-    // we have different goal or we made some progress
+-    last_progress_ = this->now();
+-    prev_distance_ = frontier->min_distance;
+-  }
+-  // black list if we've made no progress for a long time
+-  if (goal_active_ &&
+-      (this->now() - last_progress_ >
+-       tf2::durationFromSec(progress_timeout_)) &&
+-      !resuming_) {
+-    frontier_blacklist_.push_back(target_position);
+-    RCLCPP_DEBUG(logger_, "Adding current goal to black list");
+-    makePlan();
+-    return;
+-  }
+-
+-  // ensure only first call of makePlan was set resuming to true
+-  if (resuming_) {
+-    resuming_ = false;
+-  }
+-
+-  // we don't need to do anything if we still pursuing the same goal
+-  if (same_goal && goal_active_) {
+-    return;
+-  }
+-
+-  RCLCPP_DEBUG(logger_, "Sending goal to move base nav2");
+-
+-  // send goal to move_base if we have something new to pursue
++  prev_distance_ = std::hypot(position.x - view.position.x, position.y - view.position.y);
++  last_progress_ = now();
++  cancel_pending_ = false;
++  const auto generation = ++goal_generation_;
++  RCLCPP_INFO(logger_, "Frontier viewpoint (%.2f, %.2f), yaw %.2f, cost %u, connected path %d cells",
++              view.position.x, view.position.y, view.yaw, view.cost, view.path_cells);
+   auto goal = nav2_msgs::action::NavigateToPose::Goal();
+   goal.pose.pose.position = target_position;
+-  goal.pose.pose.orientation.w = 1.;
++  goal.pose.pose.orientation.z = std::sin(view.yaw / 2.0);
++  goal.pose.pose.orientation.w = std::cos(view.yaw / 2.0);
+   goal.pose.header.frame_id = costmap_client_.getGlobalFrameID();
+   goal.pose.header.stamp = this->now();
+ 
+@@ -311,9 +292,15 @@
+       nav2_msgs::action::NavigateToPose>::SendGoalOptions();
+ 
+   send_goal_options.goal_response_callback =
+-      [this](const NavigationGoalHandle::SharedPtr& goal_handle) {
++      [this, target_position, generation](const NavigationGoalHandle::SharedPtr& goal_handle) {
++        if (generation != goal_generation_ || cancel_pending_) {
++          if (goal_handle) move_base_client_->async_cancel_goal(goal_handle);
++          if (generation == goal_generation_) goal_active_ = false;
++          return;
++        }
+         if (!goal_handle) {
+           RCLCPP_ERROR(logger_, "Goal was REJECTED by the action server");
++          frontier_blacklist_.push_back(target_position);
+           goal_active_ = false;
+         } else {
+           active_goal_id_ = goal_handle->get_goal_id();
+@@ -324,7 +311,8 @@
+ 
+   send_goal_options.result_callback =
+       [this,
+-       target_position](const NavigationGoalHandle::WrappedResult& result) {
++       target_position, generation](const NavigationGoalHandle::WrappedResult& result) {
++        if (generation != goal_generation_) return;
+         reachedGoal(result, target_position);
+       };
+   move_base_client_->async_send_goal(goal, send_goal_options);
+@@ -383,7 +371,8 @@
+   goal_active_ = false;
+   switch (result.code) {
+     case rclcpp_action::ResultCode::SUCCEEDED:
+-      RCLCPP_DEBUG(logger_, "Goal was successful");
++      RCLCPP_INFO(logger_, "Reached frontier viewpoint (%.2f, %.2f)", frontier_goal.x, frontier_goal.y);
++      frontier_blacklist_.push_back(frontier_goal);
+       last_progress_ = this->now();
+       prev_distance_ = 0;
+       break;
+@@ -436,6 +425,7 @@
+ 
+ void Explore::stop(bool finished_exploring)
+ {
++  ++goal_generation_;
+   RCLCPP_INFO(logger_, "Exploration stopped.");
+ 
+   goal_active_ = false;
+@@ -456,7 +446,7 @@
+ 
+ void Explore::resume()
+ {
+-  resuming_ = true;
++  empty_plans_ = 0;
+   RCLCPP_INFO(logger_, "Exploration resuming.");
+   auto status_msg = explore_lite_msgs::msg::ExploreStatus();
+   status_msg.status = explore_lite_msgs::msg::ExploreStatus::EXPLORATION_IN_PROGRESS;
+--- a/explore/include/explore/explore.h
++++ b/explore/include/explore/explore.h
+@@ -143,8 +143,10 @@
+   bool visualize_;
+   bool return_to_init_;
+   std::string robot_base_frame_;
+-  bool resuming_ = false;
+   bool goal_active_{false};
++  bool cancel_pending_{false};
++  unsigned int empty_plans_{0};
++  unsigned long goal_generation_{0};
+   rclcpp_action::GoalUUID active_goal_id_;
+ };
+ }  // namespace explore
+--- a/explore/src/frontier_search.cpp
++++ b/explore/src/frontier_search.cpp
+@@ -50,15 +50,10 @@
+   // initialize breadth first search
+   std::queue<unsigned int> bfs;
+ 
+-  // find closest clear cell to start search
+-  unsigned int clear, pos = costmap_->getIndex(mx, my);
+-  if (nearestCell(clear, pos, FREE_SPACE, *costmap_)) {
+-    bfs.push(clear);
+-  } else {
+-    bfs.push(pos);
+-    RCLCPP_WARN(logger_, "[FrontierSearch] Could not find nearby clear cell to start search");
+-  }
+-  visited_flag[bfs.front()] = true;
++  const auto pos = costmap_->getIndex(mx, my);
++  if (map_[pos] >= nav2_costmap_2d::INSCRIBED_INFLATED_OBSTACLE) return frontier_list;
++  bfs.push(pos);
++  visited_flag[pos] = true;
+ 
+   while (!bfs.empty()) {
+     unsigned int idx = bfs.front();
+@@ -68,7 +63,7 @@
+     for (unsigned nbr : nhood4(idx, *costmap_)) {
+       // add to queue all free, unvisited cells, use descending search in case
+       // initialized on non-free cell
+-      if (map_[nbr] <= map_[idx] && !visited_flag[nbr]) {
++      if (map_[nbr] < nav2_costmap_2d::INSCRIBED_INFLATED_OBSTACLE && !visited_flag[nbr]) {
+         visited_flag[nbr] = true;
+         bfs.push(nbr);
+         // check if cell is new frontier cell (unvisited, NO_INFORMATION, free
+@@ -110,6 +105,8 @@
+   unsigned int ix, iy;
+   costmap_->indexToCells(initial_cell, ix, iy);
+   costmap_->mapToWorld(ix, iy, output.initial.x, output.initial.y);
++
++  output.centroid = output.initial;
+ 
+   // push initial gridcell onto queue
+   std::queue<unsigned int> bfs;

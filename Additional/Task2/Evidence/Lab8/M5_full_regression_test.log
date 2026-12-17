@@ -1,0 +1,87 @@
+test_already_clear_pair (tests.test_cbs.CBSTests) ... ok
+test_budget_exhaustion_is_not_a_no_solution_result (tests.test_cbs.CBSTests) ... ok
+test_disconnected_root_is_infeasible (tests.test_cbs.CBSTests) ... ok
+test_half_metre_turn_with_point_robots (tests.test_cbs.CBSTests) ... ok
+test_infeasible_child_keeps_its_sibling_and_inherited_rules (tests.test_cbs.CBSTests) ... ok
+test_nearby_safe_pass (tests.test_cbs.CBSTests)
+On one-metre cells both moves can finish in one tick. ... ok
+test_queue_empties_on_last_allowed_expansion (tests.test_cbs.CBSTests) ... ok
+test_replay_uses_the_case_resolution (tests.test_cbs.CBSTests) ... ok
+test_resolves_edge_swap (tests.test_cbs.CBSTests) ... ok
+test_resolves_vertex_conflict (tests.test_cbs.CBSTests) ... ok
+test_robot_at_goal_still_occupies_its_cell (tests.test_cbs.CBSTests) ... ok
+test_swap_in_a_corridor_with_one_passing_bay (tests.test_cbs.CBSTests)
+Either robot can use the middle bay. Minimum total cost is seven. ... ok
+test_three_agents_share_the_schedule (tests.test_cbs.CBSTests) ... ok
+test_turn_needs_clearance_between_ticks (tests.test_cbs.CBSTests)
+On half-metre cells, the following robot must wait one tick. ... ok
+test_only_the_constrained_robot_waits (tests.test_cbs.ReplanTests) ... ok
+test_root_and_child_keep_separate_paths_and_constraints (tests.test_cbs.ReplanTests) ... ok
+test_clearance_at_step_zero_and_touching_boundary (tests.test_conflicts.ConflictTests) ... ok
+test_diagonal_passes_too_close_to_parked_robot (tests.test_conflicts.ConflictTests) ... ok
+test_disjoint_paths (tests.test_conflicts.ConflictTests) ... ok
+test_earlier_edge_precedes_later_vertex (tests.test_conflicts.ConflictTests) ... ok
+test_earliest_vertex_conflict (tests.test_conflicts.ConflictTests) ... ok
+test_edge_swap_and_crossing_moves (tests.test_conflicts.ConflictTests) ... ok
+test_edge_swap_uses_arrival_step_and_first_agent_direction (tests.test_conflicts.ConflictTests) ... ok
+test_parked_goal_is_occupied (tests.test_conflicts.ConflictTests) ... ok
+test_shared_start_is_a_step_zero_conflict (tests.test_conflicts.ConflictTests) ... ok
+test_two_diagonals_cross_between_ticks (tests.test_conflicts.ConflictTests) ... ok
+test_vertex_precedes_edge_at_same_arrival (tests.test_conflicts.ConflictTests) ... ok
+test_vertex_requires_the_same_cell (tests.test_conflicts.ConflictTests) ... ok
+test_close_pass_forbids_the_parked_robots_wait (tests.test_conflicts.SplitTests) ... ok
+test_cross_forbids_each_actual_move (tests.test_conflicts.SplitTests) ... ok
+test_distinct_overlapping_cells_each_get_their_own_rule (tests.test_conflicts.SplitTests) ... ok
+test_edge_split_preserves_each_direction (tests.test_conflicts.SplitTests) ... ok
+test_vertex_split (tests.test_conflicts.SplitTests) ... ok
+test_inflated_and_graded_costs_and_snapshot_copy (tests.test_costmap.CostmapTests) ... ok
+test_invalid_planning_factor_and_incomplete_blocks (tests.test_costmap.CostmapTests) ... ok
+test_lethal_and_unknown_are_clearance_sources (tests.test_costmap.CostmapTests) ... ok
+test_map_boundaries (tests.test_costmap.CostmapTests) ... ok
+test_narrow_passages (tests.test_costmap.CostmapTests) ... ok
+test_planning_factors_preserve_costs_and_map_extent (tests.test_costmap.CostmapTests) ... ok
+test_square_corners_and_swept_diagonal (tests.test_costmap.CostmapTests) ... ok
+test_disabled_camera (tests.test_encoded_camera.EncodedCameraTests) ... ok
+test_namespaced_streams_and_displays (tests.test_encoded_camera.EncodedCameraTests) ... ok
+test_diagonals_and_blocked_corners (tests.test_grid.GridTests) ... ok
+test_half_open_map_bounds_and_internal_edges (tests.test_grid.GridTests) ... ok
+test_lab6_index_only_fixture (tests.test_grid.GridTests) ... ok
+test_native_metric_round_trip (tests.test_grid.GridTests) ... ok
+test_native_unit_step_distance (tests.test_grid.GridTests) ... ok
+test_reject_rotated_native_origin (tests.test_grid.GridTests) ... ok
+test_teaching_graph_preserves_order_metric_and_four_moves (tests.test_grid.GridTests) ... ok
+test_wait_and_directed_diagonal_constraint (tests.test_grid.GridTests) ... ok
+test_only_complete_free_blocks_are_traversable (tests.test_planning_case.PlanningMapTests) ... ok
+test_factor_two_converts_all_endpoints_and_rejects_a_blocked_block (tests.test_planning_inputs.PlanningInputTests) ... ok
+test_frames (tests.test_planning_inputs.PlanningInputTests) ... ok
+test_frozen_survey_with_later_robot_poses (tests.test_planning_inputs.PlanningInputTests) ... ok
+test_goal_blocked_by_clearance_or_outside_map (tests.test_planning_inputs.PlanningInputTests) ... ok
+test_missing_source_and_blocked_on_alternative_source (tests.test_planning_inputs.PlanningInputTests) ... ok
+test_new_invocation_observes_updated_costs (tests.test_planning_inputs.PlanningInputTests) ... ok
+test_one_snapshot_for_both_roots_and_a_replan (tests.test_planning_inputs.PlanningInputTests) ... ok
+test_malformed_inputs_raise_value_error (tests.test_space_time.PlannerInputTests) ... ok
+test_reject_malformed_constraint (tests.test_space_time.PlannerInputTests) ... ok
+test_an_open_corridor (tests.test_space_time.SpaceTimeTests) ... ok
+test_blocked_and_unknown_cells (tests.test_space_time.SpaceTimeTests) ... ok
+test_cost_tie_break (tests.test_space_time.SpaceTimeTests) ... ok
+test_directed_edge_and_reverse (tests.test_space_time.SpaceTimeTests) ... ok
+test_forbidden_start_at_zero (tests.test_space_time.SpaceTimeTests) ... ok
+test_future_constraint_can_make_single_cell_infeasible (tests.test_space_time.SpaceTimeTests) ... ok
+test_goal_occupied_in_future (tests.test_space_time.SpaceTimeTests) ... ok
+test_goal_wait_edge_in_future (tests.test_space_time.SpaceTimeTests) ... ok
+test_lab7_costmap_detour (tests.test_space_time.SpaceTimeTests)
+Find a 20-step detour around the inflated Lab 7 arena wall. ... ok
+test_native_diagonals_avoid_costly_centre_in_two_steps (tests.test_space_time.SpaceTimeTests) ... ok
+test_no_route (tests.test_space_time.SpaceTimeTests) ... ok
+test_start_at_goal (tests.test_space_time.SpaceTimeTests) ... ok
+test_start_at_goal_with_future_constraint (tests.test_space_time.SpaceTimeTests) ... ok
+test_wait_for_vertex_constraint (tests.test_space_time.SpaceTimeTests) ... ok
+test_wait_has_entered_cell_cost (tests.test_space_time.SpaceTimeTests) ... ok
+test_collision_with_a_parked_third_robot (tests.test_validation.ClearanceTests) ... ok
+test_crossing_inside_an_interval (tests.test_validation.ClearanceTests) ... ok
+test_footprints_during_a_turn (tests.test_validation.ClearanceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 78 tests in 0.088s
+
+OK

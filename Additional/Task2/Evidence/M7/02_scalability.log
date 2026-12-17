@@ -1,0 +1,253 @@
+============================================================
+M7 CBS SCALABILITY ANALYSIS V1.0
+============================================================
+Time: 2026-12-03T08:34:49.980622
+Root: /home/msc_iot/group36_ws/Lab8
+
+===== PROTECTED FILE CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+
+===== EXPERIMENT CONFIGURATION =====
+Grid: 9 x 9
+Resolution: 0.5 m
+Required separation: 0.424264 m
+Agent counts: (2, 3, 4, 5, 6, 7, 8)
+Repeats: 10
+Search budget: 10000
+Hard timeout: 10.0 s
+Total cases: 70
+
+===== SCALABILITY EXECUTION =====
+[01/70] N=2 | Run=01 | SOLVED       | Time=5.473 ms | A*=16 | Replan=14 | SOC=18
+[02/70] N=3 | Run=01 | SOLVED       | Time=20.063 ms | A*=51 | Replan=48 | SOC=28
+[03/70] N=4 | Run=01 | SOLVED       | Time=109.800 ms | A*=235 | Replan=231 | SOC=38
+[04/70] N=5 | Run=01 | SOLVED       | Time=186.742 ms | A*=316 | Replan=311 | SOC=54
+[05/70] N=6 | Run=01 | SOLVED       | Time=314.694 ms | A*=425 | Replan=419 | SOC=70
+[06/70] N=7 | Run=01 | SOLVED       | Time=1228.928 ms | A*=1230 | Replan=1223 | SOC=86
+[07/70] N=8 | Run=01 | SOLVED       | Time=4401.952 ms | A*=3285 | Replan=3277 | SOC=102
+[08/70] N=2 | Run=02 | SOLVED       | Time=5.667 ms | A*=16 | Replan=14 | SOC=18
+[09/70] N=3 | Run=02 | SOLVED       | Time=20.740 ms | A*=51 | Replan=48 | SOC=28
+[10/70] N=4 | Run=02 | SOLVED       | Time=111.581 ms | A*=235 | Replan=231 | SOC=38
+[11/70] N=5 | Run=02 | SOLVED       | Time=186.730 ms | A*=316 | Replan=311 | SOC=54
+[12/70] N=6 | Run=02 | SOLVED       | Time=317.056 ms | A*=425 | Replan=419 | SOC=70
+[13/70] N=7 | Run=02 | SOLVED       | Time=1227.579 ms | A*=1230 | Replan=1223 | SOC=86
+[14/70] N=8 | Run=02 | SOLVED       | Time=4396.703 ms | A*=3285 | Replan=3277 | SOC=102
+[15/70] N=2 | Run=03 | SOLVED       | Time=5.716 ms | A*=16 | Replan=14 | SOC=18
+[16/70] N=3 | Run=03 | SOLVED       | Time=20.820 ms | A*=51 | Replan=48 | SOC=28
+[17/70] N=4 | Run=03 | SOLVED       | Time=113.727 ms | A*=235 | Replan=231 | SOC=38
+[18/70] N=5 | Run=03 | SOLVED       | Time=186.093 ms | A*=316 | Replan=311 | SOC=54
+[19/70] N=6 | Run=03 | SOLVED       | Time=317.446 ms | A*=425 | Replan=419 | SOC=70
+[20/70] N=7 | Run=03 | SOLVED       | Time=1210.582 ms | A*=1230 | Replan=1223 | SOC=86
+[21/70] N=8 | Run=03 | SOLVED       | Time=4398.774 ms | A*=3285 | Replan=3277 | SOC=102
+[22/70] N=2 | Run=04 | SOLVED       | Time=5.557 ms | A*=16 | Replan=14 | SOC=18
+[23/70] N=3 | Run=04 | SOLVED       | Time=20.445 ms | A*=51 | Replan=48 | SOC=28
+[24/70] N=4 | Run=04 | SOLVED       | Time=110.062 ms | A*=235 | Replan=231 | SOC=38
+[25/70] N=5 | Run=04 | SOLVED       | Time=186.917 ms | A*=316 | Replan=311 | SOC=54
+[26/70] N=6 | Run=04 | SOLVED       | Time=313.900 ms | A*=425 | Replan=419 | SOC=70
+[27/70] N=7 | Run=04 | SOLVED       | Time=1209.595 ms | A*=1230 | Replan=1223 | SOC=86
+[28/70] N=8 | Run=04 | SOLVED       | Time=4408.399 ms | A*=3285 | Replan=3277 | SOC=102
+[29/70] N=2 | Run=05 | SOLVED       | Time=5.610 ms | A*=16 | Replan=14 | SOC=18
+[30/70] N=3 | Run=05 | SOLVED       | Time=19.987 ms | A*=51 | Replan=48 | SOC=28
+[31/70] N=4 | Run=05 | SOLVED       | Time=108.953 ms | A*=235 | Replan=231 | SOC=38
+[32/70] N=5 | Run=05 | SOLVED       | Time=184.137 ms | A*=316 | Replan=311 | SOC=54
+[33/70] N=6 | Run=05 | SOLVED       | Time=324.516 ms | A*=425 | Replan=419 | SOC=70
+[34/70] N=7 | Run=05 | SOLVED       | Time=1222.257 ms | A*=1230 | Replan=1223 | SOC=86
+[35/70] N=8 | Run=05 | SOLVED       | Time=4414.749 ms | A*=3285 | Replan=3277 | SOC=102
+[36/70] N=2 | Run=06 | SOLVED       | Time=5.709 ms | A*=16 | Replan=14 | SOC=18
+[37/70] N=3 | Run=06 | SOLVED       | Time=20.545 ms | A*=51 | Replan=48 | SOC=28
+[38/70] N=4 | Run=06 | SOLVED       | Time=112.297 ms | A*=235 | Replan=231 | SOC=38
+[39/70] N=5 | Run=06 | SOLVED       | Time=186.781 ms | A*=316 | Replan=311 | SOC=54
+[40/70] N=6 | Run=06 | SOLVED       | Time=312.700 ms | A*=425 | Replan=419 | SOC=70
+[41/70] N=7 | Run=06 | SOLVED       | Time=1213.310 ms | A*=1230 | Replan=1223 | SOC=86
+[42/70] N=8 | Run=06 | SOLVED       | Time=4392.329 ms | A*=3285 | Replan=3277 | SOC=102
+[43/70] N=2 | Run=07 | SOLVED       | Time=5.680 ms | A*=16 | Replan=14 | SOC=18
+[44/70] N=3 | Run=07 | SOLVED       | Time=20.294 ms | A*=51 | Replan=48 | SOC=28
+[45/70] N=4 | Run=07 | SOLVED       | Time=109.641 ms | A*=235 | Replan=231 | SOC=38
+[46/70] N=5 | Run=07 | SOLVED       | Time=184.426 ms | A*=316 | Replan=311 | SOC=54
+[47/70] N=6 | Run=07 | SOLVED       | Time=313.931 ms | A*=425 | Replan=419 | SOC=70
+[48/70] N=7 | Run=07 | SOLVED       | Time=1222.639 ms | A*=1230 | Replan=1223 | SOC=86
+[49/70] N=8 | Run=07 | SOLVED       | Time=4372.346 ms | A*=3285 | Replan=3277 | SOC=102
+[50/70] N=2 | Run=08 | SOLVED       | Time=5.620 ms | A*=16 | Replan=14 | SOC=18
+[51/70] N=3 | Run=08 | SOLVED       | Time=20.288 ms | A*=51 | Replan=48 | SOC=28
+[52/70] N=4 | Run=08 | SOLVED       | Time=109.827 ms | A*=235 | Replan=231 | SOC=38
+[53/70] N=5 | Run=08 | SOLVED       | Time=186.109 ms | A*=316 | Replan=311 | SOC=54
+[54/70] N=6 | Run=08 | SOLVED       | Time=309.098 ms | A*=425 | Replan=419 | SOC=70
+[55/70] N=7 | Run=08 | SOLVED       | Time=1209.375 ms | A*=1230 | Replan=1223 | SOC=86
+[56/70] N=8 | Run=08 | SOLVED       | Time=4360.938 ms | A*=3285 | Replan=3277 | SOC=102
+[57/70] N=2 | Run=09 | SOLVED       | Time=5.546 ms | A*=16 | Replan=14 | SOC=18
+[58/70] N=3 | Run=09 | SOLVED       | Time=20.031 ms | A*=51 | Replan=48 | SOC=28
+[59/70] N=4 | Run=09 | SOLVED       | Time=112.074 ms | A*=235 | Replan=231 | SOC=38
+[60/70] N=5 | Run=09 | SOLVED       | Time=187.099 ms | A*=316 | Replan=311 | SOC=54
+[61/70] N=6 | Run=09 | SOLVED       | Time=318.712 ms | A*=425 | Replan=419 | SOC=70
+[62/70] N=7 | Run=09 | SOLVED       | Time=1222.337 ms | A*=1230 | Replan=1223 | SOC=86
+[63/70] N=8 | Run=09 | SOLVED       | Time=4368.904 ms | A*=3285 | Replan=3277 | SOC=102
+[64/70] N=2 | Run=10 | SOLVED       | Time=5.568 ms | A*=16 | Replan=14 | SOC=18
+[65/70] N=3 | Run=10 | SOLVED       | Time=20.621 ms | A*=51 | Replan=48 | SOC=28
+[66/70] N=4 | Run=10 | SOLVED       | Time=109.049 ms | A*=235 | Replan=231 | SOC=38
+[67/70] N=5 | Run=10 | SOLVED       | Time=184.602 ms | A*=316 | Replan=311 | SOC=54
+[68/70] N=6 | Run=10 | SOLVED       | Time=312.427 ms | A*=425 | Replan=419 | SOC=70
+[69/70] N=7 | Run=10 | SOLVED       | Time=1214.033 ms | A*=1230 | Replan=1223 | SOC=86
+[70/70] N=8 | Run=10 | SOLVED       | Time=4382.192 ms | A*=3285 | Replan=3277 | SOC=102
+
+===== SCALABILITY SUMMARY =====
+
+--- 2 Robots ---
+Solved: 10/10
+Solved rate: 100.00%
+Search limit: 0
+Timeout: 0
+Mean runtime (solved): 5.615 ms
+Median runtime (solved): 5.615 ms
+P95 runtime (solved): 5.713 ms
+Mean runtime (limited): N/A ms
+Mean A* calls (solved): 16.0
+Mean A* calls (limited): N/A
+Mean replan calls (solved): 14.0
+Mean SOC: 18.000
+SOC overhead: 12.500%
+Mean makespan: 10.000
+Minimum separation (mean): 0.500 m
+A* time ratio: 83.524%
+Unique solved schedules: 1
+
+--- 3 Robots ---
+Solved: 10/10
+Solved rate: 100.00%
+Search limit: 0
+Timeout: 0
+Mean runtime (solved): 20.383 ms
+Median runtime (solved): 20.369 ms
+P95 runtime (solved): 20.784 ms
+Mean runtime (limited): N/A ms
+Mean A* calls (solved): 51.0
+Mean A* calls (limited): N/A
+Mean replan calls (solved): 48.0
+Mean SOC: 28.000
+SOC overhead: 16.667%
+Mean makespan: 10.000
+Minimum separation (mean): 0.500 m
+A* time ratio: 77.961%
+Unique solved schedules: 1
+
+--- 4 Robots ---
+Solved: 10/10
+Solved rate: 100.00%
+Search limit: 0
+Timeout: 0
+Mean runtime (solved): 110.701 ms
+Median runtime (solved): 109.945 ms
+P95 runtime (solved): 113.084 ms
+Mean runtime (limited): N/A ms
+Mean A* calls (solved): 235.0
+Mean A* calls (limited): N/A
+Mean replan calls (solved): 231.0
+Mean SOC: 38.000
+SOC overhead: 18.750%
+Mean makespan: 10.000
+Minimum separation (mean): 0.500 m
+A* time ratio: 72.194%
+Unique solved schedules: 1
+
+--- 5 Robots ---
+Solved: 10/10
+Solved rate: 100.00%
+Search limit: 0
+Timeout: 0
+Mean runtime (solved): 185.963 ms
+Median runtime (solved): 186.420 ms
+P95 runtime (solved): 187.017 ms
+Mean runtime (limited): N/A ms
+Mean A* calls (solved): 316.0
+Mean A* calls (limited): N/A
+Mean replan calls (solved): 311.0
+Mean SOC: 54.000
+SOC overhead: 12.500%
+Mean makespan: 16.000
+Minimum separation (mean): 0.500 m
+A* time ratio: 66.236%
+Unique solved schedules: 1
+
+--- 6 Robots ---
+Solved: 10/10
+Solved rate: 100.00%
+Search limit: 0
+Timeout: 0
+Mean runtime (solved): 315.448 ms
+Median runtime (solved): 314.313 ms
+P95 runtime (solved): 321.904 ms
+Mean runtime (limited): N/A ms
+Mean A* calls (solved): 425.0
+Mean A* calls (limited): N/A
+Mean replan calls (solved): 419.0
+Mean SOC: 70.000
+SOC overhead: 9.375%
+Mean makespan: 16.000
+Minimum separation (mean): 0.500 m
+A* time ratio: 60.469%
+Unique solved schedules: 1
+
+--- 7 Robots ---
+Solved: 10/10
+Solved rate: 100.00%
+Search limit: 0
+Timeout: 0
+Mean runtime (solved): 1218.064 ms
+Median runtime (solved): 1218.145 ms
+P95 runtime (solved): 1228.321 ms
+Mean runtime (limited): N/A ms
+Mean A* calls (solved): 1230.0
+Mean A* calls (limited): N/A
+Mean replan calls (solved): 1223.0
+Mean SOC: 86.000
+SOC overhead: 7.500%
+Mean makespan: 16.000
+Minimum separation (mean): 0.500 m
+A* time ratio: 55.502%
+Unique solved schedules: 1
+
+--- 8 Robots ---
+Solved: 10/10
+Solved rate: 100.00%
+Search limit: 0
+Timeout: 0
+Mean runtime (solved): 4389.728 ms
+Median runtime (solved): 4394.516 ms
+P95 runtime (solved): 4411.891 ms
+Mean runtime (limited): N/A ms
+Mean A* calls (solved): 3285.0
+Mean A* calls (limited): N/A
+Mean replan calls (solved): 3277.0
+Mean SOC: 102.000
+SOC overhead: 6.250%
+Mean makespan: 16.000
+Minimum separation (mean): 0.500 m
+A* time ratio: 49.534%
+Unique solved schedules: 1
+
+===== FINAL INTEGRITY CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+
+===== FINAL RESULT =====
+Completed: 70/70
+SOLVED          : 70
+SEARCH_LIMIT    : 0
+TIMEOUT         : 0
+NO_SOLUTION     : 0
+UNSAFE          : 0
+ERROR           : 0
+Two-robot baseline: PASS
+Elapsed: 66.901 s
+Samples CSV: /home/msc_iot/group36_ws/Lab8/results/m7/02_scalability_samples.csv
+Results JSON: /home/msc_iot/group36_ws/Lab8/results/m7/02_scalability_results.json
+Summary CSV: /home/msc_iot/group36_ws/Lab8/results/m7/02_scalability_summary.csv
+Summary JSON: /home/msc_iot/group36_ws/Lab8/results/m7/02_scalability_summary.json
+
+M7 SCALABILITY ANALYSIS: PASS

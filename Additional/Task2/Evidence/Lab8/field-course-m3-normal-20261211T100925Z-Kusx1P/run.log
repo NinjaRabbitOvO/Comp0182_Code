@@ -1,0 +1,22 @@
+[behavior_server-13] [INFO] [1796983792.468048962] [tb_lab8_b.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796983792.574461212] [tb_lab8_b.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-18] [INFO] [1796983792.574511627] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-14] [INFO] [1796983792.574837209] [tb_lab8_b.velocity_smoother]: Activating
+[velocity_smoother-14] [INFO] [1796983792.574883038] [tb_lab8_b.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796983792.681362227] [tb_lab8_b.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-18] [INFO] [1796983792.681423828] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-15] [INFO] [1796983792.681719900] [tb_lab8_b.collision_monitor]: Activating
+[collision_monitor-15] [INFO] [1796983792.681743840] [tb_lab8_b.collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796983792.788070927] [tb_lab8_b.lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-18] [INFO] [1796983792.788118458] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-16] [INFO] [1796983792.788432205] [tb_lab8_b.bt_navigator]: Activating
+[bt_navigator-16] [INFO] [1796983792.860580471] [tb_lab8_b.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796983792.968033467] [tb_lab8_b.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-18] [INFO] [1796983792.968084047] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-17] [INFO] [1796983792.968410342] [tb_lab8_b.waypoint_follower]: Activating
+[waypoint_follower-17] [INFO] [1796983792.968438477] [tb_lab8_b.waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796983793.076666669] [tb_lab8_b.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-18] [INFO] [1796983793.076724734] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-18] [INFO] [1796983793.076733963] [tb_lab8_b.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+Missing readiness signal: tb_lab8_a.lifecycle_manager_navigation]: Managed nodes are active
+Run failed at line 75 (exit 1)

@@ -1,0 +1,3951 @@
+[
+  {
+    "test_id": "T001",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 5.939297000622901,
+    "soc": 14,
+    "makespan": 8,
+    "total_moves": 14,
+    "total_waits": 0,
+    "total_distance_m": 7.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.5,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 6.319336000160547,
+    "wall_ms": 80.56965099967783,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T002",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 5.803949000437569,
+    "soc": 14,
+    "makespan": 8,
+    "total_moves": 14,
+    "total_waits": 0,
+    "total_distance_m": 7.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.5,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 6.070831000215549,
+    "wall_ms": 66.97161699958087,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T003",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 4.894931999842811,
+    "soc": 14,
+    "makespan": 8,
+    "total_moves": 14,
+    "total_waits": 0,
+    "total_distance_m": 7.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.5,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 5.131545999574882,
+    "wall_ms": 67.3683320001146,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T004",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 4.593146999468445,
+    "soc": 14,
+    "makespan": 8,
+    "total_moves": 14,
+    "total_waits": 0,
+    "total_distance_m": 7.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.07573593128807149,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 4.841283000132535,
+    "wall_ms": 72.44065299983049,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T005",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 6.711475999509275,
+    "soc": 14,
+    "makespan": 8,
+    "total_moves": 14,
+    "total_waits": 0,
+    "total_distance_m": 7.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.07573593128807149,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 7.110651000402868,
+    "wall_ms": 89.36842000002798,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T006",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 10.914354000306048,
+    "soc": 14,
+    "makespan": 8,
+    "total_moves": 14,
+    "total_waits": 0,
+    "total_distance_m": 7.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.07573593128807149,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 11.31210000039573,
+    "wall_ms": 82.89000799959467,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T007",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 35.65945599984843,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 35.853817999850435,
+    "wall_ms": 106.67993700008083,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T008",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 152.53433599991695,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 152.85651599970151,
+    "wall_ms": 219.96398600003886,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T009",
+    "scenario_id": "S01",
+    "scenario_name": "Open Swap",
+    "map_type": "open",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 187.5365799996871,
+    "soc": 16,
+    "makespan": 8,
+    "total_moves": 16,
+    "total_waits": 0,
+    "total_distance_m": 8.0,
+    "minimum_separation_m": 0.7071067811865476,
+    "safety_margin_m": 0.1071067811865476,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 187.93284499952279,
+    "wall_ms": 248.1789219991697,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T010",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.0,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 10.82687799953419,
+    "soc": 21,
+    "makespan": 8,
+    "total_moves": 20,
+    "total_waits": 1,
+    "total_distance_m": 10.0,
+    "minimum_separation_m": 0.3535533905932738,
+    "safety_margin_m": 0.3535533905932738,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    "worker_ms": 11.203628999282955,
+    "wall_ms": 69.48855099926732,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T011",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.0,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 9.106544000132999,
+    "soc": 21,
+    "makespan": 8,
+    "total_moves": 20,
+    "total_waits": 1,
+    "total_distance_m": 10.0,
+    "minimum_separation_m": 0.3535533905932738,
+    "safety_margin_m": 0.3535533905932738,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    "worker_ms": 9.474036000028718,
+    "wall_ms": 86.363490999247,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T012",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.0,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 8.57393000023876,
+    "soc": 21,
+    "makespan": 8,
+    "total_moves": 20,
+    "total_waits": 1,
+    "total_distance_m": 10.0,
+    "minimum_separation_m": 0.3535533905932738,
+    "safety_margin_m": 0.3535533905932738,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    "worker_ms": 8.901304000573873,
+    "wall_ms": 90.48801500011905,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T013",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 18.648888000825536,
+    "soc": 22,
+    "makespan": 8,
+    "total_moves": 20,
+    "total_waits": 2,
+    "total_distance_m": 10.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.07573593128807149,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    "worker_ms": 19.16235000044253,
+    "wall_ms": 99.3212780003887,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T014",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 18.483095999727084,
+    "soc": 22,
+    "makespan": 8,
+    "total_moves": 20,
+    "total_waits": 2,
+    "total_distance_m": 10.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.07573593128807149,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    "worker_ms": 18.935676000182866,
+    "wall_ms": 81.2188560003051,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T015",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 17.864929000097618,
+    "soc": 22,
+    "makespan": 8,
+    "total_moves": 20,
+    "total_waits": 2,
+    "total_distance_m": 10.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.07573593128807149,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    "worker_ms": 18.28659999955562,
+    "wall_ms": 86.49510799932614,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T016",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.6,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 33.11321300043346,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 33.28038000017841,
+    "wall_ms": 92.21234100004949,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T017",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.6,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 177.0783059992027,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 177.41781499989884,
+    "wall_ms": 246.630315999937,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T018",
+    "scenario_id": "S02",
+    "scenario_name": "Open Crossing",
+    "map_type": "open",
+    "robots": 3,
+    "required_separation_m": 0.6,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 807.2223319995828,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 1000 expansions",
+    "worker_ms": 809.7280960000717,
+    "wall_ms": 898.057665000124,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T019",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.0,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 24.899398000343353,
+    "soc": 29,
+    "makespan": 8,
+    "total_moves": 28,
+    "total_waits": 1,
+    "total_distance_m": 14.0,
+    "minimum_separation_m": 0.3535533905932738,
+    "safety_margin_m": 0.3535533905932738,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "D": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "worker_ms": 25.42681600061769,
+    "wall_ms": 85.95280200006528,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T020",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.0,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 28.093570000237378,
+    "soc": 29,
+    "makespan": 8,
+    "total_moves": 28,
+    "total_waits": 1,
+    "total_distance_m": 14.0,
+    "minimum_separation_m": 0.3535533905932738,
+    "safety_margin_m": 0.3535533905932738,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "D": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "worker_ms": 28.72064099938143,
+    "wall_ms": 89.20313799990254,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T021",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.0,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 29.817519999596698,
+    "soc": 29,
+    "makespan": 8,
+    "total_moves": 28,
+    "total_waits": 1,
+    "total_distance_m": 14.0,
+    "minimum_separation_m": 0.3535533905932738,
+    "safety_margin_m": 0.3535533905932738,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "D": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "worker_ms": 30.337038000652683,
+    "wall_ms": 98.20580999985395,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T022",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 38.258626999777334,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 38.430890000199724,
+    "wall_ms": 104.83176600064326,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T023",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 101.00258399961604,
+    "soc": 30,
+    "makespan": 8,
+    "total_moves": 28,
+    "total_waits": 2,
+    "total_distance_m": 14.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.07573593128807149,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "D": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "worker_ms": 101.72119999970164,
+    "wall_ms": 168.15558799953578,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T024",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 103.70474699993792,
+    "soc": 30,
+    "makespan": 8,
+    "total_moves": 28,
+    "total_waits": 2,
+    "total_distance_m": 14.0,
+    "minimum_separation_m": 0.5,
+    "safety_margin_m": 0.07573593128807149,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "C": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "D": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "worker_ms": 104.47369200028334,
+    "wall_ms": 173.3750349994807,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T025",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.6,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 42.86027899979672,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 43.01395200036495,
+    "wall_ms": 113.15018000004784,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T026",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.6,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 154.58155399937823,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 154.8888409997744,
+    "wall_ms": 214.5487019997745,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T027",
+    "scenario_id": "S03",
+    "scenario_name": "Four-way Crossing",
+    "map_type": "open",
+    "robots": 4,
+    "required_separation_m": 0.6,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 837.6773780000804,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 1000 expansions",
+    "worker_ms": 839.59846200014,
+    "wall_ms": 905.7626009998785,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T028",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.0,
+    "max_expansions": 50,
+    "expected": "UNKNOWN",
+    "planning_ms": 21.150454000235186,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 21.35671500036551,
+    "wall_ms": 88.85873400049604,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T029",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.0,
+    "max_expansions": 200,
+    "expected": "UNKNOWN",
+    "planning_ms": 91.16826800072886,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 91.44165100042301,
+    "wall_ms": 150.34002200081886,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T030",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.0,
+    "max_expansions": 1000,
+    "expected": "UNKNOWN",
+    "planning_ms": 505.36075699983485,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 1000 expansions",
+    "worker_ms": 507.4364140000398,
+    "wall_ms": 567.8077869997651,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T031",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 50,
+    "expected": "UNKNOWN",
+    "planning_ms": 22.742363999896043,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 22.87049400001706,
+    "wall_ms": 95.2120060001107,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T032",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 200,
+    "expected": "UNKNOWN",
+    "planning_ms": 118.05445800018788,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 118.36257400045724,
+    "wall_ms": 184.02892999984033,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T033",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 1000,
+    "expected": "UNKNOWN",
+    "planning_ms": 554.972744999759,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 1000 expansions",
+    "worker_ms": 556.7201569992903,
+    "wall_ms": 631.3951310003176,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T034",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.6,
+    "max_expansions": 50,
+    "expected": "UNKNOWN",
+    "planning_ms": 23.457048999262042,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 23.589486000673787,
+    "wall_ms": 105.32451099970785,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T035",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.6,
+    "max_expansions": 200,
+    "expected": "UNKNOWN",
+    "planning_ms": 109.14326400052232,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 109.46323000007396,
+    "wall_ms": 188.14435599961143,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T036",
+    "scenario_id": "S04",
+    "scenario_name": "Cross Corridor",
+    "map_type": "cross",
+    "robots": 4,
+    "required_separation_m": 0.6,
+    "max_expansions": 1000,
+    "expected": "UNKNOWN",
+    "planning_ms": 560.1945999997042,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 1000 expansions",
+    "worker_ms": 562.6136730006692,
+    "wall_ms": 645.5256990002454,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T037",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 3.9968600003703614,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 1.0,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 4.278041999896232,
+    "wall_ms": 62.179163999644516,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T038",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 4.062015000272368,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 1.0,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 4.32560400076909,
+    "wall_ms": 71.88842499999737,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T039",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 4.184028000054241,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 1.0,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 4.471650000596128,
+    "wall_ms": 80.07125800031645,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T040",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 5.861114999788697,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 0.5757359312880714,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 6.632255999647896,
+    "wall_ms": 86.9835180001246,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T041",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 9.766013999978895,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 0.5757359312880714,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 10.406129999864788,
+    "wall_ms": 95.34351799993601,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T042",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 4.714351999609789,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 0.5757359312880714,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 5.057215000306314,
+    "wall_ms": 78.57845800026553,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T043",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 50,
+    "expected": "FEASIBLE",
+    "planning_ms": 4.474052000659867,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 0.4,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 4.838222000216774,
+    "wall_ms": 83.23584500067227,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T044",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 200,
+    "expected": "FEASIBLE",
+    "planning_ms": 4.127748000428255,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 0.4,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 4.426951000823465,
+    "wall_ms": 67.82491600006324,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T045",
+    "scenario_id": "S05",
+    "scenario_name": "Obstacle Detour",
+    "map_type": "obstacle",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 1000,
+    "expected": "FEASIBLE",
+    "planning_ms": 4.2753279994940385,
+    "soc": 24,
+    "makespan": 12,
+    "total_moves": 24,
+    "total_waits": 0,
+    "total_distance_m": 12.0,
+    "minimum_separation_m": 1.0,
+    "safety_margin_m": 0.4,
+    "unsafe_intervals": 0,
+    "conflict": null,
+    "safe": true,
+    "status": "SOLVED",
+    "paths": {
+      "A": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "B": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "worker_ms": 4.6376760001294315,
+    "wall_ms": 73.46544399933919,
+    "verdict": "PASS"
+  },
+  {
+    "test_id": "T046",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 50,
+    "expected": "INFEASIBLE",
+    "planning_ms": 21.725748999415373,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 21.852532999218965,
+    "wall_ms": 98.78880699943693,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T047",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 200,
+    "expected": "INFEASIBLE",
+    "planning_ms": 94.60837099959463,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 94.87479199924564,
+    "wall_ms": 168.10715700012224,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T048",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.0,
+    "max_expansions": 1000,
+    "expected": "INFEASIBLE",
+    "planning_ms": 550.844113000494,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 1000 expansions",
+    "worker_ms": 552.4866599998859,
+    "wall_ms": 620.9508340007233,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T049",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 50,
+    "expected": "INFEASIBLE",
+    "planning_ms": 21.259163000650005,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 21.415078999780235,
+    "wall_ms": 89.31193499938672,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T050",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 200,
+    "expected": "INFEASIBLE",
+    "planning_ms": 104.42437399979099,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 104.7124860006079,
+    "wall_ms": 179.84629500006122,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T051",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.4242640687119285,
+    "max_expansions": 1000,
+    "expected": "INFEASIBLE",
+    "planning_ms": 660.7133440002144,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 1000 expansions",
+    "worker_ms": 662.411303999761,
+    "wall_ms": 727.888516999883,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T052",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 50,
+    "expected": "INFEASIBLE",
+    "planning_ms": 20.01678700071352,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 50 expansions",
+    "worker_ms": 20.29697799935093,
+    "wall_ms": 97.83360100027494,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T053",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 200,
+    "expected": "INFEASIBLE",
+    "planning_ms": 83.44318399940676,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 200 expansions",
+    "worker_ms": 83.841002000554,
+    "wall_ms": 144.83101699988765,
+    "verdict": "INCONCLUSIVE"
+  },
+  {
+    "test_id": "T054",
+    "scenario_id": "S06",
+    "scenario_name": "Single Corridor",
+    "map_type": "corridor",
+    "robots": 2,
+    "required_separation_m": 0.6,
+    "max_expansions": 1000,
+    "expected": "INFEASIBLE",
+    "planning_ms": 496.13719999979367,
+    "status": "SEARCH_LIMIT",
+    "detail": "CBS reached the search limit of 1000 expansions",
+    "worker_ms": 498.1188750007277,
+    "wall_ms": 560.9355699998559,
+    "verdict": "INCONCLUSIVE"
+  }
+]

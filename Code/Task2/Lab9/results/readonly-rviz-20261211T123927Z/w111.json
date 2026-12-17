@@ -1,0 +1,35 @@
+{
+  "plugins": {
+    "ros2dds": {
+      "domain": 111,
+      "nodename": "joint_view_reader_111",
+      "allow": {
+        "subscribers": [],
+        "publishers": [
+          "/tb_(111|116)/(scan|odom)",
+          "/tf",
+          "/tf_static",
+          "/map",
+          "/tb_(111|116)/map"
+        ]
+      }
+    }
+  },
+  "listen": {
+    "endpoints": []
+  },
+  "scouting": {
+    "multicast": {
+      "enabled": false
+    },
+    "gossip": {
+      "enabled": false
+    }
+  },
+  "mode": "client",
+  "connect": {
+    "endpoints": [
+      "tcp/172.21.253.9:18471"
+    ]
+  }
+}

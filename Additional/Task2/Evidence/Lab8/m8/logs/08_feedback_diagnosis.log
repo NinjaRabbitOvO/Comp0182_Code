@@ -1,0 +1,101 @@
+=================================================================
+M8.2.2a-R1 FEEDBACK FAILURE DIAGNOSIS
+=================================================================
+Total samples: 100
+
+===== FRESHNESS STATISTICS =====
+Fresh samples: 62
+Failed samples: 38
+Failed sample IDs: [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 51, 60, 61, 62, 63, 78, 79, 80, 84, 94, 95, 96, 97]
+
+===== TIMESTAMP AGE ANALYSIS =====
+
+Robot A
+Freshness failures: 22
+TF age:
+  Minimum: -0.096000 s
+  Maximum: 0.030000 s
+  Mean: -0.012540 s
+  Future violations: 22
+  Expired violations: 0
+ODOM age:
+  Minimum: -0.098000 s
+  Maximum: 0.030000 s
+  Mean: -0.012880 s
+  Future violations: 22
+  Expired violations: 0
+
+Robot B
+Freshness failures: 38
+TF age:
+  Minimum: -0.097000 s
+  Maximum: 0.033000 s
+  Mean: -0.012600 s
+  Future violations: 21
+  Expired violations: 0
+ODOM age:
+  Minimum: -0.099000 s
+  Maximum: 0.033000 s
+  Mean: -0.027220 s
+  Future violations: 38
+  Expired violations: 0
+
+===== SIMULATION CLOCK ANALYSIS =====
+Positive clock increments: 94
+Repeated clock values: 5
+Backward clock increments: 0
+Minimum clock increment: 0.000000 s
+Maximum clock increment: 0.200000 s
+Simulation duration: 10.000000 s
+Wall duration: 10.184320 s
+Observed sim/wall time ratio: 0.981902
+Mean wall sampling interval: 0.102872 s
+
+===== FAILED SAMPLE DETAILS =====
+ID | Sim time | A TF age | A Odom age | B TF age | B Odom age | A fresh | B fresh
+ 22 |   1830.700 |    -0.020 |     -0.020 |    -0.017 |     -0.051 | True    | False  
+ 23 |   1830.800 |    -0.022 |     -0.022 |    -0.019 |     -0.053 | True    | False  
+ 24 |   1830.900 |    -0.024 |     -0.024 |    -0.021 |     -0.055 | True    | False  
+ 25 |   1831.000 |    -0.026 |     -0.026 |    -0.023 |     -0.057 | True    | False  
+ 26 |   1831.100 |    -0.028 |     -0.028 |    -0.025 |     -0.059 | True    | False  
+ 27 |   1831.200 |    -0.030 |     -0.030 |    -0.027 |     -0.061 | True    | False  
+ 28 |   1831.300 |    -0.032 |     -0.032 |    -0.029 |     -0.063 | True    | False  
+ 29 |   1831.400 |    -0.034 |     -0.034 |    -0.031 |     -0.065 | True    | False  
+ 30 |   1831.500 |    -0.036 |     -0.036 |    -0.033 |     -0.067 | True    | False  
+ 31 |   1831.600 |    -0.038 |     -0.038 |    -0.035 |     -0.069 | True    | False  
+ 32 |   1831.700 |    -0.040 |     -0.040 |    -0.037 |     -0.071 | True    | False  
+ 33 |   1831.800 |    -0.042 |     -0.042 |    -0.039 |     -0.073 | True    | False  
+ 34 |   1831.900 |    -0.044 |     -0.044 |    -0.041 |     -0.075 | True    | False  
+ 35 |   1832.000 |    -0.046 |     -0.046 |    -0.043 |     -0.077 | True    | False  
+ 36 |   1832.100 |    -0.048 |     -0.048 |    -0.045 |     -0.079 | True    | False  
+ 37 |   1832.200 |    -0.050 |     -0.050 |    -0.047 |     -0.081 | True    | False  
+ 38 |   1832.300 |    -0.052 |     -0.052 |    -0.049 |     -0.083 | False   | False  
+ 39 |   1832.400 |    -0.054 |     -0.054 |    -0.085 |     -0.051 | False   | False  
+ 40 |   1832.500 |    -0.056 |     -0.056 |    -0.087 |     -0.053 | False   | False  
+ 41 |   1832.600 |    -0.058 |     -0.058 |    -0.055 |     -0.089 | False   | False  
+ 42 |   1832.700 |    -0.060 |     -0.060 |    -0.057 |     -0.091 | False   | False  
+ 43 |   1832.800 |    -0.062 |     -0.062 |    -0.059 |     -0.093 | False   | False  
+ 44 |   1832.900 |    -0.064 |     -0.064 |    -0.061 |     -0.095 | False   | False  
+ 45 |   1833.000 |    -0.066 |     -0.066 |    -0.063 |     -0.097 | False   | False  
+ 46 |   1833.100 |    -0.068 |     -0.068 |    -0.065 |     -0.099 | False   | False  
+ 51 |   1833.600 |    -0.078 |     -0.078 |    -0.075 |     -0.075 | False   | False  
+ 60 |   1834.500 |    -0.096 |     -0.096 |    -0.093 |     -0.093 | False   | False  
+ 61 |   1834.600 |    -0.064 |     -0.098 |    -0.095 |     -0.095 | False   | False  
+ 62 |   1834.700 |    -0.066 |     -0.066 |    -0.063 |     -0.097 | False   | False  
+ 63 |   1834.800 |    -0.068 |     -0.068 |    -0.065 |     -0.099 | False   | False  
+ 78 |   1836.300 |    -0.064 |     -0.064 |    -0.095 |     -0.095 | False   | False  
+ 79 |   1836.400 |    -0.066 |     -0.066 |    -0.097 |     -0.097 | False   | False  
+ 80 |   1836.500 |    -0.068 |     -0.068 |    -0.065 |     -0.099 | False   | False  
+ 84 |   1836.900 |    -0.076 |     -0.076 |    -0.073 |     -0.073 | False   | False  
+ 94 |   1837.900 |    -0.096 |     -0.096 |    -0.093 |     -0.093 | False   | False  
+ 95 |   1838.000 |    -0.064 |     -0.064 |    -0.095 |     -0.095 | False   | False  
+ 96 |   1838.100 |    -0.066 |     -0.066 |    -0.063 |     -0.097 | False   | False  
+ 97 |   1838.200 |    -0.068 |     -0.068 |    -0.065 |     -0.099 | False   | False  
+
+===== UNEXPLAINED FRESHNESS FAILURES =====
+Robot A: 0 failures despite valid ROS timestamp ages
+Sample IDs: []
+Robot B: 0 failures despite valid ROS timestamp ages
+Sample IDs: []
+
+M8.2.2a-R1 DIAGNOSTIC ANALYSIS: COMPLETE

@@ -1,0 +1,109 @@
+============================================================
+LAB 8 AUTOMATED REGRESSION V1.0
+============================================================
+Time: 2026-12-03T07:56:33.645080
+Root: /home/msc_iot/group36_ws/Lab8
+Footprint tests: ENABLED
+
+============================================================
+T01: Space-Time A*
+Command: make check PART=space_time
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 0.004s
+
+OK
+
+Status: PASS
+Tests: 17
+Skipped: 0
+Elapsed: 0.057 s
+
+============================================================
+T02: Conflict Detection
+Command: make check PART=detect
+............
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+Status: PASS
+Tests: 12
+Skipped: 0
+Elapsed: 0.046 s
+
+============================================================
+T03: Conflict Splitting
+Command: make check PART=split
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK
+
+Status: PASS
+Tests: 17
+Skipped: 0
+Elapsed: 0.046 s
+
+============================================================
+T04: Local Replanning
+Command: /usr/bin/python3 -m unittest tests.test_cbs.ReplanTests -v
+test_only_the_constrained_robot_waits (tests.test_cbs.ReplanTests) ... ok
+test_root_and_child_keep_separate_paths_and_constraints (tests.test_cbs.ReplanTests) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+
+Status: PASS
+Tests: 2
+Skipped: 0
+Elapsed: 0.116 s
+
+============================================================
+T05: CBS Search
+Command: make check PART=cbs
+................
+----------------------------------------------------------------------
+Ran 16 tests in 0.022s
+
+OK
+
+Status: PASS
+Tests: 16
+Skipped: 0
+Elapsed: 0.145 s
+
+============================================================
+T06: Full Regression
+Command: make check
+..............................................................................
+----------------------------------------------------------------------
+Ran 78 tests in 0.086s
+
+OK
+
+Status: PASS
+Tests: 78
+Skipped: 0
+Elapsed: 0.231 s
+
+===== REGRESSION SUMMARY =====
+T01 | Space-Time A*          | PASS |  17 tests | 0.057 s
+T02 | Conflict Detection     | PASS |  12 tests | 0.046 s
+T03 | Conflict Splitting     | PASS |  17 tests | 0.046 s
+T04 | Local Replanning       | PASS |   2 tests | 0.116 s
+T05 | CBS Search             | PASS |  16 tests | 0.145 s
+T06 | Full Regression        | PASS |  78 tests | 0.231 s
+
+===== FINAL RESULT =====
+Test groups: 6
+Passed groups: 6
+Failed groups: 0
+CSV: /home/msc_iot/group36_ws/Lab8/results/verification/01_test_summary.csv
+JSON: /home/msc_iot/group36_ws/Lab8/results/verification/01_test_summary.json
+
+FULL REGRESSION: PASS

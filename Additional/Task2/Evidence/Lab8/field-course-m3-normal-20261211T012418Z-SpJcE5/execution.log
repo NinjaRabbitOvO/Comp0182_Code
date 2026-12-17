@@ -1,0 +1,24 @@
+[INFO] [1796952299.274611459] [lab8_schedule_executor]: PASS: both SIM navigation stacks ready
+[INFO] [1796952299.560307835] [lab8_schedule_executor]: step 1: B wait at [0.9250000000000372, 2.4450000735795667] sim_ns=21700000000
+[INFO] [1796952299.963310904] [lab8_schedule_executor]: step 1: release A to [2.2750000000000004, 1.23] sim_ns=22100000000
+[INFO] [1796952317.603352952] [lab8_schedule_executor]: step 1: A arrival confirmed sim_ns=39700000000
+[INFO] [1796952317.614724893] [lab8_schedule_executor]: step 2: B wait at [0.9250000000000372, 2.4450000735795667] sim_ns=39700000000
+[INFO] [1796952318.010832932] [lab8_schedule_executor]: step 2: release A to [0.9250000000000003, 1.23] sim_ns=40200000000
+Traceback (most recent call last):
+  File "/lab8/scripts/execute_schedule.py", line 279, in <module>
+    main()
+  File "/lab8/scripts/execute_schedule.py", line 275, in main
+    run_live(paths, radius, required, delay, trace, field=field, trajectory=trajectory)
+  File "/lab8/scripts/execute_schedule.py", line 172, in run_live
+    execute(paths, node, required, delay, log_release)
+  File "/lab8/scripts/schedule_motion.py", line 53, in execute
+    driver.move(name, actual[name], targets[name], expected)
+  File "/lab8/scripts/execute_schedule.py", line 148, in move
+    self.phase({name: [start, goal]}, goal_checker=checker)
+  File "/lab8/scripts/dispatch.py", line 241, in phase
+    self.wait(
+  File "/lab8/scripts/dispatch.py", line 130, in wait
+    self.check_motion()
+  File "/lab8/scripts/execute_schedule.py", line 85, in check_motion
+    raise RuntimeError(f"Map TF centre/wall clearance {min(walls):.4f} m below {radius:.4f} m")
+RuntimeError: Map TF centre/wall clearance 0.2119 m below 0.2121 m

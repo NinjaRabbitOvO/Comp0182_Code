@@ -1,0 +1,38 @@
+﻿version,run,autonomous,clock,seconds,minimum_center_mm,source,notes
+Lab8 serial,gazebo-normal-final,True,executor wall,260.2,484.0,Evidence/Lab8/gazebo-normal-final.log,
+Lab8 serial,gazebo-delayed,True,executor wall,261.5,472.0,Evidence/Lab8/gazebo-delayed.log,
+Lab8 serial,gazebo-delayed-1796827637,True,executor wall,266.7,488.0,Evidence/Lab8/hold-series-1796827467/gazebo-delayed-1796827637/execution.log,
+Lab8 serial,gazebo-delayed-1796828068,True,executor wall,259.5,458.0,Evidence/Lab8/hold-series-1796827467/gazebo-delayed-1796828068/execution.log,
+Lab8 serial,gazebo-delayed-1796828358,True,executor wall,259.2,493.0,Evidence/Lab8/hold-series-1796827467/gazebo-delayed-1796828358/execution.log,
+Lab8 serial,gazebo-delayed-1796828650,True,executor wall,262.2,488.0,Evidence/Lab8/hold-series-1796827467/gazebo-delayed-1796828650/execution.log,
+Lab8 serial,gazebo-delayed-1796829075,True,executor wall,259.0,471.0,Evidence/Lab8/hold-series-1796827467/gazebo-delayed-1796829075/execution.log,
+Lab8 concurrent,gazebo-concurrent-delayed-1796830931,True,executor wall,179.2,477.0,Evidence/Lab8/gazebo-concurrent-delayed-1796830931/analysis.json,
+Lab8 concurrent,gazebo-concurrent-normal-1796830570,False,executor wall,,,Evidence/Lab8/gazebo-concurrent-normal-1796830570/analysis.json,
+Lab8 concurrent,gazebo-concurrent-normal-1796830677,False,executor wall,,,Evidence/Lab8/gazebo-concurrent-normal-1796830677/analysis.json,
+Lab8 concurrent,gazebo-concurrent-normal-1796830726,True,executor wall,172.9,483.0,Evidence/Lab8/gazebo-concurrent-normal-1796830726/analysis.json,
+Field SIM,field-course-m2-delayed-20261211T012722Z-o4BlOk,True,recorded simulation,208.29999999999998,579.507812613453,Evidence/Lab8/field-course-m2-delayed-20261211T012722Z-o4BlOk/summary.json,"check TF, exit, endpoints and clearance"
+Field SIM,field-course-m2-delayed-20261211T094533Z-ij4P4u,False,recorded simulation,164.1,592.4732278607953,Evidence/Lab8/field-course-m2-delayed-20261211T094533Z-ij4P4u/summary.json,"check TF, exit, endpoints and clearance"
+Field SIM,field-course-m2-delayed-20261211T095935Z-tvVOIS,True,recorded simulation,217.9,553.704113280356,Evidence/Lab8/field-course-m2-delayed-20261211T095935Z-tvVOIS/summary.json,"check TF, exit, endpoints and clearance"
+Field SIM,field-course-m3-normal-20261211T012418Z-SpJcE5,False,recorded simulation,28.0,1712.889347333955,Evidence/Lab8/field-course-m3-normal-20261211T012418Z-SpJcE5/summary.json,"check TF, exit, endpoints and clearance"
+Field SIM,field-course-m3-normal-20261211T012640Z-SXS89f,False,recorded simulation,207.4,568.8954593850862,Evidence/Lab8/field-course-m3-normal-20261211T012640Z-SXS89f/summary.json,"check TF, exit, endpoints and clearance"
+Field SIM,field-course-m3-normal-20261211T013124Z-PsxPWj,True,recorded simulation,205.1,579.1727836479805,Evidence/Lab8/field-course-m3-normal-20261211T013124Z-PsxPWj/summary.json,"check TF, exit, endpoints and clearance"
+Field SIM,field-course-m3-normal-20261211T094649Z-5pVSwq,False,recorded simulation,196.79999999999998,546.940048810184,Evidence/Lab8/field-course-m3-normal-20261211T094649Z-5pVSwq/summary.json,"check TF, exit, endpoints and clearance"
+Field SIM,field-course-r3-r6-20261211T005837Z-gPDr4T,False,recorded simulation,315.09999999999997,551.8227837313525,Evidence/Lab8/field-course-r3-r6-20261211T005837Z-gPDr4T/summary.json,"check TF, exit, endpoints and clearance"
+Field SIM,field-course-r3-r6-20261211T010617Z-5bl9tf,True,recorded simulation,297.90000000000003,524.5700492196142,Evidence/Lab8/field-course-r3-r6-20261211T010617Z-5bl9tf/summary.json,"check TF, exit, endpoints and clearance"
+Star1,full_bias+0_r13,True,executor wall,417.29446268081665,516.1610943731414,Evidence/SIM/Star1/full_bias+0_r13/verification.json,
+Star1,full_bias+1_r13,True,executor wall,414.2411241531372,517.0586203967248,Evidence/SIM/Star1/full_bias+1_r13/verification.json,
+Star2 pilot,serial-01,False,simulation,541.4,479.0316297281744,Evidence/SIM/Star2/serial-01/audit.json,RuntimeError('tb_lab8_a laser clearance exhausted')
+Star2 pilot,serial-02,True,simulation,660.4,479.9675000244583,Evidence/SIM/Star2/serial-02/audit.json,
+Star2 pilot,parallel-01,True,simulation,473.0,480.69571453869224,Evidence/SIM/Star2/parallel-01/audit.json,
+Star2 repeat,serial-1,True,simulation,663.2,478.09864368228773,Evidence/SIM/Star2/stability-01/serial-1/audit.json,
+Star2 repeat,parallel-1,True,simulation,477.1,480.09208046010116,Evidence/SIM/Star2/stability-01/parallel-1/audit.json,
+Star2 repeat,serial-2,True,simulation,664.3,479.1778450194979,Evidence/SIM/Star2/stability-01/serial-2/audit.json,
+Star2 repeat,parallel-2,True,simulation,476.3,480.8683115288309,Evidence/SIM/Star2/stability-01/parallel-2/audit.json,
+Star2 repeat,serial-3,True,simulation,663.8,479.38310409978476,Evidence/SIM/Star2/stability-01/serial-3/audit.json,
+Star2 repeat,parallel-3,True,simulation,476.0,479.16190997100495,Evidence/SIM/Star2/stability-01/parallel-3/audit.json,
+Star2 repeat,serial-4,True,simulation,665.0,479.4763007409848,Evidence/SIM/Star2/stability-01/serial-4/audit.json,
+Star2 repeat,parallel-4,True,simulation,478.5,479.9817709359691,Evidence/SIM/Star2/stability-01/parallel-4/audit.json,
+Star2 repeat,serial-5,True,simulation,662.0,478.7654727946043,Evidence/SIM/Star2/stability-01/serial-5/audit.json,
+Star2 repeat,parallel-5,True,simulation,477.3,480.7463422650599,Evidence/SIM/Star2/stability-01/parallel-5/audit.json,
+REAL prior,131945,False,bag,53.657594188000004,1442.7676413769216,Evidence/REAL/readonly-rviz-20261211T123927Z/swap-execute-20261211T131945Z/audit.json,aborted after 8 grants
+REAL assisted,133004 onward,False,four bags,305.648603169,530.625822508491,Evidence/REAL/readonly-rviz-20261211T123927Z/retry-1324/measured-results.json,completed with two manual heading corrections

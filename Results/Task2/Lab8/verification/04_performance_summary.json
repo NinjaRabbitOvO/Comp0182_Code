@@ -1,0 +1,275 @@
+{
+  "timestamp": "2026-12-03T08:11:21.775979",
+  "warmup": 10,
+  "repeats": 100,
+  "required_separation_m": 0.4242640687119285,
+  "path_metrics": [
+    {
+      "method": "Independent A*",
+      "total_cost": 20,
+      "makespan": 10,
+      "total_moves": 20,
+      "total_waits": 0,
+      "total_distance_m": 10.0,
+      "minimum_separation_m": 0.0,
+      "minimum_safety_margin_m": -0.4242640687119285,
+      "minimum_separation_step": 5,
+      "vertex_conflicts": 1,
+      "edge_conflicts": 0,
+      "cross_conflicts": 0,
+      "clearance_conflicts": 2,
+      "unsafe_pair_intervals": 2,
+      "first_conflict": "Conflict(kind='vertex', agents=('A', 'B'), step=5, cells=((8, 8),))",
+      "safety_status": "FAIL"
+    },
+    {
+      "method": "CBS",
+      "total_cost": 22,
+      "makespan": 12,
+      "total_moves": 20,
+      "total_waits": 2,
+      "total_distance_m": 10.0,
+      "minimum_separation_m": 0.5,
+      "minimum_safety_margin_m": 0.07573593128807149,
+      "minimum_separation_step": 5,
+      "vertex_conflicts": 0,
+      "edge_conflicts": 0,
+      "cross_conflicts": 0,
+      "clearance_conflicts": 0,
+      "unsafe_pair_intervals": 0,
+      "first_conflict": null,
+      "safety_status": "PASS"
+    }
+  ],
+  "runtime_metrics": [
+    {
+      "method": "Independent A*",
+      "samples": 100,
+      "mean_ms": 0.48251441,
+      "median_ms": 0.4822885,
+      "std_ms": 0.006185407511452035,
+      "min_ms": 0.471345,
+      "max_ms": 0.506302,
+      "p95_ms": 0.494963
+    },
+    {
+      "method": "CBS",
+      "samples": 100,
+      "mean_ms": 5.87842348,
+      "median_ms": 5.8767115,
+      "std_ms": 0.0348919721027892,
+      "min_ms": 5.795221,
+      "max_ms": 5.957129,
+      "p95_ms": 5.94002
+    }
+  ],
+  "comparison": {
+    "soc_change_pct": 10.0,
+    "makespan_change_pct": 20.0,
+    "distance_change_pct": 0.0,
+    "additional_waits": 2,
+    "separation_improvement_m": 0.5,
+    "unsafe_interval_reduction_pct": 100.0,
+    "mean_runtime_ratio": 12.182897252747333,
+    "median_runtime_ratio": 12.185054174005808,
+    "saved_schedule_reproduced": true
+  },
+  "paths": {
+    "Independent A*": {
+      "A": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "B": [
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    "CBS": {
+      "A": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "B": [
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  }
+}

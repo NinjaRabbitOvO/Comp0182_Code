@@ -1,0 +1,40 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33mblind-search[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: .env)
+  ROS_DOMAIN_ID: [33m112[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+patching file explore/src/explore.cpp
+patching file explore/include/explore/explore.h
+patching file explore/src/frontier_search.cpp
+Starting >>> explore_lite_msgs
+Finished <<< explore_lite_msgs [0.82s]
+Starting >>> explore_lite
+[Processing: explore_lite]
+Finished <<< explore_lite [34.6s]
+
+Summary: 2 packages finished [35.8s]
+[INFO] [1796826719.980649280] [tb_112.sim_blind_search]: Searching for apple; initial camera labels=['banana']
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-09-14-32-00-776437-1e03aaf072aa-8636
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [explore-1]: process started with pid [8642]
+[explore-1] [INFO] [1796826721.258408922] [tb_112.explore_node]: Waiting for costmap to become available, topic: /global_costmap/costmap
+[explore-1] [INFO] [1796826726.315431957] [tb_112.explore_node]: Waiting to connect to move_base nav2 server
+[explore-1] [INFO] [1796826726.316081156] [tb_112.explore_node]: Connected to move_base nav2 server
+[explore-1] [INFO] [1796826726.338443029] [tb_112.explore_node]: Frontier viewpoint (-2.05, 2.15), yaw 2.50, cost 0, connected path 84 cells
+[explore-1] [INFO] [1796826773.162081353] [tb_112.explore_node]: Reached frontier viewpoint (-2.05, 2.15)
+[explore-1] [INFO] [1796826773.190979869] [tb_112.explore_node]: Frontier viewpoint (-1.70, -1.40), yaw -2.55, cost 0, connected path 114 cells
+[explore-1] [INFO] [1796826785.991690395] [tb_112.explore_node]: Exploration stopped.
+[INFO] [1796826787.202048546] [tb_112.sim_blind_search]: FOUND apple ID=23 frames_ns=[155627000000, 155761000000, 155960000000] stationary map pose=(-1.625, 1.352, -0.425)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [explore-1]: sending signal 'SIGINT' to process[explore-1]
+[explore-1] [INFO] [1796826787.205599460] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[explore-1] [INFO] [1796826787.206038467] [tb_112.explore_node]: Exploration stopped.
+[INFO] [explore-1]: process has finished cleanly [pid 8642]

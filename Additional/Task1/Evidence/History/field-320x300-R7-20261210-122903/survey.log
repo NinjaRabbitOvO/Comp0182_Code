@@ -1,0 +1,25 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33msurvey-record[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: command line)
+  ROS_DOMAIN_ID: [33m118[0m (source: command line)
+  USE_SIM_TIME: [33mtrue[0m (source: command line)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: command line)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796905756.330955600] [tb_112.room_survey]: Opposite wall faces have insufficient measured span
+Saved path video: /lab/survey-results/sim/field-320x300-R7-20261210-122903/20261210-122914-207339/motion-6x.mp4
+Video export failed: No live SLAM map snapshots in this recording. Retry: make path-video RUN_DIR='/lab/survey-results/sim/field-320x300-R7-20261210-122903/20261210-122914-207339'
+Traceback (most recent call last):
+  File "/lab/scripts/survey_rooms.py", line 545, in <module>
+    main()
+  File "/lab/scripts/survey_rooms.py", line 520, in main
+    node.run()
+  File "/lab/scripts/survey_rooms.py", line 460, in run
+    raise RuntimeError("No further reachable viewpoint; survey incomplete")
+RuntimeError: No further reachable viewpoint; survey incomplete
+make: *** [Makefile:189: survey-rooms] Error 1

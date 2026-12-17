@@ -1,0 +1,70 @@
+{
+  "spawn": [
+    1.6,
+    0.570003
+  ],
+  "final": [
+    2.49762,
+    2.458
+  ],
+  "after_one_second": [
+    2.49762,
+    2.458
+  ],
+  "fruits": {
+    "R1": "banana",
+    "R2": "apple",
+    "R3": "strawberry"
+  },
+  "state": "parked",
+  "rooms_scanned": 8,
+  "target_room": "R3",
+  "passed": true,
+  "room_visit_inside": {
+    "R5": true,
+    "R3": true,
+    "R2": true,
+    "R1": true,
+    "R4": true,
+    "R6": true,
+    "R7": true,
+    "R8": true
+  },
+  "parking_inside_target": true,
+  "path_recording": {
+    "tf_samples": 3529,
+    "video_frames": 1424,
+    "duration_s": 118.66666666666667,
+    "passed": true
+  },
+  "mapping_recording": {
+    "early_records": 9,
+    "survey_records": 665,
+    "duration_s": 119.91666666666667,
+    "passed": true
+  },
+  "confirmed_views_R3": [
+    {
+      "room": "R3",
+      "phase": "inside_6",
+      "xy": [
+        1.9135457919851635,
+        -0.8892389956896865
+      ],
+      "yaw": -1.5183272814006965,
+      "stats": {
+        "last_ns": 152201000000,
+        "first_ns": 151136000000,
+        "wall_distance_m": 0.398,
+        "framing_distance_m": 0.26,
+        "frames": 17,
+        "id_42": 17,
+        "min_edge_fraction": 0.24,
+        "max_gap_ms": 68
+      },
+      "stable_ids": [
+        42
+      ]
+    }
+  ]
+}

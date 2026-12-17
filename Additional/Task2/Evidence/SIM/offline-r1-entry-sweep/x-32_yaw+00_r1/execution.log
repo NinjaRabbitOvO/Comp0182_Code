@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/out/policy/sim_executor.py", line 148, in <module>
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 96, in run_plan
+    self.ready()
+  File "/out/policy/sim_executor.py", line 68, in ready
+    if math.dist(self.pose[k][:2],PLAN["starts"][k])>.025: raise RuntimeError("Wrong Gazebo start")
+RuntimeError: Wrong Gazebo start

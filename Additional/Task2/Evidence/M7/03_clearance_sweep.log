@@ -1,0 +1,407 @@
+============================================================
+M7 SAFETY CLEARANCE SWEEP V1.0
+============================================================
+Time: 2026-12-03T08:53:29.700959
+Root: /home/msc_iot/group36_ws/Lab8
+
+===== PROTECTED FILE CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+
+===== EXPERIMENT CONFIGURATION =====
+Scenarios: 4
+Clearances: 20
+Repeats: 3
+Total cases: 240
+Search budget: 10000
+Hard timeout: 10.0 s
+
+===== CLEARANCE PARAMETERS =====
+D01: 0.000000000 m
+D02: 0.100000000 m
+D03: 0.200000000 m
+D04: 0.300000000 m
+D05: 0.352553391 m
+D06: 0.353553391 m
+D07: 0.354553391 m
+D08: 0.424264069 m
+D09: 0.450000000 m
+D10: 0.499000000 m
+D11: 0.500000000 m
+D12: 0.501000000 m
+D13: 0.550000000 m
+D14: 0.600000000 m
+D15: 0.706106781 m
+D16: 0.707106781 m
+D17: 0.708106781 m
+D18: 0.750000000 m
+D19: 0.800000000 m
+D20: 1.000000000 m
+
+===== SCENARIO PREFLIGHT =====
+PASS: C01 | Official Arena | 18 x 18 | N=2
+PASS: C02 | Open Swap | 9 x 9 | N=2
+PASS: C03 | Open Crossing | 9 x 9 | N=3
+PASS: C04 | Four-way Crossing | 9 x 9 | N=4
+
+===== CLEARANCE SWEEP EXECUTION =====
+[001/240] C01 | Run=1 | D=0.000000 m | SOLVED              | Time=1.286 ms | A*=4 | SOC=21
+[002/240] C02 | Run=1 | D=0.000000 m | SOLVED              | Time=5.331 ms | A*=16 | SOC=18
+[003/240] C03 | Run=1 | D=0.000000 m | SOLVED              | Time=10.315 ms | A*=30 | SOC=27
+[004/240] C04 | Run=1 | D=0.000000 m | SOLVED              | Time=30.119 ms | A*=75 | SOC=37
+[005/240] C01 | Run=1 | D=0.100000 m | SOLVED              | Time=1.374 ms | A*=4 | SOC=21
+[006/240] C02 | Run=1 | D=0.100000 m | SOLVED              | Time=5.460 ms | A*=16 | SOC=18
+[007/240] C03 | Run=1 | D=0.100000 m | SOLVED              | Time=10.984 ms | A*=30 | SOC=27
+[008/240] C04 | Run=1 | D=0.100000 m | SOLVED              | Time=35.308 ms | A*=75 | SOC=37
+[009/240] C01 | Run=1 | D=0.200000 m | SOLVED              | Time=1.341 ms | A*=4 | SOC=21
+[010/240] C02 | Run=1 | D=0.200000 m | SOLVED              | Time=5.453 ms | A*=16 | SOC=18
+[011/240] C03 | Run=1 | D=0.200000 m | SOLVED              | Time=11.094 ms | A*=30 | SOC=27
+[012/240] C04 | Run=1 | D=0.200000 m | SOLVED              | Time=33.970 ms | A*=75 | SOC=37
+[013/240] C01 | Run=1 | D=0.300000 m | SOLVED              | Time=1.321 ms | A*=4 | SOC=21
+[014/240] C02 | Run=1 | D=0.300000 m | SOLVED              | Time=5.549 ms | A*=16 | SOC=18
+[015/240] C03 | Run=1 | D=0.300000 m | SOLVED              | Time=11.234 ms | A*=30 | SOC=27
+[016/240] C04 | Run=1 | D=0.300000 m | SOLVED              | Time=33.646 ms | A*=75 | SOC=37
+[017/240] C01 | Run=1 | D=0.352553 m | SOLVED              | Time=1.341 ms | A*=4 | SOC=21
+[018/240] C02 | Run=1 | D=0.352553 m | SOLVED              | Time=5.408 ms | A*=16 | SOC=18
+[019/240] C03 | Run=1 | D=0.352553 m | SOLVED              | Time=11.079 ms | A*=30 | SOC=27
+[020/240] C04 | Run=1 | D=0.352553 m | SOLVED              | Time=34.207 ms | A*=75 | SOC=37
+[021/240] C01 | Run=1 | D=0.353553 m | SOLVED              | Time=1.331 ms | A*=4 | SOC=21
+[022/240] C02 | Run=1 | D=0.353553 m | SOLVED              | Time=5.474 ms | A*=16 | SOC=18
+[023/240] C03 | Run=1 | D=0.353553 m | SOLVED              | Time=11.052 ms | A*=30 | SOC=27
+[024/240] C04 | Run=1 | D=0.353553 m | SOLVED              | Time=34.061 ms | A*=75 | SOC=37
+[025/240] C01 | Run=1 | D=0.354553 m | SOLVED              | Time=6.258 ms | A*=18 | SOC=22
+[026/240] C02 | Run=1 | D=0.354553 m | SOLVED              | Time=5.454 ms | A*=16 | SOC=18
+[027/240] C03 | Run=1 | D=0.354553 m | SOLVED              | Time=20.170 ms | A*=51 | SOC=28
+[028/240] C04 | Run=1 | D=0.354553 m | SOLVED              | Time=112.178 ms | A*=235 | SOC=38
+[029/240] C01 | Run=1 | D=0.424264 m | SOLVED              | Time=6.187 ms | A*=18 | SOC=22
+[030/240] C02 | Run=1 | D=0.424264 m | SOLVED              | Time=5.468 ms | A*=16 | SOC=18
+[031/240] C03 | Run=1 | D=0.424264 m | SOLVED              | Time=20.000 ms | A*=51 | SOC=28
+[032/240] C04 | Run=1 | D=0.424264 m | SOLVED              | Time=111.574 ms | A*=235 | SOC=38
+[033/240] C01 | Run=1 | D=0.450000 m | SOLVED              | Time=6.481 ms | A*=18 | SOC=22
+[034/240] C02 | Run=1 | D=0.450000 m | SOLVED              | Time=5.359 ms | A*=16 | SOC=18
+[035/240] C03 | Run=1 | D=0.450000 m | SOLVED              | Time=20.730 ms | A*=51 | SOC=28
+[036/240] C04 | Run=1 | D=0.450000 m | SOLVED              | Time=112.051 ms | A*=235 | SOC=38
+[037/240] C01 | Run=1 | D=0.499000 m | SOLVED              | Time=6.205 ms | A*=18 | SOC=22
+[038/240] C02 | Run=1 | D=0.499000 m | SOLVED              | Time=5.437 ms | A*=16 | SOC=18
+[039/240] C03 | Run=1 | D=0.499000 m | SOLVED              | Time=20.137 ms | A*=51 | SOC=28
+[040/240] C04 | Run=1 | D=0.499000 m | SOLVED              | Time=109.525 ms | A*=235 | SOC=38
+[041/240] C01 | Run=1 | D=0.500000 m | SOLVED              | Time=6.314 ms | A*=18 | SOC=22
+[042/240] C02 | Run=1 | D=0.500000 m | SOLVED              | Time=5.524 ms | A*=16 | SOC=18
+[043/240] C03 | Run=1 | D=0.500000 m | SOLVED              | Time=19.847 ms | A*=51 | SOC=28
+[044/240] C04 | Run=1 | D=0.500000 m | SOLVED              | Time=109.016 ms | A*=235 | SOC=38
+[045/240] C01 | Run=1 | D=0.501000 m | SOLVED              | Time=30.813 ms | A*=85 | SOC=22
+[046/240] C02 | Run=1 | D=0.501000 m | SOLVED              | Time=206.500 ms | A*=480 | SOC=20
+[047/240] C03 | Run=1 | D=0.501000 m | SOLVED              | Time=1873.716 ms | A*=4072 | SOC=30
+[048/240] C04 | Run=1 | D=0.501000 m | SEARCH_LIMIT        | Time=9281.110 ms | A*=18375 | SOC=N/A
+[049/240] C01 | Run=1 | D=0.550000 m | SOLVED              | Time=30.857 ms | A*=85 | SOC=22
+[050/240] C02 | Run=1 | D=0.550000 m | SOLVED              | Time=206.314 ms | A*=480 | SOC=20
+[051/240] C03 | Run=1 | D=0.550000 m | SOLVED              | Time=1882.781 ms | A*=4072 | SOC=30
+[052/240] C04 | Run=1 | D=0.550000 m | SEARCH_LIMIT        | Time=9244.977 ms | A*=18375 | SOC=N/A
+[053/240] C01 | Run=1 | D=0.600000 m | SOLVED              | Time=30.624 ms | A*=85 | SOC=22
+[054/240] C02 | Run=1 | D=0.600000 m | SOLVED              | Time=209.004 ms | A*=480 | SOC=20
+[055/240] C03 | Run=1 | D=0.600000 m | SOLVED              | Time=1920.535 ms | A*=4072 | SOC=30
+[056/240] C04 | Run=1 | D=0.600000 m | SEARCH_LIMIT        | Time=9275.343 ms | A*=18375 | SOC=N/A
+[057/240] C01 | Run=1 | D=0.706107 m | SOLVED              | Time=30.747 ms | A*=85 | SOC=22
+[058/240] C02 | Run=1 | D=0.706107 m | SOLVED              | Time=205.302 ms | A*=480 | SOC=20
+[059/240] C03 | Run=1 | D=0.706107 m | SOLVED              | Time=1912.517 ms | A*=4072 | SOC=30
+[060/240] C04 | Run=1 | D=0.706107 m | SEARCH_LIMIT        | Time=9334.304 ms | A*=18375 | SOC=N/A
+[061/240] C01 | Run=1 | D=0.707107 m | SOLVED              | Time=30.833 ms | A*=85 | SOC=22
+[062/240] C02 | Run=1 | D=0.707107 m | SOLVED              | Time=209.164 ms | A*=480 | SOC=20
+[063/240] C03 | Run=1 | D=0.707107 m | SOLVED              | Time=1890.589 ms | A*=4072 | SOC=30
+[064/240] C04 | Run=1 | D=0.707107 m | SEARCH_LIMIT        | Time=9449.930 ms | A*=18375 | SOC=N/A
+[065/240] C01 | Run=1 | D=0.708107 m | SOLVED              | Time=446.108 ms | A*=1178 | SOC=23
+[066/240] C02 | Run=1 | D=0.708107 m | SOLVED              | Time=402.722 ms | A*=906 | SOC=20
+[067/240] C03 | Run=1 | D=0.708107 m | SEARCH_LIMIT        | Time=8921.735 ms | A*=18791 | SOC=N/A
+[068/240] C04 | Run=1 | D=0.708107 m | SEARCH_LIMIT        | Time=8616.787 ms | A*=18055 | SOC=N/A
+[069/240] C01 | Run=1 | D=0.750000 m | SOLVED              | Time=437.552 ms | A*=1178 | SOC=23
+[070/240] C02 | Run=1 | D=0.750000 m | SOLVED              | Time=407.156 ms | A*=906 | SOC=20
+[071/240] C03 | Run=1 | D=0.750000 m | SEARCH_LIMIT        | Time=9124.998 ms | A*=18791 | SOC=N/A
+[072/240] C04 | Run=1 | D=0.750000 m | SEARCH_LIMIT        | Time=8634.092 ms | A*=18055 | SOC=N/A
+[073/240] C01 | Run=1 | D=0.800000 m | SOLVED              | Time=447.415 ms | A*=1178 | SOC=23
+[074/240] C02 | Run=1 | D=0.800000 m | SOLVED              | Time=406.653 ms | A*=906 | SOC=20
+[075/240] C03 | Run=1 | D=0.800000 m | SEARCH_LIMIT        | Time=8966.620 ms | A*=18791 | SOC=N/A
+[076/240] C04 | Run=1 | D=0.800000 m | SEARCH_LIMIT        | Time=8593.148 ms | A*=18055 | SOC=N/A
+[077/240] C01 | Run=1 | D=1.000000 m | SOLVED              | Time=441.107 ms | A*=1178 | SOC=23
+[078/240] C02 | Run=1 | D=1.000000 m | SOLVED              | Time=400.338 ms | A*=906 | SOC=20
+[079/240] C03 | Run=1 | D=1.000000 m | SEARCH_LIMIT        | Time=9010.328 ms | A*=18791 | SOC=N/A
+[080/240] C04 | Run=1 | D=1.000000 m | SEARCH_LIMIT        | Time=8676.774 ms | A*=18055 | SOC=N/A
+[081/240] C01 | Run=2 | D=0.000000 m | SOLVED              | Time=1.274 ms | A*=4 | SOC=21
+[082/240] C02 | Run=2 | D=0.000000 m | SOLVED              | Time=5.326 ms | A*=16 | SOC=18
+[083/240] C03 | Run=2 | D=0.000000 m | SOLVED              | Time=10.401 ms | A*=30 | SOC=27
+[084/240] C04 | Run=2 | D=0.000000 m | SOLVED              | Time=30.367 ms | A*=75 | SOC=37
+[085/240] C01 | Run=2 | D=0.100000 m | SOLVED              | Time=1.331 ms | A*=4 | SOC=21
+[086/240] C02 | Run=2 | D=0.100000 m | SOLVED              | Time=5.636 ms | A*=16 | SOC=18
+[087/240] C03 | Run=2 | D=0.100000 m | SOLVED              | Time=11.200 ms | A*=30 | SOC=27
+[088/240] C04 | Run=2 | D=0.100000 m | SOLVED              | Time=33.435 ms | A*=75 | SOC=37
+[089/240] C01 | Run=2 | D=0.200000 m | SOLVED              | Time=1.321 ms | A*=4 | SOC=21
+[090/240] C02 | Run=2 | D=0.200000 m | SOLVED              | Time=5.456 ms | A*=16 | SOC=18
+[091/240] C03 | Run=2 | D=0.200000 m | SOLVED              | Time=10.956 ms | A*=30 | SOC=27
+[092/240] C04 | Run=2 | D=0.200000 m | SOLVED              | Time=34.082 ms | A*=75 | SOC=37
+[093/240] C01 | Run=2 | D=0.300000 m | SOLVED              | Time=1.312 ms | A*=4 | SOC=21
+[094/240] C02 | Run=2 | D=0.300000 m | SOLVED              | Time=5.544 ms | A*=16 | SOC=18
+[095/240] C03 | Run=2 | D=0.300000 m | SOLVED              | Time=11.020 ms | A*=30 | SOC=27
+[096/240] C04 | Run=2 | D=0.300000 m | SOLVED              | Time=33.642 ms | A*=75 | SOC=37
+[097/240] C01 | Run=2 | D=0.352553 m | SOLVED              | Time=1.321 ms | A*=4 | SOC=21
+[098/240] C02 | Run=2 | D=0.352553 m | SOLVED              | Time=5.464 ms | A*=16 | SOC=18
+[099/240] C03 | Run=2 | D=0.352553 m | SOLVED              | Time=10.936 ms | A*=30 | SOC=27
+[100/240] C04 | Run=2 | D=0.352553 m | SOLVED              | Time=33.456 ms | A*=75 | SOC=37
+[101/240] C01 | Run=2 | D=0.353553 m | SOLVED              | Time=1.347 ms | A*=4 | SOC=21
+[102/240] C02 | Run=2 | D=0.353553 m | SOLVED              | Time=5.530 ms | A*=16 | SOC=18
+[103/240] C03 | Run=2 | D=0.353553 m | SOLVED              | Time=10.978 ms | A*=30 | SOC=27
+[104/240] C04 | Run=2 | D=0.353553 m | SOLVED              | Time=34.120 ms | A*=75 | SOC=37
+[105/240] C01 | Run=2 | D=0.354553 m | SOLVED              | Time=6.222 ms | A*=18 | SOC=22
+[106/240] C02 | Run=2 | D=0.354553 m | SOLVED              | Time=5.490 ms | A*=16 | SOC=18
+[107/240] C03 | Run=2 | D=0.354553 m | SOLVED              | Time=20.290 ms | A*=51 | SOC=28
+[108/240] C04 | Run=2 | D=0.354553 m | SOLVED              | Time=108.877 ms | A*=235 | SOC=38
+[109/240] C01 | Run=2 | D=0.424264 m | SOLVED              | Time=6.217 ms | A*=18 | SOC=22
+[110/240] C02 | Run=2 | D=0.424264 m | SOLVED              | Time=5.405 ms | A*=16 | SOC=18
+[111/240] C03 | Run=2 | D=0.424264 m | SOLVED              | Time=20.166 ms | A*=51 | SOC=28
+[112/240] C04 | Run=2 | D=0.424264 m | SOLVED              | Time=110.965 ms | A*=235 | SOC=38
+[113/240] C01 | Run=2 | D=0.450000 m | SOLVED              | Time=6.414 ms | A*=18 | SOC=22
+[114/240] C02 | Run=2 | D=0.450000 m | SOLVED              | Time=5.442 ms | A*=16 | SOC=18
+[115/240] C03 | Run=2 | D=0.450000 m | SOLVED              | Time=19.904 ms | A*=51 | SOC=28
+[116/240] C04 | Run=2 | D=0.450000 m | SOLVED              | Time=111.851 ms | A*=235 | SOC=38
+[117/240] C01 | Run=2 | D=0.499000 m | SOLVED              | Time=6.299 ms | A*=18 | SOC=22
+[118/240] C02 | Run=2 | D=0.499000 m | SOLVED              | Time=5.529 ms | A*=16 | SOC=18
+[119/240] C03 | Run=2 | D=0.499000 m | SOLVED              | Time=20.466 ms | A*=51 | SOC=28
+[120/240] C04 | Run=2 | D=0.499000 m | SOLVED              | Time=110.158 ms | A*=235 | SOC=38
+[121/240] C01 | Run=2 | D=0.500000 m | SOLVED              | Time=6.331 ms | A*=18 | SOC=22
+[122/240] C02 | Run=2 | D=0.500000 m | SOLVED              | Time=5.548 ms | A*=16 | SOC=18
+[123/240] C03 | Run=2 | D=0.500000 m | SOLVED              | Time=20.056 ms | A*=51 | SOC=28
+[124/240] C04 | Run=2 | D=0.500000 m | SOLVED              | Time=109.075 ms | A*=235 | SOC=38
+[125/240] C01 | Run=2 | D=0.501000 m | SOLVED              | Time=30.482 ms | A*=85 | SOC=22
+[126/240] C02 | Run=2 | D=0.501000 m | SOLVED              | Time=209.790 ms | A*=480 | SOC=20
+[127/240] C03 | Run=2 | D=0.501000 m | SOLVED              | Time=1934.741 ms | A*=4072 | SOC=30
+[128/240] C04 | Run=2 | D=0.501000 m | SEARCH_LIMIT        | Time=9329.536 ms | A*=18375 | SOC=N/A
+[129/240] C01 | Run=2 | D=0.550000 m | SOLVED              | Time=31.358 ms | A*=85 | SOC=22
+[130/240] C02 | Run=2 | D=0.550000 m | SOLVED              | Time=203.662 ms | A*=480 | SOC=20
+[131/240] C03 | Run=2 | D=0.550000 m | SOLVED              | Time=1914.970 ms | A*=4072 | SOC=30
+[132/240] C04 | Run=2 | D=0.550000 m | SEARCH_LIMIT        | Time=9276.263 ms | A*=18375 | SOC=N/A
+[133/240] C01 | Run=2 | D=0.600000 m | SOLVED              | Time=30.781 ms | A*=85 | SOC=22
+[134/240] C02 | Run=2 | D=0.600000 m | SOLVED              | Time=204.556 ms | A*=480 | SOC=20
+[135/240] C03 | Run=2 | D=0.600000 m | SOLVED              | Time=1896.209 ms | A*=4072 | SOC=30
+[136/240] C04 | Run=2 | D=0.600000 m | SEARCH_LIMIT        | Time=9297.512 ms | A*=18375 | SOC=N/A
+[137/240] C01 | Run=2 | D=0.706107 m | SOLVED              | Time=30.827 ms | A*=85 | SOC=22
+[138/240] C02 | Run=2 | D=0.706107 m | SOLVED              | Time=210.635 ms | A*=480 | SOC=20
+[139/240] C03 | Run=2 | D=0.706107 m | SOLVED              | Time=1911.434 ms | A*=4072 | SOC=30
+[140/240] C04 | Run=2 | D=0.706107 m | SEARCH_LIMIT        | Time=9481.230 ms | A*=18375 | SOC=N/A
+[141/240] C01 | Run=2 | D=0.707107 m | SOLVED              | Time=30.368 ms | A*=85 | SOC=22
+[142/240] C02 | Run=2 | D=0.707107 m | SOLVED              | Time=205.650 ms | A*=480 | SOC=20
+[143/240] C03 | Run=2 | D=0.707107 m | SOLVED              | Time=1935.453 ms | A*=4072 | SOC=30
+[144/240] C04 | Run=2 | D=0.707107 m | SEARCH_LIMIT        | Time=9531.172 ms | A*=18375 | SOC=N/A
+[145/240] C01 | Run=2 | D=0.708107 m | SOLVED              | Time=439.806 ms | A*=1178 | SOC=23
+[146/240] C02 | Run=2 | D=0.708107 m | SOLVED              | Time=403.471 ms | A*=906 | SOC=20
+[147/240] C03 | Run=2 | D=0.708107 m | SEARCH_LIMIT        | Time=9218.698 ms | A*=18791 | SOC=N/A
+[148/240] C04 | Run=2 | D=0.708107 m | SEARCH_LIMIT        | Time=8968.069 ms | A*=18055 | SOC=N/A
+[149/240] C01 | Run=2 | D=0.750000 m | SOLVED              | Time=450.660 ms | A*=1178 | SOC=23
+[150/240] C02 | Run=2 | D=0.750000 m | SOLVED              | Time=403.560 ms | A*=906 | SOC=20
+[151/240] C03 | Run=2 | D=0.750000 m | SEARCH_LIMIT        | Time=9116.152 ms | A*=18791 | SOC=N/A
+[152/240] C04 | Run=2 | D=0.750000 m | SEARCH_LIMIT        | Time=8683.642 ms | A*=18055 | SOC=N/A
+[153/240] C01 | Run=2 | D=0.800000 m | SOLVED              | Time=439.216 ms | A*=1178 | SOC=23
+[154/240] C02 | Run=2 | D=0.800000 m | SOLVED              | Time=397.788 ms | A*=906 | SOC=20
+[155/240] C03 | Run=2 | D=0.800000 m | SEARCH_LIMIT        | Time=9003.633 ms | A*=18791 | SOC=N/A
+[156/240] C04 | Run=2 | D=0.800000 m | SEARCH_LIMIT        | Time=8673.553 ms | A*=18055 | SOC=N/A
+[157/240] C01 | Run=2 | D=1.000000 m | SOLVED              | Time=440.863 ms | A*=1178 | SOC=23
+[158/240] C02 | Run=2 | D=1.000000 m | SOLVED              | Time=401.477 ms | A*=906 | SOC=20
+[159/240] C03 | Run=2 | D=1.000000 m | SEARCH_LIMIT        | Time=8980.461 ms | A*=18791 | SOC=N/A
+[160/240] C04 | Run=2 | D=1.000000 m | SEARCH_LIMIT        | Time=8652.534 ms | A*=18055 | SOC=N/A
+[161/240] C01 | Run=3 | D=0.000000 m | SOLVED              | Time=1.268 ms | A*=4 | SOC=21
+[162/240] C02 | Run=3 | D=0.000000 m | SOLVED              | Time=5.256 ms | A*=16 | SOC=18
+[163/240] C03 | Run=3 | D=0.000000 m | SOLVED              | Time=10.417 ms | A*=30 | SOC=27
+[164/240] C04 | Run=3 | D=0.000000 m | SOLVED              | Time=30.760 ms | A*=75 | SOC=37
+[165/240] C01 | Run=3 | D=0.100000 m | SOLVED              | Time=1.331 ms | A*=4 | SOC=21
+[166/240] C02 | Run=3 | D=0.100000 m | SOLVED              | Time=5.456 ms | A*=16 | SOC=18
+[167/240] C03 | Run=3 | D=0.100000 m | SOLVED              | Time=11.146 ms | A*=30 | SOC=27
+[168/240] C04 | Run=3 | D=0.100000 m | SOLVED              | Time=35.555 ms | A*=75 | SOC=37
+[169/240] C01 | Run=3 | D=0.200000 m | SOLVED              | Time=1.370 ms | A*=4 | SOC=21
+[170/240] C02 | Run=3 | D=0.200000 m | SOLVED              | Time=5.470 ms | A*=16 | SOC=18
+[171/240] C03 | Run=3 | D=0.200000 m | SOLVED              | Time=10.893 ms | A*=30 | SOC=27
+[172/240] C04 | Run=3 | D=0.200000 m | SOLVED              | Time=33.558 ms | A*=75 | SOC=37
+[173/240] C01 | Run=3 | D=0.300000 m | SOLVED              | Time=1.362 ms | A*=4 | SOC=21
+[174/240] C02 | Run=3 | D=0.300000 m | SOLVED              | Time=5.446 ms | A*=16 | SOC=18
+[175/240] C03 | Run=3 | D=0.300000 m | SOLVED              | Time=11.033 ms | A*=30 | SOC=27
+[176/240] C04 | Run=3 | D=0.300000 m | SOLVED              | Time=33.466 ms | A*=75 | SOC=37
+[177/240] C01 | Run=3 | D=0.352553 m | SOLVED              | Time=1.349 ms | A*=4 | SOC=21
+[178/240] C02 | Run=3 | D=0.352553 m | SOLVED              | Time=5.480 ms | A*=16 | SOC=18
+[179/240] C03 | Run=3 | D=0.352553 m | SOLVED              | Time=11.006 ms | A*=30 | SOC=27
+[180/240] C04 | Run=3 | D=0.352553 m | SOLVED              | Time=33.484 ms | A*=75 | SOC=37
+[181/240] C01 | Run=3 | D=0.353553 m | SOLVED              | Time=1.318 ms | A*=4 | SOC=21
+[182/240] C02 | Run=3 | D=0.353553 m | SOLVED              | Time=5.386 ms | A*=16 | SOC=18
+[183/240] C03 | Run=3 | D=0.353553 m | SOLVED              | Time=10.935 ms | A*=30 | SOC=27
+[184/240] C04 | Run=3 | D=0.353553 m | SOLVED              | Time=34.118 ms | A*=75 | SOC=37
+[185/240] C01 | Run=3 | D=0.354553 m | SOLVED              | Time=6.227 ms | A*=18 | SOC=22
+[186/240] C02 | Run=3 | D=0.354553 m | SOLVED              | Time=5.499 ms | A*=16 | SOC=18
+[187/240] C03 | Run=3 | D=0.354553 m | SOLVED              | Time=20.342 ms | A*=51 | SOC=28
+[188/240] C04 | Run=3 | D=0.354553 m | SOLVED              | Time=111.782 ms | A*=235 | SOC=38
+[189/240] C01 | Run=3 | D=0.424264 m | SOLVED              | Time=6.220 ms | A*=18 | SOC=22
+[190/240] C02 | Run=3 | D=0.424264 m | SOLVED              | Time=5.401 ms | A*=16 | SOC=18
+[191/240] C03 | Run=3 | D=0.424264 m | SOLVED              | Time=20.188 ms | A*=51 | SOC=28
+[192/240] C04 | Run=3 | D=0.424264 m | SOLVED              | Time=110.095 ms | A*=235 | SOC=38
+[193/240] C01 | Run=3 | D=0.450000 m | SOLVED              | Time=6.279 ms | A*=18 | SOC=22
+[194/240] C02 | Run=3 | D=0.450000 m | SOLVED              | Time=5.443 ms | A*=16 | SOC=18
+[195/240] C03 | Run=3 | D=0.450000 m | SOLVED              | Time=20.159 ms | A*=51 | SOC=28
+[196/240] C04 | Run=3 | D=0.450000 m | SOLVED              | Time=111.446 ms | A*=235 | SOC=38
+[197/240] C01 | Run=3 | D=0.499000 m | SOLVED              | Time=6.159 ms | A*=18 | SOC=22
+[198/240] C02 | Run=3 | D=0.499000 m | SOLVED              | Time=5.585 ms | A*=16 | SOC=18
+[199/240] C03 | Run=3 | D=0.499000 m | SOLVED              | Time=20.139 ms | A*=51 | SOC=28
+[200/240] C04 | Run=3 | D=0.499000 m | SOLVED              | Time=109.859 ms | A*=235 | SOC=38
+[201/240] C01 | Run=3 | D=0.500000 m | SOLVED              | Time=6.305 ms | A*=18 | SOC=22
+[202/240] C02 | Run=3 | D=0.500000 m | SOLVED              | Time=5.397 ms | A*=16 | SOC=18
+[203/240] C03 | Run=3 | D=0.500000 m | SOLVED              | Time=20.840 ms | A*=51 | SOC=28
+[204/240] C04 | Run=3 | D=0.500000 m | SOLVED              | Time=114.134 ms | A*=235 | SOC=38
+[205/240] C01 | Run=3 | D=0.501000 m | SOLVED              | Time=30.949 ms | A*=85 | SOC=22
+[206/240] C02 | Run=3 | D=0.501000 m | SOLVED              | Time=210.035 ms | A*=480 | SOC=20
+[207/240] C03 | Run=3 | D=0.501000 m | SOLVED              | Time=1889.325 ms | A*=4072 | SOC=30
+[208/240] C04 | Run=3 | D=0.501000 m | SEARCH_LIMIT        | Time=9216.832 ms | A*=18375 | SOC=N/A
+[209/240] C01 | Run=3 | D=0.550000 m | SOLVED              | Time=30.762 ms | A*=85 | SOC=22
+[210/240] C02 | Run=3 | D=0.550000 m | SOLVED              | Time=207.122 ms | A*=480 | SOC=20
+[211/240] C03 | Run=3 | D=0.550000 m | SOLVED              | Time=1896.675 ms | A*=4072 | SOC=30
+[212/240] C04 | Run=3 | D=0.550000 m | SEARCH_LIMIT        | Time=9281.986 ms | A*=18375 | SOC=N/A
+[213/240] C01 | Run=3 | D=0.600000 m | SOLVED              | Time=30.345 ms | A*=85 | SOC=22
+[214/240] C02 | Run=3 | D=0.600000 m | SOLVED              | Time=207.264 ms | A*=480 | SOC=20
+[215/240] C03 | Run=3 | D=0.600000 m | SOLVED              | Time=1904.403 ms | A*=4072 | SOC=30
+[216/240] C04 | Run=3 | D=0.600000 m | SEARCH_LIMIT        | Time=9330.190 ms | A*=18375 | SOC=N/A
+[217/240] C01 | Run=3 | D=0.706107 m | SOLVED              | Time=31.052 ms | A*=85 | SOC=22
+[218/240] C02 | Run=3 | D=0.706107 m | SOLVED              | Time=212.074 ms | A*=480 | SOC=20
+[219/240] C03 | Run=3 | D=0.706107 m | SOLVED              | Time=1906.644 ms | A*=4072 | SOC=30
+[220/240] C04 | Run=3 | D=0.706107 m | SEARCH_LIMIT        | Time=9331.863 ms | A*=18375 | SOC=N/A
+[221/240] C01 | Run=3 | D=0.707107 m | SOLVED              | Time=31.282 ms | A*=85 | SOC=22
+[222/240] C02 | Run=3 | D=0.707107 m | SOLVED              | Time=209.421 ms | A*=480 | SOC=20
+[223/240] C03 | Run=3 | D=0.707107 m | SOLVED              | Time=1899.538 ms | A*=4072 | SOC=30
+[224/240] C04 | Run=3 | D=0.707107 m | SEARCH_LIMIT        | Time=9357.136 ms | A*=18375 | SOC=N/A
+[225/240] C01 | Run=3 | D=0.708107 m | SOLVED              | Time=439.965 ms | A*=1178 | SOC=23
+[226/240] C02 | Run=3 | D=0.708107 m | SOLVED              | Time=402.860 ms | A*=906 | SOC=20
+[227/240] C03 | Run=3 | D=0.708107 m | SEARCH_LIMIT        | Time=8985.477 ms | A*=18791 | SOC=N/A
+[228/240] C04 | Run=3 | D=0.708107 m | SEARCH_LIMIT        | Time=8598.454 ms | A*=18055 | SOC=N/A
+[229/240] C01 | Run=3 | D=0.750000 m | SOLVED              | Time=434.762 ms | A*=1178 | SOC=23
+[230/240] C02 | Run=3 | D=0.750000 m | SOLVED              | Time=403.272 ms | A*=906 | SOC=20
+[231/240] C03 | Run=3 | D=0.750000 m | SEARCH_LIMIT        | Time=8981.705 ms | A*=18791 | SOC=N/A
+[232/240] C04 | Run=3 | D=0.750000 m | SEARCH_LIMIT        | Time=8699.947 ms | A*=18055 | SOC=N/A
+[233/240] C01 | Run=3 | D=0.800000 m | SOLVED              | Time=442.043 ms | A*=1178 | SOC=23
+[234/240] C02 | Run=3 | D=0.800000 m | SOLVED              | Time=394.528 ms | A*=906 | SOC=20
+[235/240] C03 | Run=3 | D=0.800000 m | SEARCH_LIMIT        | Time=8963.053 ms | A*=18791 | SOC=N/A
+[236/240] C04 | Run=3 | D=0.800000 m | SEARCH_LIMIT        | Time=8750.729 ms | A*=18055 | SOC=N/A
+[237/240] C01 | Run=3 | D=1.000000 m | SOLVED              | Time=446.246 ms | A*=1178 | SOC=23
+[238/240] C02 | Run=3 | D=1.000000 m | SOLVED              | Time=400.924 ms | A*=906 | SOC=20
+[239/240] C03 | Run=3 | D=1.000000 m | SEARCH_LIMIT        | Time=8970.717 ms | A*=18791 | SOC=N/A
+[240/240] C04 | Run=3 | D=1.000000 m | SEARCH_LIMIT        | Time=8659.174 ms | A*=18055 | SOC=N/A
+
+===== SCENARIO SUMMARY =====
+
+C01 | Official Arena
+Completed: 60
+  SOLVED: 60
+Highest fully solved clearance: 1.000000000 m
+
+C02 | Open Swap
+Completed: 60
+  SOLVED: 60
+Highest fully solved clearance: 1.000000000 m
+
+C03 | Open Crossing
+Completed: 60
+  SEARCH_LIMIT: 12
+  SOLVED: 48
+Highest fully solved clearance: 0.707106781 m
+
+C04 | Four-way Crossing
+Completed: 60
+  SEARCH_LIMIT: 27
+  SOLVED: 33
+Highest fully solved clearance: 0.500000000 m
+
+===== GEOMETRIC BOUNDARY ANALYSIS =====
+C01 | G01 | D=0.353553 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 4.665
+  A* call ratio: 4.500
+  SOC: 21.000 / 21.000 / 22.000
+C01 | G02 | D=0.500000 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 4.943
+  A* call ratio: 4.722
+  SOC: 22.000 / 22.000 / 22.000
+C01 | G03 | D=0.707107 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 14.314
+  A* call ratio: 13.859
+  SOC: 22.000 / 22.000 / 23.000
+C02 | G01 | D=0.353553 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 1.006
+  A* call ratio: 1.000
+  SOC: 18.000 / 18.000 / 18.000
+C02 | G02 | D=0.500000 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 37.843
+  A* call ratio: 30.000
+  SOC: 18.000 / 18.000 / 20.000
+C02 | G03 | D=0.707107 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 1.925
+  A* call ratio: 1.887
+  SOC: 20.000 / 20.000 / 20.000
+C03 | G01 | D=0.353553 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 1.841
+  A* call ratio: 1.700
+  SOC: 27.000 / 27.000 / 28.000
+C03 | G02 | D=0.500000 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 93.804
+  A* call ratio: 79.843
+  SOC: 28.000 / 28.000 / 30.000
+C03 | G03 | D=0.707107 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 0.0%
+  Runtime ratio: N/A
+  A* call ratio: N/A
+  SOC: 30.000 / 30.000 / N/A
+C04 | G01 | D=0.353553 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 100.0%
+  Runtime ratio: 3.291
+  A* call ratio: 3.133
+  SOC: 37.000 / 37.000 / 38.000
+C04 | G02 | D=0.500000 m
+  Solved rate (below / exact / above): 100.0% / 100.0% / 0.0%
+  Runtime ratio: N/A
+  A* call ratio: N/A
+  SOC: 38.000 / 38.000 / N/A
+C04 | G03 | D=0.707107 m
+  Solved rate (below / exact / above): 0.0% / 0.0% / 0.0%
+  Runtime ratio: N/A
+  A* call ratio: N/A
+  SOC: N/A / N/A / N/A
+
+===== CONSISTENCY AUDIT =====
+Official baseline: PASS
+SOC monotonicity violations: 0
+
+===== FINAL INTEGRITY CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+
+===== FINAL RESULT =====
+Completed: 240/240
+SOLVED                : 201
+SEARCH_LIMIT          : 39
+TIMEOUT               : 0
+NO_SOLUTION           : 0
+ENDPOINT_INFEASIBLE   : 0
+UNSAFE                : 0
+ERROR                 : 0
+Summary groups: 80/80
+Boundary comparisons: 12/12
+Elapsed: 431.805 s
+Samples CSV: /home/msc_iot/group36_ws/Lab8/results/m7/03_clearance_samples.csv
+Results JSON: /home/msc_iot/group36_ws/Lab8/results/m7/03_clearance_results.json
+Summary CSV: /home/msc_iot/group36_ws/Lab8/results/m7/03_clearance_summary.csv
+Summary JSON: /home/msc_iot/group36_ws/Lab8/results/m7/03_clearance_summary.json
+Boundary CSV: /home/msc_iot/group36_ws/Lab8/results/m7/03_clearance_boundaries.csv
+
+M7 CLEARANCE SWEEP: PASS

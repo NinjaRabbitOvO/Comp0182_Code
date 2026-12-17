@@ -1,0 +1,35 @@
+{
+  "bag_messages": 46416,
+  "bag_topic_counts": {
+    "/rosout": 326,
+    "/tb_lab8_a/cmd_vel_smoothed": 2394,
+    "/clock": 1734,
+    "/tb_lab8_a/cmd_vel": 2394,
+    "/tf": 18662,
+    "/tb_lab8_b/amcl_pose": 227,
+    "/tb_lab8_a/odom": 5098,
+    "/tb_lab8_b/odom": 5098,
+    "/tf_static": 2,
+    "/tb_lab8_b/cmd_vel_smoothed": 2685,
+    "/tb_lab8_b/cmd_vel": 2685,
+    "/tb_lab8_b/cmd_vel_nav": 2615,
+    "/tb_lab8_a/cmd_vel_nav": 2309,
+    "/tb_lab8_a/amcl_pose": 187
+  },
+  "passed": true,
+  "log_result": "GAZEBO PASS: both goals confirmed; 20 moves; 7 paired steps; minimum observed separation 0.483 m; wall time 172.9 s",
+  "overlap_sim_s_by_step": {
+    "1": 7.3,
+    "2": 11.3,
+    "3": 7.4,
+    "4": 5.6,
+    "8": 10.1,
+    "9": 5.1,
+    "10": 11.4
+  },
+  "overlap_sim_s": 58.2,
+  "moves": 20,
+  "paired_steps": 7,
+  "min_observed_gap_m": 0.483,
+  "executor_wall_s": 172.9
+}

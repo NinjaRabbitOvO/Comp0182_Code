@@ -1,0 +1,90 @@
+[36m==>[0m Lab 8: Multi-agent path planning
+[36m==>[0m Command: [33mlocalise[0m
+
+Configuration: /tmp/course/.env
+Simulation robots: config/field_swap_r8_r1.yaml
+Map: /tmp/course/maps/field-320x300/field.yaml
+
+[36mROS variables:[0m
+  ROS_DOMAIN_ID: [33m116[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mfalse[0m (source: .env)
+  CAMERA: [33mfalse[0m (source: .env)
+  DEMO: [33mconcurrent[0m (source: Makefile default)
+
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-11-01-27-44-453688-00eb87fbb456-905
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [map_server-1]: process started with pid [915]
+[INFO] [lifecycle_manager-2]: process started with pid [917]
+[INFO] [amcl-3]: process started with pid [919]
+[INFO] [lifecycle_manager-4]: process started with pid [921]
+[INFO] [amcl-5]: process started with pid [923]
+[INFO] [lifecycle_manager-6]: process started with pid [925]
+[lifecycle_manager-6] [INFO] [1796952464.667610199] [tb_lab8_b.lifecycle_manager_localisation]: Creating
+[lifecycle_manager-6] [INFO] [1796952464.670117699] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-2] [INFO] [1796952464.671497166] [lifecycle_manager_map]: Creating
+[lifecycle_manager-2] [INFO] [1796952464.675389388] [lifecycle_manager_map]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-4] [INFO] [1796952464.676217203] [tb_lab8_a.lifecycle_manager_localisation]: Creating
+[map_server-1] [INFO] [1796952464.676821192] [map_server]: 
+[map_server-1] 	map_server lifecycle node launched. 
+[map_server-1] 	Waiting on external lifecycle transitions to activate
+[map_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-1] [INFO] [1796952464.676937996] [map_server]: Creating
+[lifecycle_manager-4] [INFO] [1796952464.680020051] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[amcl-5] [INFO] [1796952464.680517509] [tb_lab8_b.amcl]: 
+[amcl-5] 	amcl lifecycle node launched. 
+[amcl-5] 	Waiting on external lifecycle transitions to activate
+[amcl-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-5] [INFO] [1796952464.680948023] [tb_lab8_b.amcl]: Creating
+[amcl-3] [INFO] [1796952464.683238360] [tb_lab8_a.amcl]: 
+[amcl-3] 	amcl lifecycle node launched. 
+[amcl-3] 	Waiting on external lifecycle transitions to activate
+[amcl-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-3] [INFO] [1796952464.683526015] [tb_lab8_a.amcl]: Creating
+[lifecycle_manager-6] [INFO] [1796952464.736565321] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-6] [INFO] [1796952464.736609699] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-5] [INFO] [1796952464.736963170] [tb_lab8_b.amcl]: Configuring
+[amcl-5] [INFO] [1796952464.737063577] [tb_lab8_b.amcl]: initTransforms
+[amcl-5] [INFO] [1796952464.745056636] [tb_lab8_b.amcl]: initPubSub
+[amcl-5] [INFO] [1796952464.748556557] [tb_lab8_b.amcl]: Subscribed to map topic.
+[lifecycle_manager-6] [INFO] [1796952464.751341422] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mActivating amcl[0m[0m
+[amcl-5] [INFO] [1796952464.751536682] [tb_lab8_b.amcl]: Activating
+[amcl-5] [INFO] [1796952464.751565911] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1796952464.751669027] [tb_lab8_b.amcl]: Setting pose (0.000000): 0.925 2.445 -1.571
+[amcl-5] [INFO] [1796952464.751920635] [tb_lab8_b.amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-6] [INFO] [1796952464.753589617] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-4] [INFO] [1796952465.667710800] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-4] [INFO] [1796952465.667753255] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-3] [INFO] [1796952465.667984953] [tb_lab8_a.amcl]: Configuring
+[amcl-3] [INFO] [1796952465.668092761] [tb_lab8_a.amcl]: initTransforms
+[amcl-3] [INFO] [1796952465.673789885] [tb_lab8_a.amcl]: initPubSub
+[amcl-3] [INFO] [1796952465.676503203] [tb_lab8_a.amcl]: Subscribed to map topic.
+[lifecycle_manager-4] [INFO] [1796952465.679494743] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mActivating amcl[0m[0m
+[amcl-3] [INFO] [1796952465.679709274] [tb_lab8_a.amcl]: Activating
+[amcl-3] [INFO] [1796952465.679730409] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1796952465.679773498] [tb_lab8_a.amcl]: Setting pose (2.000000): 2.275 0.690 1.571
+[amcl-3] [INFO] [1796952465.680024355] [tb_lab8_a.amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-4] [INFO] [1796952465.682035721] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-2] [INFO] [1796952465.992994962] [lifecycle_manager_map]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-2] [INFO] [1796952465.993055183] [lifecycle_manager_map]: [34m[1mConfiguring map_server[0m[0m
+[map_server-1] [INFO] [1796952465.994978860] [map_server]: Configuring
+[map_server-1] [INFO] [1796952465.995063362] [map_io]: Loading yaml file: /tmp/course/maps/field-320x300/field.yaml
+[map_server-1] [INFO] [1796952466.001309240] [map_io]: resolution: 0.025
+[map_server-1] [INFO] [1796952466.001371545] [map_io]: origin[0]: -0.15
+[map_server-1] [INFO] [1796952466.001377049] [map_io]: origin[1]: -0.15
+[map_server-1] [INFO] [1796952466.001379592] [map_io]: origin[2]: 0
+[map_server-1] [INFO] [1796952466.001381794] [map_io]: free_thresh: 0.196
+[map_server-1] [INFO] [1796952466.001383915] [map_io]: occupied_thresh: 0.65
+[map_server-1] [INFO] [1796952466.001387842] [map_io]: mode: trinary
+[map_server-1] [INFO] [1796952466.001391279] [map_io]: negate: 0
+[map_server-1] [INFO] [1796952466.001584115] [map_io]: Loading image_file: /tmp/course/maps/field-320x300/field.pgm
+[map_server-1] [INFO] [1796952466.017595749] [map_io]: Read map /tmp/course/maps/field-320x300/field.pgm: 140 X 132 map @ 0.025 m/cell
+[lifecycle_manager-2] [INFO] [1796952466.021329878] [lifecycle_manager_map]: [34m[1mActivating map_server[0m[0m
+[map_server-1] [INFO] [1796952466.021491449] [map_server]: Activating
+[map_server-1] [INFO] [1796952466.021616144] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-5] [INFO] [1796952466.021771162] [tb_lab8_b.amcl]: Received a 140 X 132 map @ 0.025 m/pix
+[amcl-3] [INFO] [1796952466.021792155] [tb_lab8_a.amcl]: Received a 140 X 132 map @ 0.025 m/pix
+[lifecycle_manager-2] [INFO] [1796952466.023187166] [lifecycle_manager_map]: [34m[1mManaged nodes are active[0m[0m
+[amcl-5] [INFO] [1796952466.032265340] [tb_lab8_b.amcl]: createLaserObject
+[amcl-3] [INFO] [1796952466.035466282] [tb_lab8_a.amcl]: createLaserObject

@@ -1,0 +1,13 @@
+test_01_full_schedule_execution (execution.tests.test_phase_coordinator.PhaseCoordinatorTests) ... ok
+test_02_wait_and_parked_preserved (execution.tests.test_phase_coordinator.PhaseCoordinatorTests) ... ok
+test_03_robot_b_failure_cancels_robot_a (execution.tests.test_phase_coordinator.PhaseCoordinatorTests) ... ok
+test_04_multiple_failures_cancel_remaining_goals (execution.tests.test_phase_coordinator.PhaseCoordinatorTests) ... ok
+test_05_rejected_goal_cancels_accepted_partner (execution.tests.test_phase_coordinator.PhaseCoordinatorTests) ... ok
+test_06_cancellation_timeout_is_reported (execution.tests.test_phase_coordinator.PhaseCoordinatorTests) ... ok
+test_07_abort_blocks_schedule_advance (execution.tests.test_phase_coordinator.PhaseCoordinatorTests) ... ok
+test_08_invalid_agent_failure_rejected (execution.tests.test_phase_coordinator.PhaseCoordinatorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.080s
+
+OK

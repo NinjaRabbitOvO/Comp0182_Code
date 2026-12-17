@@ -1,0 +1,84 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33msurvey-record[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: command line)
+  ROS_DOMAIN_ID: [33m119[0m (source: command line)
+  USE_SIM_TIME: [33mtrue[0m (source: command line)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: command line)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796910683.418787333] [tb_112.room_survey]: Opposite wall faces have insufficient measured span
+[INFO] [1796910683.428151988] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796910683.450656815] [tb_112.room_survey]: Nav2 goal (0.71, -0.07)
+[INFO] [1796910689.835012488] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.489, wall fit=0.82, L-wall support=1.00, orientation margin=0.198
+[INFO] [1796910689.846101823] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796910689.855610998] [tb_112.room_survey]: Nav2 goal (0.96, -0.67)
+[INFO] [1796910700.696690641] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.490, wall fit=0.80, L-wall support=1.00, orientation margin=0.210
+[INFO] [1796910700.751335590] [tb_112.room_survey]: Scanning R5
+[INFO] [1796910709.801064631] [tb_112.room_survey]: R5: turn clearance 0.290 m, required 0.170 m
+[INFO] [1796910718.312802122] [tb_112.room_survey]: R5: sweep complete, no sign confirmed
+[INFO] [1796910726.308443255] [tb_112.room_survey]: Leaving R5 via the common aisle
+[INFO] [1796910726.317764897] [tb_112.room_survey]: Nav2 goal (0.96, -0.62)
+[INFO] [1796910726.406696977] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.493, wall fit=0.77, L-wall support=1.00, orientation margin=0.205
+[INFO] [1796910726.490517640] [tb_112.room_survey]: Scanning R3
+[INFO] [1796910740.169847259] [tb_112.room_survey]: R3: turn clearance 0.241 m, required 0.170 m
+[INFO] [1796910748.681233862] [tb_112.room_survey]: R3: sweep complete, strawberry
+[INFO] [1796910761.351438873] [tb_112.room_survey]: Leaving R3 via the common aisle
+[INFO] [1796910761.366302014] [tb_112.room_survey]: Nav2 goal (1.06, -0.72)
+[INFO] [1796910762.043752072] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.491, wall fit=0.75, L-wall support=1.00, orientation margin=0.199
+[INFO] [1796910762.109261484] [tb_112.room_survey]: Scanning R2
+[INFO] [1796910779.481806065] [tb_112.room_survey]: R2: turn clearance 0.216 m, required 0.170 m
+[INFO] [1796910787.997471559] [tb_112.room_survey]: R2: sweep complete, apple
+[INFO] [1796910798.802232798] [tb_112.room_survey]: Leaving R2 via the common aisle
+[INFO] [1796910798.820785693] [tb_112.room_survey]: Nav2 goal (1.16, -0.02)
+[INFO] [1796910798.888938401] [tb_112.room_survey]: LiDAR scale x=0.488 y=0.492, wall fit=0.74, L-wall support=1.00, orientation margin=0.181
+[INFO] [1796910798.957013882] [tb_112.room_survey]: Scanning R1
+[INFO] [1796910815.941672543] [tb_112.room_survey]: R1: turn clearance 0.238 m, required 0.170 m
+[INFO] [1796910824.461578040] [tb_112.room_survey]: R1: sweep complete, banana
+[INFO] [1796910835.018456820] [tb_112.room_survey]: Leaving R1 via the common aisle
+[INFO] [1796910835.029331407] [tb_112.room_survey]: Nav2 goal (1.21, 0.68)
+[INFO] [1796910835.114532584] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.490, wall fit=0.75, L-wall support=1.00, orientation margin=0.158
+[INFO] [1796910835.166336319] [tb_112.room_survey]: Scanning R4
+[INFO] [1796910848.805676742] [tb_112.room_survey]: R4: turn clearance 0.183 m, required 0.170 m
+[WARN] [1796910851.023559601] [tb_112.room_survey]: R4: camera sweep covered 4/16 sectors
+[INFO] [1796910851.047789422] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.490, wall fit=0.73, L-wall support=1.00, orientation margin=0.189
+[INFO] [1796910851.106434237] [tb_112.room_survey]: Scanning R4
+[INFO] [1796910854.234729948] [tb_112.room_survey]: R4: turn clearance 0.187 m, required 0.170 m
+[WARN] [1796910860.645786138] [tb_112.room_survey]: R4: camera sweep covered 12/16 sectors
+[INFO] [1796910860.661519466] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.490, wall fit=0.75, L-wall support=1.00, orientation margin=0.203
+[INFO] [1796910860.704749146] [tb_112.room_survey]: Scanning R6
+[INFO] [1796910877.393589550] [tb_112.room_survey]: R6: turn clearance 0.290 m, required 0.170 m
+[INFO] [1796910885.913900917] [tb_112.room_survey]: R6: sweep complete, no sign confirmed
+[INFO] [1796910898.595510923] [tb_112.room_survey]: Leaving R6 via the common aisle
+[INFO] [1796910898.610192770] [tb_112.room_survey]: Nav2 goal (0.66, 0.63)
+[INFO] [1796910898.697576639] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.493, wall fit=0.75, L-wall support=1.00, orientation margin=0.206
+[INFO] [1796910898.769764775] [tb_112.room_survey]: Scanning R7
+[INFO] [1796910914.972789739] [tb_112.room_survey]: R7: turn clearance 0.213 m, required 0.170 m
+[INFO] [1796910923.486377983] [tb_112.room_survey]: R7: sweep complete, no sign confirmed
+[INFO] [1796910933.803688384] [tb_112.room_survey]: Leaving R7 via the common aisle
+[INFO] [1796910933.814165864] [tb_112.room_survey]: Nav2 goal (0.71, 0.03)
+[INFO] [1796910933.894808017] [tb_112.room_survey]: LiDAR scale x=0.488 y=0.493, wall fit=0.74, L-wall support=1.00, orientation margin=0.206
+[INFO] [1796910933.989948890] [tb_112.room_survey]: Scanning R8
+[INFO] [1796910951.369758659] [tb_112.room_survey]: R8: turn clearance 0.284 m, required 0.170 m
+[INFO] [1796910959.906148522] [tb_112.room_survey]: R8: sweep complete, no sign confirmed
+[INFO] [1796910973.705980052] [tb_112.room_survey]: Leaving R8 via the common aisle
+[INFO] [1796910973.726999613] [tb_112.room_survey]: Nav2 goal (0.71, -0.62)
+[INFO] [1796910973.811025603] [tb_112.room_survey]: LiDAR scale x=0.488 y=0.493, wall fit=0.71, L-wall support=1.00, orientation margin=0.205
+[INFO] [1796910973.828955286] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796910973.878867894] [tb_112.room_survey]: Nav2 goal (0.96, -0.32)
+[INFO] [1796910984.747215976] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.490, wall fit=0.73, L-wall support=1.00, orientation margin=0.199
+[INFO] [1796910984.799598879] [tb_112.room_survey]: Scanning R4
+[INFO] [1796910999.971191001] [tb_112.room_survey]: R4: turn clearance 0.182 m, required 0.170 m
+[INFO] [1796911008.483183748] [tb_112.room_survey]: R4: sweep complete, no sign confirmed
+[INFO] [1796911017.100897926] [tb_112.room_survey]: Leaving R4 via the common aisle
+[INFO] [1796911017.120209613] [tb_112.room_survey]: Nav2 goal (1.21, 0.63)
+[INFO] [1796911017.209732759] [tb_112.room_survey]: LiDAR scale x=0.490 y=0.490, wall fit=0.75, L-wall support=1.00, orientation margin=0.206
+[INFO] [1796911017.308714326] [tb_112.room_survey]: All 8 physical rooms scanned; parking in R3 (strawberry)
+[INFO] [1796911017.323580747] [tb_112.room_survey]: Nav2 goal (1.26, -0.67)
+[INFO] [1796911039.973474203] [tb_112.room_survey]: PARKED strawberry in R3; results /lab/survey-results/sim/field-R7-inflation020-20261210-135105/20261210-135120-934574
+Saved path video: /lab/survey-results/sim/field-R7-inflation020-20261210-135105/20261210-135120-934574/motion-6x.mp4
+Saved path video: /lab/survey-results/sim/field-R7-inflation020-20261210-135105/20261210-135120-934574/mapping-6x.mp4

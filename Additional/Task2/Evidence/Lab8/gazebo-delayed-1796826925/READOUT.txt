@@ -1,0 +1,29 @@
+Lab 8 delayed trial, 2026-12-09, MscIoT
+Result: both goals reached. 20 moves confirmed in 258.3 wall seconds. Minimum sampled map-TF centre separation: 0.483 m. No hold check tripped. A held during B's five-simulation-second delay at step 6. This run does not establish which threshold tripped in the earlier run.
+
+At step 4 A arrived first, then B was released. While B's action was active the executor evaluated A 2749 times using 411 different odometry timestamps. Peak linear speed was 0.0001193 m/s (limit 0.015), peak absolute angular speed 0.0127657 rad/s (limit 0.05), and peak map-position error 0.0263462 m (limit 0.115). Peaks occurred 0.133 s, 0.002 s and 0.475 s after the release event, respectively. The checks reuse the most recent available sensor sample. No independent Gazebo ground-truth poses were recorded. Previous failure log excerpts are in previous_step4.log.
+
+Reproduce on the remote course desktop, from a clean simulation:
+cd ~/lab8-extension.X7bPrDFo
+source /opt/ros/humble/setup.bash
+source ros2_ws/install/setup.bash
+source .env
+python3 -u run_gazebo_check.py delayed --record --rviz
+
+The runner starts its own Gazebo and Nav2 processes, waits for recorded sensor data, then executes scripts/execute_schedule.py --delay B 6 5 with --trace. Omit --rviz for a headless run. A new directory is printed at startup. The runner stops its processes and closes the bag on exit, including when the executor fails. On SSH, --rviz needs access to the logged-in desktop display. Both Nav2 controllers used 0.03 m xy tolerance. The recording changes add diagnostics without changing stop limits, waits or release ordering.
+
+Inspect this saved run on the robot-free command line:
+cd ~/lab8-extension.X7bPrDFo
+source /opt/ros/humble/setup.bash
+ros2 bag info results/gazebo-delayed-1796826925/bag
+python3 analyse_recording.py results/gazebo-delayed-1796826925
+
+Files:
+execution.log: timestamped releases, arrival confirmations and final result.
+hold_checks.csv: every hold check; wall_ns is host time; sim_ns and odom_ns are ROS simulation time. Velocities are magnitudes; separation and error are metres.
+step4_A_holding.csv: only the step-4 A hold checks while B's goal was being executed.
+handoff_feedback.csv: A's odometry and three velocity-command topics within two seconds of B's release, with signed velocity components and host-time offsets.
+analysis.json and bag-info.txt: threshold peaks, count of violations, actual recorded topics and message counts. Action-server status topics were requested but produced no bag entries; use nav.log and execution.log for goal transitions.
+bag/: SQLite rosbag2 with both robots' odometry and velocity commands, TF, static TF, AMCL poses, simulation clock and ROS logs.
+inputs/, source-files.tar.gz, versions.txt and settings.json: exact code, schedule, maps, run settings and software versions used. The existing course ROS overlay is required.
+SHA256SUMS: checksums of all evidence files.

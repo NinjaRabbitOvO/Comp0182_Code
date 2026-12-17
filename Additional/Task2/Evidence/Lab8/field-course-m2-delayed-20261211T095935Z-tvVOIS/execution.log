@@ -1,0 +1,23 @@
+[INFO] [1796983217.130116858] [lab8_schedule_executor]: PASS: both SIM navigation stacks ready
+[INFO] [1796983217.388539378] [lab8_schedule_executor]: step 1: B wait at [0.9250000000000386, 2.4450000834819217] sim_ns=21300000000
+[INFO] [1796983217.795920946] [lab8_schedule_executor]: step 1: release A to [2.2750000000000004, 1.23] sim_ns=21700000000
+[INFO] [1796983235.127217226] [lab8_schedule_executor]: step 1: A arrival confirmed sim_ns=39000000000
+[INFO] [1796983235.142184763] [lab8_schedule_executor]: step 2: B wait at [0.9250000000000386, 2.4450000834819217] sim_ns=39000000000
+[INFO] [1796983235.533704005] [lab8_schedule_executor]: step 2: release A to [0.9250000000000003, 1.23] sim_ns=39400000000
+[INFO] [1796983280.030597028] [lab8_schedule_executor]: step 2: A arrival confirmed sim_ns=83900000000
+[INFO] [1796983280.059188533] [lab8_schedule_executor]: step 3: A wait at [0.9250000000000003, 1.23] sim_ns=83900000000
+[INFO] [1796983280.436332450] [lab8_schedule_executor]: step 3: release B to [0.9250000000000003, 1.77] sim_ns=84300000000
+[INFO] [1796983301.643881684] [lab8_schedule_executor]: step 3: B arrival confirmed sim_ns=105500000000
+[INFO] [1796983301.658027970] [lab8_schedule_executor]: step 4: A wait at [0.9250000000000003, 1.23] sim_ns=105500000000
+[INFO] [1796983301.672340250] [lab8_schedule_executor]: step 4: delaying B for 5s; both hold sim_ns=105500000000
+[INFO] [1796983301.687029693] [lab8_schedule_executor]: Delay begin sim_ns=105500000000
+[INFO] [1796983306.635902276] [lab8_schedule_executor]: Delay end sim_ns=110500000000
+[INFO] [1796983307.058012457] [lab8_schedule_executor]: step 4: release B to [2.2750000000000004, 1.77] sim_ns=110900000000
+[INFO] [1796983352.403482757] [lab8_schedule_executor]: step 4: B arrival confirmed sim_ns=156200000000
+[INFO] [1796983352.418114389] [lab8_schedule_executor]: step 5: B wait at [2.2750000000000004, 1.77] sim_ns=156200000000
+[INFO] [1796983352.816218897] [lab8_schedule_executor]: step 5: release A to [0.9250000000000386, 2.4450000834819217] sim_ns=156600000000
+[INFO] [1796983394.793658625] [lab8_schedule_executor]: step 5: A arrival confirmed sim_ns=198500000000
+[INFO] [1796983394.810805229] [lab8_schedule_executor]: step 6: A wait at [0.9250000000000386, 2.4450000834819217] sim_ns=198500000000
+[INFO] [1796983395.199968641] [lab8_schedule_executor]: step 6: release B to [2.27500000000018, 0.6899999380044897] sim_ns=198900000000
+[INFO] [1796983435.336931254] [lab8_schedule_executor]: step 6: B arrival confirmed sim_ns=239000000000
+GAZEBO PASS: both goals confirmed; 6 moves; minimum observed separation 0.568 m; wall time 222.3 s

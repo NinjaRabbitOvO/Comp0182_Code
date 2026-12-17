@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(field_tf_audit)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(tf2_msgs REQUIRED)
+add_executable(field_tf_audit tf_sources.cpp)
+ament_target_dependencies(field_tf_audit rclcpp tf2_msgs)

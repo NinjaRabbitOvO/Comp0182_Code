@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/lab/survey-results/sim/six-retest-20261212-036406/validate.py", line 155, in <module>
+    run()
+  File "/lab/survey-results/sim/six-retest-20261212-036406/validate.py", line 121, in run
+    b=position()
+  File "/lab/survey-results/sim/six-retest-20261212-036406/validate.py", line 77, in position
+    result=subprocess.run(['gz','model','-m','tb_112','-p'],env=env,capture_output=True,text=True,check=True,timeout=12)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['gz', 'model', '-m', 'tb_112', '-p']' died with <Signals.SIGABRT: 6>.

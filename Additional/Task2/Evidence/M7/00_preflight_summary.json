@@ -1,0 +1,134 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-03T08:26:59.584091",
+  "python": "3.10.12",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "checks": [
+    {
+      "name": "File exists: exercises/space_time_astar.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "File exists: exercises/conflicts.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "File exists: exercises/cbs.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "File exists: results/schedule.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "File exists: results/verification/04_performance_summary.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "API signature inspection",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Official costmap metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Official costmap data",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Costmap dimensions",
+      "status": "PASS",
+      "detail": "18 x 18"
+    },
+    {
+      "name": "Official grid resolution",
+      "status": "PASS",
+      "detail": "0.5 m"
+    },
+    {
+      "name": "Round-trip dimensions",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Round-trip resolution",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Round-trip free cells",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Round-trip costmap data",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "CBS solution exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "CBS solution is conflict-free",
+      "status": "PASS",
+      "detail": "None"
+    },
+    {
+      "name": "Baseline SOC",
+      "status": "PASS",
+      "detail": "22"
+    },
+    {
+      "name": "Baseline makespan",
+      "status": "PASS",
+      "detail": "12"
+    },
+    {
+      "name": "Saved schedule reproduced",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "interfaces": {
+    "Grid": "(width: 'int', height: 'int', costs: 'tuple[int, ...]', resolution: 'float' = 1.0, origin: 'object' = <factory>, frame_id: 'str' = 'planning_grid', allow_diagonals: 'bool' = False) -> None",
+    "Grid.as_costmap": "(self, resolution=None, origin=None)",
+    "checked_grid": "(costmap)",
+    "CBS": "(nav2_cost_map: 'Costmap', starts: 'dict[str, Cell]', goals: 'dict[str, Cell]', low_level: 'Callable[..., Path]', max_expansions: 'int' = 10000, min_separation_m: 'float' = 0.0) -> None",
+    "CBS.plan": "(self) -> 'dict[str, Path] | None'",
+    "CBS.root_node": "(self) -> 'CBSNode | None'",
+    "CBS.replan_child": "(self, parent: 'CBSNode', alternative: 'AgentRule') -> 'CBSNode | None'",
+    "space_time_a_star": "(*, nav2_cost_map: 'Costmap', start_point: 'Cell', goal_point: 'Cell', vertex_constraints: 'tuple[VertexConstraint, ...]' = (), edge_constraints: 'tuple[EdgeConstraint, ...]' = ()) -> 'list[Cell]'",
+    "detect_conflict": "(paths: 'dict[str, Path]', *, step_m: 'float', min_separation_m: 'float' = 0.0) -> 'Conflict | None'",
+    "validate_path": "(grid, start, goal, path, *, allow_wait=False, vertices=(), edges=())",
+    "load_case": "(map_file=PosixPath('/home/msc_iot/group36_ws/Lab8/maps/arena.yaml'), case_file=PosixPath('/home/msc_iot/group36_ws/Lab8/config/endpoints.yaml'))",
+    "read_schedule": "(filename, scenario, *, independent=False)"
+  },
+  "protected_file_hashes": {
+    "exercises/space_time_astar.py": "58aab752d396f02bb40589d5846279ffb25f875fa6741c1bc69bf95f60cf8420",
+    "exercises/conflicts.py": "4ef95018fa64a0dc472eaee640a0ab96eb18a5861463cc08149a2045f84fbbc8",
+    "exercises/cbs.py": "c732619c5586910db219bf7aa09ecfca685467ae20c2f4645c9bd3611a6acb79",
+    "results/schedule.json": "b8357637670e3bb0185203c67bbdfa6f1d0244f5d6e0d7ac2e90fff86ab85f5c",
+    "results/verification/04_performance_summary.json": "6540bb84d1fdd380a85b2e4d7c6fa6453d93c12e4b297381e03b6afecf86d9b0"
+  },
+  "baseline": {
+    "soc": 22,
+    "makespan": 12,
+    "required_separation_m": 0.4242640687119285,
+    "conflict_free": true,
+    "saved_schedule_reproduced": true
+  },
+  "passed": 19,
+  "failed": 0,
+  "status": "PASS"
+}

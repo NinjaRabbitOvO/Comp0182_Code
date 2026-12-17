@@ -1,0 +1,35 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33mblind-search[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: .env)
+  ROS_DOMAIN_ID: [33m112[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+Starting >>> explore_lite_msgs
+Finished <<< explore_lite_msgs [0.91s]
+Starting >>> explore_lite
+Finished <<< explore_lite [0.30s]
+
+Summary: 2 packages finished [1.64s]
+[INFO] [1796826843.947131992] [tb_112.sim_blind_search]: Searching for absent_test_target; initial camera labels=['apple']
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-09-14-34-04-541407-1e03aaf072aa-10334
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [explore-1]: process started with pid [10340]
+[explore-1] [INFO] [1796826845.151616739] [tb_112.explore_node]: Waiting for costmap to become available, topic: /global_costmap/costmap
+[explore-1] [INFO] [1796826848.772492654] [tb_112.explore_node]: Waiting to connect to move_base nav2 server
+[explore-1] [INFO] [1796826848.773236501] [tb_112.explore_node]: Connected to move_base nav2 server
+[explore-1] [INFO] [1796826848.796508571] [tb_112.explore_node]: Frontier viewpoint (-1.70, -1.40), yaw -2.55, cost 0, connected path 92 cells
+[ERROR] [1796826857.284240926] [tb_112.sim_blind_search]: Search time limit reached
+[explore-1] [INFO] [1796826857.285112779] [tb_112.explore_node]: Exploration stopped.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [explore-1]: sending signal 'SIGINT' to process[explore-1]
+[explore-1] [INFO] [1796826858.049771101] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[explore-1] [INFO] [1796826858.050360651] [tb_112.explore_node]: Exploration stopped.
+[INFO] [explore-1]: process has finished cleanly [pid 10340]
+make: *** [Makefile:118: blind-search] Error 1

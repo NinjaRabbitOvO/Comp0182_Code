@@ -1,0 +1,55 @@
+{
+    "version": "1.1.0",
+    "samples": 100,
+    "target_samples": 100,
+    "missing_samples": 0,
+    "fresh_samples": 100,
+    "safe_samples": 100,
+    "stationary_samples": 100,
+    "target_rate_hz": 10.0,
+    "alignment_delay_s": 0.15,
+    "odom_history_size": 256,
+    "clock_stall_timeout_s": 1.0,
+    "simulation_duration_s": 9.899999999999977,
+    "repeated_clock_samples": 0,
+    "backward_clock_samples": 0,
+    "actual_rate_hz": 9.679194009987183,
+    "sampling_duration_s": 10.22812435600008,
+    "required_separation_m": 0.4242640687119285,
+    "minimum_separation_m": 3.535539605706546,
+    "minimum_safety_margin_m": 3.1112755369946172,
+    "robots": {
+        "A": {
+            "mean_x_m": -2.999999999893411,
+            "mean_y_m": -1.2000040637045963,
+            "max_position_error_m": 4.093709067828609e-06,
+            "max_yaw_error_deg": 0.0030339211017223547,
+            "max_linear_speed_mps": 7.307729605450214e-08,
+            "max_angular_speed_radps": 1.1388784886000965e-07,
+            "max_tf_age_s": 0.15000000000009095,
+            "max_odom_age_s": 0.18200000000013006
+        },
+        "B": {
+            "mean_x_m": -0.5000000001064921,
+            "mean_y_m": 1.3000040577288672,
+            "max_position_error_m": 4.0876573999944734e-06,
+            "max_yaw_error_deg": 0.0030295312296317405,
+            "max_linear_speed_mps": 7.276577280172501e-08,
+            "max_angular_speed_radps": 1.1935662826308274e-07,
+            "max_tf_age_s": 0.15000000000009095,
+            "max_odom_age_s": 0.18200000000013006
+        }
+    },
+    "checks": {
+        "sample_count": true,
+        "missing_feedback": true,
+        "feedback_freshness": true,
+        "stationary_robots": true,
+        "position_accuracy": true,
+        "yaw_accuracy": true,
+        "separation_safety": true,
+        "simulation_clock_progress": true
+    },
+    "movement_commands_sent": 0,
+    "result": "PASS"
+}

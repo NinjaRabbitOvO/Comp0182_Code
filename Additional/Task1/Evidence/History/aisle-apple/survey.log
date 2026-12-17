@@ -1,0 +1,65 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33msurvey-rooms[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: .env)
+  ROS_DOMAIN_ID: [33m112[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796854478.480025328] [tb_112.room_survey]: wall fit=0.92, L-wall support=1.00, orientation margin=0.222
+[INFO] [1796854478.521796039] [tb_112.room_survey]: Scanning R5
+[INFO] [1796854478.534932884] [tb_112.room_survey]: Nav2 goal (1.30, 0.22)
+[INFO] [1796854510.485150119] [tb_112.room_survey]: R5: sweep complete, no sign confirmed
+[INFO] [1796854510.531263828] [tb_112.room_survey]: Leaving R5 via the common aisle
+[INFO] [1796854510.544621233] [tb_112.room_survey]: Nav2 goal (0.60, 0.42)
+[INFO] [1796854534.138568517] [tb_112.room_survey]: wall fit=0.85, L-wall support=1.00, orientation margin=0.187
+[INFO] [1796854534.181609542] [tb_112.room_survey]: Scanning R8
+[INFO] [1796854534.194318189] [tb_112.room_survey]: Nav2 goal (-0.05, -1.38)
+[INFO] [1796854570.940049381] [tb_112.room_survey]: R8: sweep complete, no sign confirmed
+[INFO] [1796854570.989342399] [tb_112.room_survey]: Leaving R8 via the common aisle
+[INFO] [1796854571.006178927] [tb_112.room_survey]: Nav2 goal (0.30, -0.13)
+[INFO] [1796854590.393455962] [tb_112.room_survey]: wall fit=0.82, L-wall support=1.00, orientation margin=0.182
+[INFO] [1796854590.449782790] [tb_112.room_survey]: Scanning R7
+[INFO] [1796854590.464685079] [tb_112.room_survey]: Nav2 goal (-1.40, -0.18)
+[INFO] [1796854630.743330870] [tb_112.room_survey]: R7: sweep complete, no sign confirmed
+[INFO] [1796854630.791078818] [tb_112.room_survey]: Leaving R7 via the common aisle
+[INFO] [1796854630.804901803] [tb_112.room_survey]: Nav2 goal (-1.00, 0.37)
+[INFO] [1796854643.557739853] [tb_112.room_survey]: wall fit=0.81, L-wall support=1.00, orientation margin=0.179
+[INFO] [1796854643.625919404] [tb_112.room_survey]: Scanning R4
+[INFO] [1796854643.649683894] [tb_112.room_survey]: Nav2 goal (-2.55, 2.22)
+[INFO] [1796854690.778438797] [tb_112.room_survey]: R4: sweep complete, no sign confirmed
+[INFO] [1796854690.825429280] [tb_112.room_survey]: Leaving R4 via the common aisle
+[INFO] [1796854690.838754218] [tb_112.room_survey]: Nav2 goal (-1.90, 1.92)
+[INFO] [1796854709.711397432] [tb_112.room_survey]: wall fit=0.78, L-wall support=1.00, orientation margin=0.153
+[INFO] [1796854709.756164111] [tb_112.room_survey]: Scanning R1
+[INFO] [1796854709.771605678] [tb_112.room_survey]: Nav2 goal (-1.55, 3.37)
+[INFO] [1796854741.802278758] [tb_112.room_survey]: R1: sweep complete, banana
+[INFO] [1796854741.850160068] [tb_112.room_survey]: Leaving R1 via the common aisle
+[INFO] [1796854741.864637020] [tb_112.room_survey]: Nav2 goal (-1.85, 1.97)
+[INFO] [1796854762.932009476] [tb_112.room_survey]: wall fit=0.79, L-wall support=1.00, orientation margin=0.151
+[INFO] [1796854762.984737374] [tb_112.room_survey]: Scanning R2
+[INFO] [1796854762.998898918] [tb_112.room_survey]: Nav2 goal (-0.15, 2.62)
+[INFO] [1796854807.130010616] [tb_112.room_survey]: R2: sweep complete, apple
+[INFO] [1796854807.173228284] [tb_112.room_survey]: Leaving R2 via the common aisle
+[INFO] [1796854807.193383969] [tb_112.room_survey]: Nav2 goal (-0.60, 1.52)
+[INFO] [1796854823.349484383] [tb_112.room_survey]: wall fit=0.78, L-wall support=1.00, orientation margin=0.153
+[INFO] [1796854823.403914276] [tb_112.room_survey]: Scanning R3
+[INFO] [1796854823.419108426] [tb_112.room_survey]: Nav2 goal (1.40, 2.27)
+[INFO] [1796854869.899910191] [tb_112.room_survey]: R3: sweep complete, strawberry
+[INFO] [1796854869.966607145] [tb_112.room_survey]: Leaving R3 via the common aisle
+[INFO] [1796854869.981750108] [tb_112.room_survey]: Nav2 goal (0.75, 1.02)
+[INFO] [1796854891.069533307] [tb_112.room_survey]: wall fit=0.76, L-wall support=1.00, orientation margin=0.137
+[INFO] [1796854891.122966255] [tb_112.room_survey]: Scanning R6
+[INFO] [1796854891.135252576] [tb_112.room_survey]: Nav2 goal (-3.05, -0.33)
+[INFO] [1796854940.112803398] [tb_112.room_survey]: R6: sweep complete, no sign confirmed
+[INFO] [1796854940.171657786] [tb_112.room_survey]: Leaving R6 via the common aisle
+[INFO] [1796854940.200194523] [tb_112.room_survey]: Nav2 goal (-2.15, 0.82)
+[INFO] [1796854959.882551383] [tb_112.room_survey]: wall fit=0.75, L-wall support=1.00, orientation margin=0.150
+[INFO] [1796854959.979545141] [tb_112.room_survey]: All 8 physical rooms scanned; parking in R2 (apple)
+[INFO] [1796854959.998304617] [tb_112.room_survey]: Nav2 goal (-0.15, 2.62)
+[INFO] [1796854991.887884964] [tb_112.room_survey]: PARKED apple in R2; results /results/aisle-apple/20261209-221437-054284

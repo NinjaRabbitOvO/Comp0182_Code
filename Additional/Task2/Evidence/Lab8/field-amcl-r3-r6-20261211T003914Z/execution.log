@@ -1,0 +1,60 @@
+[INFO] [1796949738.305676933] [lab8_schedule_executor]: PASS: both SIM navigation stacks ready
+[INFO] [1796949738.333535669] [lab8_schedule_executor]: step 1: B wait at (0.9250000000009415, 0.9499996329000142)
+[INFO] [1796949738.355196978] [lab8_schedule_executor]: step 1: release A to (2.2750000000000004, 2.04)
+[INFO] [1796949740.705441790] [lab8_schedule_executor]: step 1: A arrival confirmed
+[INFO] [1796949740.725099711] [lab8_schedule_executor]: step 2: A wait at (2.2750000000000004, 2.04)
+[INFO] [1796949740.745698412] [lab8_schedule_executor]: step 2: release B to (0.9250000000000003, 1.0950000000000002)
+[INFO] [1796949745.190362598] [lab8_schedule_executor]: step 2: B arrival confirmed
+[INFO] [1796949745.206883834] [lab8_schedule_executor]: step 3: B wait at (0.9250000000000003, 1.0950000000000002)
+[INFO] [1796949745.237498206] [lab8_schedule_executor]: step 3: release A to (2.2750000000000004, 1.9050000000000002)
+[INFO] [1796949754.626299990] [lab8_schedule_executor]: step 3: A arrival confirmed
+[INFO] [1796949754.644326047] [lab8_schedule_executor]: step 4: A wait at (2.2750000000000004, 1.9050000000000002)
+[INFO] [1796949754.659334948] [lab8_schedule_executor]: step 4: release B to (0.9250000000000003, 1.23)
+[INFO] [1796949764.027699345] [lab8_schedule_executor]: step 4: B arrival confirmed
+[INFO] [1796949764.042768119] [lab8_schedule_executor]: step 5: B wait at (0.9250000000000003, 1.23)
+[INFO] [1796949764.059784121] [lab8_schedule_executor]: step 5: release A to (2.2750000000000004, 1.77)
+[INFO] [1796949773.455322743] [lab8_schedule_executor]: step 5: A arrival confirmed
+[INFO] [1796949773.479151662] [lab8_schedule_executor]: step 6: A wait at (2.2750000000000004, 1.77)
+[INFO] [1796949773.498957571] [lab8_schedule_executor]: step 6: release B to (1.06, 1.23)
+[INFO] [1796949796.568980833] [lab8_schedule_executor]: step 6: B arrival confirmed
+[INFO] [1796949796.590268558] [lab8_schedule_executor]: step 7: B wait at (1.06, 1.23)
+[INFO] [1796949796.610001814] [lab8_schedule_executor]: step 7: release A to (2.14, 1.77)
+[INFO] [1796949806.168788071] [lab8_schedule_executor]: step 7: A arrival confirmed
+[INFO] [1796949806.182966352] [lab8_schedule_executor]: step 8: A wait at (2.14, 1.77)
+[INFO] [1796949806.197398797] [lab8_schedule_executor]: step 8: release B to (1.1950000000000003, 1.23)
+[INFO] [1796949813.860768876] [lab8_schedule_executor]: step 8: B arrival confirmed
+[INFO] [1796949813.883871168] [lab8_schedule_executor]: step 9: B wait at (1.1950000000000003, 1.23)
+[INFO] [1796949813.906279724] [lab8_schedule_executor]: step 9: release A to (2.0050000000000003, 1.77)
+[INFO] [1796949822.375637359] [lab8_schedule_executor]: step 9: A arrival confirmed
+[INFO] [1796949822.392347148] [lab8_schedule_executor]: step 10: A wait at (2.0050000000000003, 1.77)
+[INFO] [1796949822.410211092] [lab8_schedule_executor]: step 10: release B to (1.33, 1.23)
+[INFO] [1796949831.807107338] [lab8_schedule_executor]: step 10: B arrival confirmed
+[INFO] [1796949831.827958105] [lab8_schedule_executor]: step 11: B wait at (1.33, 1.23)
+[INFO] [1796949831.843992172] [lab8_schedule_executor]: step 11: release A to (1.87, 1.77)
+[INFO] [1796949837.897526611] [lab8_schedule_executor]: step 11: A arrival confirmed
+[INFO] [1796949837.918868807] [lab8_schedule_executor]: step 12: A wait at (1.87, 1.77)
+[INFO] [1796949837.940553939] [lab8_schedule_executor]: step 12: release B to (1.4650000000000003, 1.23)
+[INFO] [1796949842.521263528] [lab8_schedule_executor]: step 12: B arrival confirmed
+[INFO] [1796949842.535464730] [lab8_schedule_executor]: step 13: B wait at (1.4650000000000003, 1.23)
+[INFO] [1796949842.551270211] [lab8_schedule_executor]: step 13: release A to (1.7350000000000003, 1.77)
+[INFO] [1796949851.922185233] [lab8_schedule_executor]: step 13: A arrival confirmed
+[INFO] [1796949851.940065928] [lab8_schedule_executor]: step 14: A wait at (1.7350000000000003, 1.77)
+[INFO] [1796949851.957710089] [lab8_schedule_executor]: step 14: release B to (1.6, 1.23)
+Traceback (most recent call last):
+  File "/lab8/scripts/execute_schedule.py", line 250, in <module>
+    main()
+  File "/lab8/scripts/execute_schedule.py", line 246, in main
+    run_live(paths, radius, required, delay, trace, field=field, trajectory=trajectory)
+  File "/lab8/scripts/execute_schedule.py", line 152, in run_live
+    execute(paths, node, required, delay, node.get_logger().info)
+  File "/lab8/scripts/schedule_motion.py", line 53, in execute
+    driver.move(name, actual[name], targets[name], expected)
+  File "/lab8/scripts/execute_schedule.py", line 132, in move
+    self.phase({name: [start, goal]})
+  File "/lab8/scripts/dispatch.py", line 241, in phase
+    self.wait(
+  File "/lab8/scripts/dispatch.py", line 130, in wait
+    self.check_motion()
+  File "/lab8/scripts/execute_schedule.py", line 93, in check_motion
+    raise RuntimeError(
+RuntimeError: A moved while holding: speed=0.000000 m/s (limit 0.015), turn=0.054341 rad/s (limit 0.05), error=0.016652 m (limit 0.030), sim_ns=274200000000, odom_ns=274227000000

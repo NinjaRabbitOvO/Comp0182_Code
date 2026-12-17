@@ -1,0 +1,249 @@
+======================================================================
+M7.5 VISUALIZATION DATA PREFLIGHT V1.0
+======================================================================
+Root: /home/msc_iot/group36_ws/Lab8
+Python: 3.10.12
+
+===== PLOTTING ENVIRONMENT =====
+NumPy: 1.21.5
+Matplotlib: 3.5.1
+Backend: agg
+PASS: NumPy import
+PASS: Matplotlib import
+PASS: Headless plotting backend
+
+===== PROTECTED FILE CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+PASS: Protected file verification
+
+===== REQUIRED DATASETS =====
+PASS: 01_stress_results.csv
+  Rows: 54
+PASS: 01_stress_results.csv: expected 54 rows
+PASS: 02_scalability_samples.csv
+  Rows: 70
+PASS: 02_scalability_samples.csv: non-empty dataset
+PASS: 02_scalability_summary.csv
+  Rows: 7
+PASS: 02_scalability_summary.csv: non-empty dataset
+PASS: 03_clearance_samples.csv
+  Rows: 240
+PASS: 03_clearance_samples.csv: expected 240 rows
+PASS: 03_clearance_summary.csv
+  Rows: 80
+PASS: 03_clearance_summary.csv: expected 80 rows
+PASS: 03_clearance_boundaries.csv
+  Rows: 12
+PASS: 03_clearance_boundaries.csv: expected 12 rows
+PASS: 04_budget_samples.csv
+  Rows: 270
+PASS: 04_budget_samples.csv: expected 270 rows
+PASS: 04_budget_summary.csv
+  Rows: 90
+PASS: 04_budget_summary.csv: expected 90 rows
+PASS: 04_budget_thresholds.csv
+  Rows: 10
+PASS: 04_budget_thresholds.csv: expected 10 rows
+PASS: 04_budget_recovery.csv
+  Rows: 10
+PASS: 04_budget_recovery.csv: expected 10 rows
+
+===== CSV SCHEMA INSPECTION =====
+
+------------------------------------------------------------
+FILE: 01_stress_results.csv
+Fields: ['test_id', 'scenario_id', 'scenario_name', 'map_type', 'robots', 'required_separation_m', 'max_expansions', 'expected', 'status', 'verdict', 'planning_ms', 'worker_ms', 'wall_ms', 'soc', 'makespan', 'total_moves', 'total_waits', 'total_distance_m', 'minimum_separation_m', 'safety_margin_m', 'unsafe_intervals', 'safe', 'conflict', 'detail']
+Rows: 54
+First row: {"test_id": "T001", "scenario_id": "S01", "scenario_name": "Open Swap", "map_type": "open", "robots": "2", "required_separation_m": "0.0", "max_expansions": "50", "expected": "FEASIBLE", "status": "SOLVED", "verdict": "PASS", "planning_ms": "5.939297000622901", "worker_ms": "6.319336000160547", "wall_ms": "80.56965099967783", "soc": "14", "makespan": "8", "total_moves": "14", "total_waits": "0", "total_distance_m": "7.0", "minimum_separation_m": "0.5", "safety_margin_m": "0.5", "unsafe_intervals": "0", "safe": "True", "conflict": "", "detail": ""}
+Status counts: {'SOLVED': 27, 'SEARCH_LIMIT': 27}
+Missing values: {'soc': 27, 'makespan': 27, 'total_moves': 27, 'total_waits': 27, 'total_distance_m': 27, 'minimum_separation_m': 27, 'safety_margin_m': 27, 'unsafe_intervals': 27, 'safe': 27, 'conflict': 54, 'detail': 27}
+
+------------------------------------------------------------
+FILE: 02_scalability_samples.csv
+Fields: ['test_id', 'robots', 'repeat', 'robot_pairs', 'required_separation_m', 'max_expansions', 'soc_lower_bound', 'soc', 'makespan', 'total_moves', 'total_waits', 'total_distance_m', 'minimum_separation_m', 'safety_margin_m', 'unsafe_intervals', 'conflict', 'safe', 'soc_overhead_pct', 'soc_per_robot', 'status', 'planning_ms', 'astar_calls', 'astar_failed_calls', 'astar_total_ms', 'astar_mean_ms', 'astar_time_ratio_pct', 'root_calls', 'replan_calls', 'valid_children', 'infeasible_children', 'replan_total_ms', 'worker_ms', 'wall_ms']
+Rows: 70
+First row: {"test_id": "T001", "robots": "2", "repeat": "1", "robot_pairs": "1", "required_separation_m": "0.4242640687119285", "max_expansions": "10000", "soc_lower_bound": "16", "soc": "18", "makespan": "10", "total_moves": "18", "total_waits": "0", "total_distance_m": "9.0", "minimum_separation_m": "0.5", "safety_margin_m": "0.07573593128807149", "unsafe_intervals": "0", "conflict": "", "safe": "True", "soc_overhead_pct": "12.5", "soc_per_robot": "9.0", "status": "SOLVED", "planning_ms": "5.473101999996288", "astar_calls": "16", "astar_failed_calls": "0", "astar_total_ms": "4.558263000035367", "astar_mean_ms": "0.28489143750221047", "astar_time_ratio_pct": "83.28481727617097", "root_calls": "1", "replan_calls": "14", "valid_children": "14", "infeasible_children": "0", "replan_total_ms": "4.671527998652891", "worker_ms": "5.731881000428984", "wall_ms": "60.33403499986889"}
+Status counts: {'SOLVED': 70}
+Missing values: {'conflict': 70}
+
+------------------------------------------------------------
+FILE: 02_scalability_summary.csv
+Fields: ['robots', 'robot_pairs', 'runs', 'solved', 'search_limit', 'timeout', 'no_solution', 'unsafe', 'errors', 'solved_rate_pct', 'soc_lower_bound', 'mean_soc', 'mean_soc_overhead_pct', 'mean_soc_per_robot', 'mean_makespan', 'mean_waits', 'mean_minimum_separation_m', 'mean_astar_calls_solved', 'mean_astar_calls_limited', 'mean_replan_calls_solved', 'mean_replan_calls_limited', 'mean_astar_time_ratio_pct', 'solved_runtime_samples', 'solved_runtime_mean', 'solved_runtime_median', 'solved_runtime_std', 'solved_runtime_min', 'solved_runtime_max', 'solved_runtime_p95', 'limited_runtime_samples', 'limited_runtime_mean', 'limited_runtime_median', 'limited_runtime_std', 'limited_runtime_min', 'limited_runtime_max', 'limited_runtime_p95', 'unique_solved_schedules']
+Rows: 7
+First row: {"robots": "2", "robot_pairs": "1", "runs": "10", "solved": "10", "search_limit": "0", "timeout": "0", "no_solution": "0", "unsafe": "0", "errors": "0", "solved_rate_pct": "100.0", "soc_lower_bound": "16", "mean_soc": "18", "mean_soc_overhead_pct": "12.5", "mean_soc_per_robot": "9.0", "mean_makespan": "10", "mean_waits": "0", "mean_minimum_separation_m": "0.5", "mean_astar_calls_solved": "16", "mean_astar_calls_limited": "", "mean_replan_calls_solved": "14", "mean_replan_calls_limited": "", "mean_astar_time_ratio_pct": "83.52418757897074", "solved_runtime_samples": "10", "solved_runtime_mean": "5.614752700057579", "solved_runtime_median": "5.615239000235306", "solved_runtime_std": "0.07924160976139707", "solved_runtime_min": "5.473101999996288", "solved_runtime_max": "5.71627199951763", "solved_runtime_p95": "5.7131611498789425", "limited_runtime_samples": "0", "limited_runtime_mean": "", "limited_runtime_median": "", "limited_runtime_std": "", "limited_runtime_min": "", "limited_runtime_max": "", "limited_runtime_p95": "", "unique_solved_schedules": "1"}
+Missing values: {'mean_astar_calls_limited': 7, 'mean_replan_calls_limited': 7, 'limited_runtime_mean': 7, 'limited_runtime_median': 7, 'limited_runtime_std': 7, 'limited_runtime_min': 7, 'limited_runtime_max': 7, 'limited_runtime_p95': 7}
+
+------------------------------------------------------------
+FILE: 03_clearance_boundaries.csv
+Fields: ['scenario', 'threshold_id', 'threshold_m', 'below_m', 'exact_m', 'above_m', 'below_solved_rate_pct', 'exact_solved_rate_pct', 'above_solved_rate_pct', 'below_mean_runtime_ms', 'exact_mean_runtime_ms', 'above_mean_runtime_ms', 'runtime_ratio_above_below', 'astar_ratio_above_below', 'below_soc', 'exact_soc', 'above_soc', 'below_search_limit', 'above_search_limit', 'below_timeout', 'above_timeout']
+Rows: 12
+First row: {"scenario": "C01", "threshold_id": "G01", "threshold_m": "0.35355339059327373", "below_m": "0.35255339059327373", "exact_m": "0.35355339059327373", "above_m": "0.35455339059327373", "below_solved_rate_pct": "100.0", "exact_solved_rate_pct": "100.0", "above_solved_rate_pct": "100.0", "below_mean_runtime_ms": "1.3366830001662795", "exact_mean_runtime_ms": "1.3319946665433235", "above_mean_runtime_ms": "6.23606900080631", "runtime_ratio_above_below": "4.6653312715360045", "astar_ratio_above_below": "4.5", "below_soc": "21", "exact_soc": "21", "above_soc": "22", "below_search_limit": "0", "above_search_limit": "0", "below_timeout": "0", "above_timeout": "0"}
+Missing values: {'below_mean_runtime_ms': 1, 'exact_mean_runtime_ms': 1, 'above_mean_runtime_ms': 3, 'runtime_ratio_above_below': 3, 'astar_ratio_above_below': 3, 'below_soc': 1, 'exact_soc': 1, 'above_soc': 3}
+
+------------------------------------------------------------
+FILE: 03_clearance_samples.csv
+Fields: ['test_id', 'scenario', 'scenario_name', 'robots', 'repeat', 'required_separation_m', 'max_expansions', 'start_minimum_separation_m', 'goal_minimum_separation_m', 'endpoint_minimum_separation_m', 'endpoint_feasible', 'soc_lower_bound', 'soc', 'makespan', 'total_moves', 'total_waits', 'total_distance_m', 'minimum_separation_m', 'safety_margin_m', 'unsafe_intervals', 'conflict', 'safe', 'soc_overhead_pct', 'status', 'planning_ms', 'astar_calls', 'astar_failed_calls', 'astar_total_ms', 'astar_time_ratio_pct', 'root_calls', 'replan_calls', 'valid_children', 'infeasible_children', 'replan_total_ms', 'worker_ms', 'wall_ms', 'detail']
+Rows: 240
+First row: {"test_id": "T001", "scenario": "C01", "scenario_name": "Official Arena", "robots": "2", "repeat": "1", "required_separation_m": "0.0", "max_expansions": "10000", "start_minimum_separation_m": "3.5355339059327378", "goal_minimum_separation_m": "3.5355339059327378", "endpoint_minimum_separation_m": "3.5355339059327378", "endpoint_feasible": "True", "soc_lower_bound": "20", "soc": "21", "makespan": "11", "total_moves": "20", "total_waits": "1", "total_distance_m": "10.0", "minimum_separation_m": "0.3535533905932738", "safety_margin_m": "0.3535533905932738", "unsafe_intervals": "0", "conflict": "", "safe": "True", "soc_overhead_pct": "5.0", "status": "SOLVED", "planning_ms": "1.2860879996878793", "astar_calls": "4", "astar_failed_calls": "0", "astar_total_ms": "1.0426800035929773", "astar_time_ratio_pct": "81.0737681905146", "root_calls": "1", "replan_calls": "2", "valid_children": "2", "infeasible_children": "0", "replan_total_ms": "0.6665790006081806", "worker_ms": "3.6918790010531666", "wall_ms": "126.20381099986844", "detail": ""}
+Status counts: {'SOLVED': 201, 'SEARCH_LIMIT': 39}
+Missing values: {'soc': 39, 'makespan': 39, 'total_moves': 39, 'total_waits': 39, 'total_distance_m': 39, 'minimum_separation_m': 39, 'safety_margin_m': 39, 'unsafe_intervals': 39, 'conflict': 240, 'safe': 39, 'soc_overhead_pct': 39, 'detail': 201}
+
+------------------------------------------------------------
+FILE: 03_clearance_summary.csv
+Fields: ['scenario', 'scenario_name', 'robots', 'required_separation_m', 'clearance_resolution_ratio', 'runs', 'solved', 'search_limit', 'timeout', 'no_solution', 'endpoint_infeasible', 'unsafe', 'errors', 'solved_rate_pct', 'mean_soc', 'mean_soc_overhead_pct', 'mean_makespan', 'mean_total_moves', 'mean_total_waits', 'mean_distance_m', 'mean_minimum_separation_m', 'mean_safety_margin_m', 'mean_astar_calls_solved', 'mean_astar_calls_limited', 'mean_replan_calls_solved', 'mean_replan_calls_limited', 'mean_astar_time_ratio_pct', 'unique_solved_schedules', 'solved_runtime_samples', 'solved_runtime_mean', 'solved_runtime_median', 'solved_runtime_std', 'solved_runtime_min', 'solved_runtime_max', 'solved_runtime_p95', 'limited_runtime_samples', 'limited_runtime_mean', 'limited_runtime_median', 'limited_runtime_std', 'limited_runtime_min', 'limited_runtime_max', 'limited_runtime_p95']
+Rows: 80
+First row: {"scenario": "C01", "scenario_name": "Official Arena", "robots": "2", "required_separation_m": "0.0", "clearance_resolution_ratio": "0.0", "runs": "3", "solved": "3", "search_limit": "0", "timeout": "0", "no_solution": "0", "endpoint_infeasible": "0", "unsafe": "0", "errors": "0", "solved_rate_pct": "100.0", "mean_soc": "21", "mean_soc_overhead_pct": "5.0", "mean_makespan": "11", "mean_total_moves": "20", "mean_total_waits": "1", "mean_distance_m": "10.0", "mean_minimum_separation_m": "0.3535533905932738", "mean_safety_margin_m": "0.3535533905932738", "mean_astar_calls_solved": "4", "mean_astar_calls_limited": "", "mean_replan_calls_solved": "2", "mean_replan_calls_limited": "", "mean_astar_time_ratio_pct": "80.95846677826236", "unique_solved_schedules": "1", "solved_runtime_samples": "3", "solved_runtime_mean": "1.275937333048205", "solved_runtime_median": "1.2740299989673076", "solved_runtime_std": "0.00934415561194665", "solved_runtime_min": "1.2676940004894277", "solved_runtime_max": "1.2860879996878793", "solved_runtime_p95": "1.2848821996158222", "limited_runtime_samples": "0", "limited_runtime_mean": "", "limited_runtime_median": "", "limited_runtime_std": "", "limited_runtime_min": "", "limited_runtime_max": "", "limited_runtime_p95": ""}
+Missing values: {'mean_soc': 13, 'mean_soc_overhead_pct': 13, 'mean_makespan': 13, 'mean_total_moves': 13, 'mean_total_waits': 13, 'mean_distance_m': 13, 'mean_minimum_separation_m': 13, 'mean_safety_margin_m': 13, 'mean_astar_calls_solved': 13, 'mean_astar_calls_limited': 67, 'mean_replan_calls_solved': 13, 'mean_replan_calls_limited': 67, 'mean_astar_time_ratio_pct': 13, 'solved_runtime_mean': 13, 'solved_runtime_median': 13, 'solved_runtime_std': 13, 'solved_runtime_min': 13, 'solved_runtime_max': 13, 'solved_runtime_p95': 13, 'limited_runtime_mean': 67, 'limited_runtime_median': 67, 'limited_runtime_std': 67, 'limited_runtime_min': 67, 'limited_runtime_max': 67, 'limited_runtime_p95': 67}
+
+------------------------------------------------------------
+FILE: 04_budget_recovery.csv
+Fields: ['case_id', 'scenario', 'clearance_m', 'm73_solved_at_10000', 'm74_solved_at_10000', 'm74_solved_at_50000', 'recovered_all_at_50000', 'first_fully_solved_budget']
+Rows: 10
+First row: {"case_id": "B01", "scenario": "C01", "clearance_m": "0.4242640687119285", "m73_solved_at_10000": "3", "m74_solved_at_10000": "3", "m74_solved_at_50000": "3", "recovered_all_at_50000": "True", "first_fully_solved_budget": "50"}
+Missing values: {'first_fully_solved_budget': 4}
+
+------------------------------------------------------------
+FILE: 04_budget_samples.csv
+Fields: ['test_id', 'case_id', 'scenario', 'robots', 'required_separation_m', 'budget', 'repeat', 'start_minimum_separation_m', 'goal_minimum_separation_m', 'endpoint_minimum_separation_m', 'endpoint_feasible', 'soc_lower_bound', 'soc', 'makespan', 'total_moves', 'total_waits', 'total_distance_m', 'minimum_separation_m', 'safety_margin_m', 'unsafe_intervals', 'conflict', 'safe', 'soc_overhead_pct', 'status', 'planning_ms', 'astar_calls', 'astar_failed_calls', 'astar_total_ms', 'astar_time_ratio_pct', 'root_calls', 'replan_calls', 'valid_children', 'infeasible_children', 'replan_total_ms', 'worker_ms', 'wall_ms', 'detail']
+Rows: 270
+First row: {"test_id": "B01_B50_R1", "case_id": "B01", "scenario": "C01", "robots": "2", "required_separation_m": "0.4242640687119285", "budget": "50", "repeat": "1", "start_minimum_separation_m": "3.5355339059327378", "goal_minimum_separation_m": "3.5355339059327378", "endpoint_minimum_separation_m": "3.5355339059327378", "endpoint_feasible": "True", "soc_lower_bound": "20", "soc": "22", "makespan": "12", "total_moves": "20", "total_waits": "2", "total_distance_m": "10.0", "minimum_separation_m": "0.5", "safety_margin_m": "0.07573593128807149", "unsafe_intervals": "0", "conflict": "", "safe": "True", "soc_overhead_pct": "10.0", "status": "SOLVED", "planning_ms": "6.304975000006152", "astar_calls": "18", "astar_failed_calls": "0", "astar_total_ms": "5.071667000024149", "astar_time_ratio_pct": "80.43912941794694", "root_calls": "1", "replan_calls": "16", "valid_children": "16", "infeasible_children": "0", "replan_total_ms": "5.152365999947506", "worker_ms": "8.787999000006153", "wall_ms": "135.2778360000002", "detail": ""}
+Status counts: {'SOLVED': 123, 'SEARCH_LIMIT': 135, 'TIMEOUT': 12}
+Missing values: {'start_minimum_separation_m': 12, 'goal_minimum_separation_m': 12, 'endpoint_minimum_separation_m': 12, 'endpoint_feasible': 12, 'soc_lower_bound': 12, 'soc': 147, 'makespan': 147, 'total_moves': 147, 'total_waits': 147, 'total_distance_m': 147, 'minimum_separation_m': 147, 'safety_margin_m': 147, 'unsafe_intervals': 147, 'conflict': 270, 'safe': 147, 'soc_overhead_pct': 147, 'planning_ms': 12, 'astar_calls': 12, 'astar_failed_calls': 12, 'astar_total_ms': 12, 'astar_time_ratio_pct': 12, 'root_calls': 12, 'replan_calls': 12, 'valid_children': 12, 'infeasible_children': 12, 'replan_total_ms': 12, 'worker_ms': 12, 'detail': 123}
+
+------------------------------------------------------------
+FILE: 04_budget_summary.csv
+Fields: ['case_id', 'scenario', 'robots', 'clearance_m', 'budget', 'runs', 'solved', 'search_limit', 'timeout', 'no_solution', 'unsafe', 'errors', 'solved_rate_pct', 'mean_soc', 'mean_makespan', 'mean_astar_calls', 'mean_replan_calls', 'unique_schedules', 'solved_runtime_mean_ms', 'solved_runtime_median_ms', 'solved_runtime_p95_ms', 'limited_runtime_mean_ms', 'reference_m73_solved', 'reference_m73_runs']
+Rows: 90
+First row: {"case_id": "B01", "scenario": "C01", "robots": "2", "clearance_m": "0.4242640687119285", "budget": "50", "runs": "3", "solved": "3", "search_limit": "0", "timeout": "0", "no_solution": "0", "unsafe": "0", "errors": "0", "solved_rate_pct": "100.0", "mean_soc": "22", "mean_makespan": "12", "mean_astar_calls": "18", "mean_replan_calls": "16", "unique_schedules": "1", "solved_runtime_mean_ms": "6.274062333308923", "solved_runtime_median_ms": "6.297232999941116", "solved_runtime_p95_ms": "6.3042007999996486", "limited_runtime_mean_ms": "", "reference_m73_solved": "3", "reference_m73_runs": "3"}
+Missing values: {'mean_soc': 49, 'mean_makespan': 49, 'mean_astar_calls': 49, 'mean_replan_calls': 49, 'solved_runtime_mean_ms': 49, 'solved_runtime_median_ms': 49, 'solved_runtime_p95_ms': 49, 'limited_runtime_mean_ms': 45}
+
+------------------------------------------------------------
+FILE: 04_budget_thresholds.csv
+Fields: ['case_id', 'scenario', 'clearance_m', 'first_any_solved_budget', 'first_fully_solved_budget', 'largest_tested_budget', 'reference_10000_solved', 'reference_10000_runs']
+Rows: 10
+First row: {"case_id": "B01", "scenario": "C01", "clearance_m": "0.4242640687119285", "first_any_solved_budget": "50", "first_fully_solved_budget": "50", "largest_tested_budget": "50000", "reference_10000_solved": "3", "reference_10000_runs": "3"}
+Missing values: {'first_any_solved_budget': 4, 'first_fully_solved_budget': 4}
+
+===== JSON SCHEMA INSPECTION =====
+
+------------------------------------------------------------
+FILE: 00_preflight_summary.json
+version: 1.0
+timestamp: 2026-12-03T08:26:59.584091
+python: 3.10.12
+platform: Linux-6.8.0-149-generic-x86_64-with-glibc2.35
+checks: list[19]
+  Fields: ['name', 'status', 'detail']
+  First record: {"name": "File exists: exercises/space_time_astar.py", "status": "PASS", "detail": ""}
+interfaces: dict
+  Keys: ['Grid', 'Grid.as_costmap', 'checked_grid', 'CBS', 'CBS.plan', 'CBS.root_node', 'CBS.replan_child', 'space_time_a_star', 'detect_conflict', 'validate_path', 'load_case', 'read_schedule']
+protected_file_hashes: dict
+  Keys: ['exercises/space_time_astar.py', 'exercises/conflicts.py', 'exercises/cbs.py', 'results/schedule.json', 'results/verification/04_performance_summary.json']
+baseline: dict
+  Keys: ['soc', 'makespan', 'required_separation_m', 'conflict_free', 'saved_schedule_reproduced']
+passed: 19
+failed: 0
+status: PASS
+
+------------------------------------------------------------
+FILE: 01_stress_summary.json
+version: 1.0
+timestamp: 2026-12-03T08:29:04.807563
+total_cases: 54
+completed_cases: 54
+resolution_m: 0.5
+hard_timeout_s: 10.0
+separations_m: list[3]
+search_budgets: list[3]
+status_counts: dict
+  Keys: ['SOLVED', 'SEARCH_LIMIT']
+verdict_counts: dict
+  Keys: ['PASS', 'INCONCLUSIVE']
+overall_solved_rate_pct: 50.0
+elapsed_s: 10.914751146000526
+status: PASS
+
+------------------------------------------------------------
+FILE: 02_scalability_summary.json
+version: 1.0
+timestamp: 2026-12-03T08:35:56.881330
+configuration: dict
+  Keys: ['width', 'height', 'resolution_m', 'required_separation_m', 'agent_counts', 'repeats', 'max_expansions', 'hard_timeout_s']
+completed_cases: 70
+total_cases: 70
+status_counts: dict
+  Keys: ['SOLVED']
+baseline_pass: True
+elapsed_s: 66.90053005000027
+groups: list[7]
+  Fields: ['robots', 'robot_pairs', 'runs', 'solved', 'search_limit', 'timeout', 'no_solution', 'unsafe', 'errors', 'solved_rate_pct', 'soc_lower_bound', 'mean_soc', 'mean_soc_overhead_pct', 'mean_soc_per_robot', 'mean_makespan', 'mean_waits', 'mean_minimum_separation_m', 'mean_astar_calls_solved', 'mean_astar_calls_limited', 'mean_replan_calls_solved', 'mean_replan_calls_limited', 'mean_astar_time_ratio_pct', 'solved_runtime_samples', 'solved_runtime_mean', 'solved_runtime_median', 'solved_runtime_std', 'solved_runtime_min', 'solved_runtime_max', 'solved_runtime_p95', 'limited_runtime_samples', 'limited_runtime_mean', 'limited_runtime_median', 'limited_runtime_std', 'limited_runtime_min', 'limited_runtime_max', 'limited_runtime_p95', 'unique_solved_schedules']
+  First record: {"robots": 2, "robot_pairs": 1, "runs": 10, "solved": 10, "search_limit": 0, "timeout": 0, "no_solution": 0, "unsafe": 0, "errors": 0, "solved_rate_pct": 100.0, "soc_lower_bound": 16, "mean_soc": 18, "mean_soc_overhead_pct": 12.5, "mean_soc_per_robot": 9.0, "mean_makespan": 10, "mean_waits": 0, "mean_minimum_separation_m": 0.5, "mean_astar_calls_solved": 16, "mean_astar_calls_limited": null, "mean_replan_calls_solved": 14, "mean_replan_calls_limited": null, "mean_astar_time_ratio_pct": 83.52418757897074, "solved_runtime_samples": 10, "solved_runtime_mean": 5.614752700057579, "solved_runtime_median": 5.615239000235306, "solved_runtime_std": 0.07924160976139707, "solved_runtime_min": 5.473101999996288, "solved_runtime_max": 5.71627199951763, "solved_runtime_p95": 5.7131611498789425, "limited_runtime_samples": 0, "limited_runtime_mean": null, "limited_runtime_median": null, "limited_runtime_std": null, "limited_runtime_min": null, "limited_runtime_max": null, "limited_runtime_p95": null, "unique_solved_schedules": 1}
+status: PASS
+
+------------------------------------------------------------
+FILE: 03_clearance_summary.json
+version: 1.0
+timestamp: 2026-12-03T09:00:41.507874
+configuration: dict
+  Keys: ['scenarios', 'clearances_m', 'resolution_m', 'official_clearance_m', 'thresholds_m', 'epsilon_m', 'repeats', 'max_expansions', 'hard_timeout_s']
+completed_cases: 240
+total_cases: 240
+status_counts: dict
+  Keys: ['SOLVED', 'SEARCH_LIMIT']
+official_baseline_pass: True
+soc_monotonicity_violations: list[0]
+elapsed_s: 431.80480820499906
+groups: list[80]
+  Fields: ['scenario', 'scenario_name', 'robots', 'required_separation_m', 'clearance_resolution_ratio', 'runs', 'solved', 'search_limit', 'timeout', 'no_solution', 'endpoint_infeasible', 'unsafe', 'errors', 'solved_rate_pct', 'mean_soc', 'mean_soc_overhead_pct', 'mean_makespan', 'mean_total_moves', 'mean_total_waits', 'mean_distance_m', 'mean_minimum_separation_m', 'mean_safety_margin_m', 'mean_astar_calls_solved', 'mean_astar_calls_limited', 'mean_replan_calls_solved', 'mean_replan_calls_limited', 'mean_astar_time_ratio_pct', 'unique_solved_schedules', 'solved_runtime_samples', 'solved_runtime_mean', 'solved_runtime_median', 'solved_runtime_std', 'solved_runtime_min', 'solved_runtime_max', 'solved_runtime_p95', 'limited_runtime_samples', 'limited_runtime_mean', 'limited_runtime_median', 'limited_runtime_std', 'limited_runtime_min', 'limited_runtime_max', 'limited_runtime_p95']
+  First record: {"scenario": "C01", "scenario_name": "Official Arena", "robots": 2, "required_separation_m": 0.0, "clearance_resolution_ratio": 0.0, "runs": 3, "solved": 3, "search_limit": 0, "timeout": 0, "no_solution": 0, "endpoint_infeasible": 0, "unsafe": 0, "errors": 0, "solved_rate_pct": 100.0, "mean_soc": 21, "mean_soc_overhead_pct": 5.0, "mean_makespan": 11, "mean_total_moves": 20, "mean_total_waits": 1, "mean_distance_m": 10.0, "mean_minimum_separation_m": 0.3535533905932738, "mean_safety_margin_m": 0.3535533905932738, "mean_astar_calls_solved": 4, "mean_astar_calls_limited": null, "mean_replan_calls_solved": 2, "mean_replan_calls_limited": null, "mean_astar_time_ratio_pct": 80.95846677826236, "unique_solved_schedules": 1, "solved_runtime_samples": 3, "solved_runtime_mean": 1.275937333048205, "solved_runtime_median": 1.2740299989673076, "solved_runtime_std": 0.00934415561194665, "solved_runtime_min": 1.2676940004894277, "solved_runtime_max": 1.2860879996878793, "solved_runtime_p95": 1.2848821996158222, "limited_runtime_samples": 0, "limited_runtime_mean": null, "limited_runtime_median": null, "limited_runtime_std": null, "limited_runtime_min": null, "limited_runtime_max": null, "limited_r
+boundaries: list[12]
+  Fields: ['scenario', 'threshold_id', 'threshold_m', 'below_m', 'exact_m', 'above_m', 'below_solved_rate_pct', 'exact_solved_rate_pct', 'above_solved_rate_pct', 'below_mean_runtime_ms', 'exact_mean_runtime_ms', 'above_mean_runtime_ms', 'runtime_ratio_above_below', 'astar_ratio_above_below', 'below_soc', 'exact_soc', 'above_soc', 'below_search_limit', 'above_search_limit', 'below_timeout', 'above_timeout']
+  First record: {"scenario": "C01", "threshold_id": "G01", "threshold_m": 0.35355339059327373, "below_m": 0.35255339059327373, "exact_m": 0.35355339059327373, "above_m": 0.35455339059327373, "below_solved_rate_pct": 100.0, "exact_solved_rate_pct": 100.0, "above_solved_rate_pct": 100.0, "below_mean_runtime_ms": 1.3366830001662795, "exact_mean_runtime_ms": 1.3319946665433235, "above_mean_runtime_ms": 6.23606900080631, "runtime_ratio_above_below": 4.6653312715360045, "astar_ratio_above_below": 4.5, "below_soc": 21, "exact_soc": 21, "above_soc": 22, "below_search_limit": 0, "above_search_limit": 0, "below_timeout": 0, "above_timeout": 0}
+status: PASS
+
+------------------------------------------------------------
+FILE: 04_budget_summary.json
+version: 1.0
+timestamp: 2026-12-03T09:23:56.933464
+configuration: dict
+  Keys: ['cases', 'budgets', 'repeats', 'hard_timeout_s']
+completed: 270
+planned: 270
+status_counts: dict
+  Keys: ['SOLVED', 'SEARCH_LIMIT', 'TIMEOUT']
+issues: list[0]
+groups: list[90]
+  Fields: ['case_id', 'scenario', 'robots', 'clearance_m', 'budget', 'runs', 'solved', 'search_limit', 'timeout', 'no_solution', 'unsafe', 'errors', 'solved_rate_pct', 'mean_soc', 'mean_makespan', 'mean_astar_calls', 'mean_replan_calls', 'unique_schedules', 'solved_runtime_mean_ms', 'solved_runtime_median_ms', 'solved_runtime_p95_ms', 'limited_runtime_mean_ms', 'reference_m73_solved', 'reference_m73_runs']
+  First record: {"case_id": "B01", "scenario": "C01", "robots": 2, "clearance_m": 0.4242640687119285, "budget": 50, "runs": 3, "solved": 3, "search_limit": 0, "timeout": 0, "no_solution": 0, "unsafe": 0, "errors": 0, "solved_rate_pct": 100.0, "mean_soc": 22, "mean_makespan": 12, "mean_astar_calls": 18, "mean_replan_calls": 16, "unique_schedules": 1, "solved_runtime_mean_ms": 6.274062333308923, "solved_runtime_median_ms": 6.297232999941116, "solved_runtime_p95_ms": 6.3042007999996486, "limited_runtime_mean_ms": null, "reference_m73_solved": 3, "reference_m73_runs": 3}
+thresholds: list[10]
+  Fields: ['case_id', 'scenario', 'clearance_m', 'first_any_solved_budget', 'first_fully_solved_budget', 'largest_tested_budget', 'reference_10000_solved', 'reference_10000_runs']
+  First record: {"case_id": "B01", "scenario": "C01", "clearance_m": 0.4242640687119285, "first_any_solved_budget": 50, "first_fully_solved_budget": 50, "largest_tested_budget": 50000, "reference_10000_solved": 3, "reference_10000_runs": 3}
+recoveries: list[10]
+  Fields: ['case_id', 'scenario', 'clearance_m', 'm73_solved_at_10000', 'm74_solved_at_10000', 'm74_solved_at_50000', 'recovered_all_at_50000', 'first_fully_solved_budget']
+  First record: {"case_id": "B01", "scenario": "C01", "clearance_m": 0.4242640687119285, "m73_solved_at_10000": 3, "m74_solved_at_10000": 3, "m74_solved_at_50000": 3, "recovered_all_at_50000": true, "first_fully_solved_budget": 50}
+elapsed_s: 905.8304332859999
+status: PASS
+
+===== FIGURE EXPORT TEST =====
+PASS: PNG export
+PASS: SVG export
+
+===== FINAL INTEGRITY CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+PASS: Final protected file verification
+
+===== FINAL SUMMARY =====
+Total checks: 27
+Passed: 27
+Failed: 0
+Output directory: /home/msc_iot/group36_ws/Lab8/results/m7/figures
+
+M7.5 DATA PREFLIGHT: PASS

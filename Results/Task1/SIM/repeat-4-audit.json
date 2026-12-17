@@ -1,0 +1,144 @@
+{
+  "trial": "repeat-4",
+  "spawn": "R2",
+  "target": "strawberry",
+  "target_room": "R6",
+  "expected": {
+    "R7": {
+      "id": 7,
+      "fruit": "banana",
+      "wall": "S"
+    },
+    "R5": {
+      "id": 23,
+      "fruit": "apple",
+      "wall": "E"
+    },
+    "R6": {
+      "id": 42,
+      "fruit": "strawberry",
+      "wall": "S"
+    }
+  },
+  "wall_support": {
+    "7": "perimeter_front",
+    "23": "perimeter_right",
+    "42": "perimeter_front"
+  },
+  "visit_inside": {
+    "R5": true,
+    "R3": true,
+    "R2": true,
+    "R4": true,
+    "R1": true,
+    "R6": true,
+    "R7": true,
+    "R8": true
+  },
+  "first_sweep_exceptions": {},
+  "actual": {
+    "R5": 23,
+    "R6": 42,
+    "R7": 7
+  },
+  "indoor_confirmation": {
+    "R5": true,
+    "R6": true,
+    "R7": true
+  },
+  "observation_summary": {
+    "R7": {
+      "method": "indoor",
+      "verified_pairs": [
+        {
+          "baseline_m": 0.17735,
+          "wall_delta_m": 0.00314,
+          "first_ns": 527511000000,
+          "last_ns": 536578000000
+        }
+      ],
+      "door_stable": 2,
+      "indoor_stable": [
+        "inside_threshold",
+        "inside_0"
+      ],
+      "indoor_frames_with_id": 32,
+      "edge_rejections": 0
+    },
+    "R5": {
+      "method": "indoor",
+      "verified_pairs": [
+        {
+          "baseline_m": 0.17618,
+          "wall_delta_m": 0.01742,
+          "first_ns": 45844000000,
+          "last_ns": 55044000000
+        }
+      ],
+      "door_stable": 2,
+      "indoor_stable": [
+        "inside_threshold"
+      ],
+      "indoor_frames_with_id": 33,
+      "edge_rejections": 17
+    },
+    "R6": {
+      "method": "indoor",
+      "verified_pairs": [],
+      "door_stable": 1,
+      "indoor_stable": [
+        "inside_threshold"
+      ],
+      "indoor_frames_with_id": 16,
+      "edge_rejections": 0
+    }
+  },
+  "collision_monitor": true,
+  "verified_confirmation": {
+    "R5": true,
+    "R6": true,
+    "R7": true
+  },
+  "task_completed": true,
+  "original_strict": true,
+  "tf_future_count": 0,
+  "tf_max_ms": 0,
+  "parking_approaches": 1,
+  "sampling_error": null,
+  "parked": true,
+  "stationary_in_target": true,
+  "completed_before_parking": true,
+  "passed": true,
+  "final_xy": [
+    0.931652,
+    0.599008
+  ],
+  "stationary_drift_m": 1.0000000000287557e-06,
+  "waiting_for_parking": 0,
+  "deferred": 0,
+  "refocus": 1,
+  "probes": 0,
+  "scans": [
+    "R5",
+    "R3",
+    "R2",
+    "R4",
+    "R1",
+    "R6",
+    "R7",
+    "R8"
+  ],
+  "state": "parked",
+  "elapsed_sim_s": 710.6,
+  "evidence_folder": "20261212-010237-977167",
+  "videos": {
+    "mapping-6x.mp4": {
+      "frames": 1429,
+      "complete": true
+    },
+    "motion-6x.mp4": {
+      "frames": 1409,
+      "complete": true
+    }
+  }
+}

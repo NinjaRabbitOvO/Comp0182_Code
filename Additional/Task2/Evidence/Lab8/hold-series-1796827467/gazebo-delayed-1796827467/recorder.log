@@ -1,0 +1,22 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796827477.870894492] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796827477.872835149] [rosbag2_storage]: Opened database 'results/gazebo-delayed-1796827467/bag/bag_0.db3' for READ_WRITE.
+[INFO] [1796827477.874137979] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796827477.874155528] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1796827477.880197787] [rosbag2_recorder]: Subscribed to topic '/rosout'
+[INFO] [1796827477.880333061] [rosbag2_recorder]: Recording...
+[INFO] [1796827478.232790812] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_a/amcl_pose'
+[INFO] [1796827478.245883852] [rosbag2_recorder]: Subscribed to topic '/tf'
+[WARN] [1796827478.349098257] [ROSBAG2_TRANSPORT]: Hidden topics are not recorded. Enable them with --include-hidden-topics
+[INFO] [1796827478.350972257] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_b/amcl_pose'
+[INFO] [1796827478.352130732] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_a/cmd_vel_nav'
+[INFO] [1796827478.352891124] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_a/cmd_vel'
+[INFO] [1796827478.353676246] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_a/cmd_vel_smoothed'
+[INFO] [1796827478.354441196] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_b/cmd_vel'
+[INFO] [1796827478.355541898] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_b/cmd_vel_nav'
+[INFO] [1796827478.356314275] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_b/cmd_vel_smoothed'
+[INFO] [1796827478.357257683] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1796827478.919495691] [rosbag2_recorder]: Subscribed to topic '/clock'
+[INFO] [1796827479.033946745] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_a/odom'
+[INFO] [1796827479.037034050] [rosbag2_recorder]: Subscribed to topic '/tb_lab8_b/odom'
+terminate called after throwing an instance of 'rosbag2_storage_plugins::SqliteException'
+  what():  Error when processing SQL statement. SQLite error (5): database is locked

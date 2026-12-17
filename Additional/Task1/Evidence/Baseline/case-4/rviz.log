@@ -1,0 +1,71 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33mrviz[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: command line)
+  ROS_DOMAIN_ID: [33m84[0m (source: command line)
+  USE_SIM_TIME: [33mtrue[0m (source: command line)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: command line)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: shell)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-12-00-23-37-588275-fcdbff7da036-244
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rviz2-1]: process started with pid [278]
+[rviz2-1] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-student'
+[rviz2-1] [INFO] [1797035019.438533526] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1797035019.438630957] [rviz2]: OpenGl version: 4.1 (GLSL 4.1)
+[rviz2-1] [INFO] [1797035019.476427888] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1797035019.786091253] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1797035019.927835458] [Decoder]: forcing output encoding: bgr8
+[rviz2-1] [INFO] [1797035019.928182206] [Decoder]: decoder h264 has no hardware acceleration
+[rviz2-1] [INFO] [1797035019.928198741] [Decoder]: using decoder       h264 with options: 
+[rviz2-1] [INFO] [1797035019.928691379] [Decoder]: decoding with h264
+[rviz2-1] [INFO] [1797035021.311077985] [rviz2]: Trying to create a map of size 190 x 130 using 1 swatches
+[rviz2-1] [INFO] [1797035021.313146325] [rviz2]: Trying to create a map of size 95 x 65 using 1 swatches
+[rviz2-1] [ERROR] [1797035021.328718707] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+[rviz2-1] active samplers with a different type refer to the same texture image unit
+[rviz2-1] [INFO] [1797035021.376002841] [rviz2]: Trying to create a map of size 96 x 67 using 1 swatches
+[rviz2-1] [INFO] [1797035021.432004804] [rviz2]: Trying to create a map of size 192 x 134 using 1 swatches
+[rviz2-1] [INFO] [1797035031.306002175] [rviz2]: Trying to create a map of size 99 x 74 using 1 swatches
+[rviz2-1] [INFO] [1797035031.887912038] [rviz2]: Trying to create a map of size 198 x 148 using 1 swatches
+[rviz2-1] [INFO] [1797035032.300229459] [rviz2]: Trying to create a map of size 99 x 76 using 1 swatches
+[rviz2-1] [INFO] [1797035033.291335134] [rviz2]: Trying to create a map of size 99 x 77 using 1 swatches
+[rviz2-1] [INFO] [1797035033.385263894] [rviz2]: Trying to create a map of size 198 x 154 using 1 swatches
+[rviz2-1] [INFO] [1797035034.283373118] [rviz2]: Trying to create a map of size 99 x 78 using 1 swatches
+[rviz2-1] [INFO] [1797035034.883843810] [rviz2]: Trying to create a map of size 198 x 156 using 1 swatches
+[rviz2-1] [INFO] [1797035035.342675633] [rviz2]: Trying to create a map of size 99 x 79 using 1 swatches
+[rviz2-1] [INFO] [1797035036.366925927] [rviz2]: Trying to create a map of size 198 x 158 using 1 swatches
+[rviz2-1] [INFO] [1797035039.543000679] [rviz2]: Trying to create a map of size 109 x 79 using 1 swatches
+[rviz2-1] [INFO] [1797035040.891350542] [rviz2]: Trying to create a map of size 218 x 158 using 1 swatches
+[rviz2-1] [INFO] [1797035044.634345494] [rviz2]: Trying to create a map of size 109 x 80 using 1 swatches
+[rviz2-1] [INFO] [1797035045.374267933] [rviz2]: Trying to create a map of size 218 x 160 using 1 swatches
+[rviz2-1] [INFO] [1797035069.873056095] [rviz2]: Trying to create a map of size 109 x 99 using 1 swatches
+[rviz2-1] [INFO] [1797035070.870654198] [rviz2]: Trying to create a map of size 218 x 198 using 1 swatches
+[rviz2-1] [INFO] [1797035080.907617631] [rviz2]: Trying to create a map of size 115 x 99 using 1 swatches
+[rviz2-1] [INFO] [1797035081.392279478] [rviz2]: Trying to create a map of size 230 x 198 using 1 swatches
+[rviz2-1] [INFO] [1797035098.265422252] [rviz2]: Trying to create a map of size 116 x 99 using 1 swatches
+[rviz2-1] [INFO] [1797035099.397832759] [rviz2]: Trying to create a map of size 232 x 198 using 1 swatches
+[rviz2-1] [INFO] [1797035126.686441242] [rviz2]: Trying to create a map of size 116 x 103 using 1 swatches
+[rviz2-1] [INFO] [1797035127.870756845] [rviz2]: Trying to create a map of size 232 x 206 using 1 swatches
+[rviz2-1] [INFO] [1797035153.188729498] [rviz2]: Trying to create a map of size 116 x 104 using 1 swatches
+[rviz2-1] [INFO] [1797035153.427927857] [rviz2]: Trying to create a map of size 232 x 208 using 1 swatches
+[rviz2-1] [INFO] [1797035192.633764641] [rviz2]: Trying to create a map of size 116 x 144 using 1 swatches
+[rviz2-1] [INFO] [1797035193.878065086] [rviz2]: Trying to create a map of size 232 x 288 using 1 swatches
+[rviz2-1] [INFO] [1797035212.759925553] [rviz2]: Trying to create a map of size 116 x 147 using 1 swatches
+[rviz2-1] [INFO] [1797035213.366113753] [rviz2]: Trying to create a map of size 232 x 294 using 1 swatches
+[rviz2-1] [INFO] [1797035224.918232402] [rviz2]: Trying to create a map of size 116 x 156 using 1 swatches
+[rviz2-1] [INFO] [1797035225.369646290] [rviz2]: Trying to create a map of size 232 x 312 using 1 swatches
+[rviz2-1] [INFO] [1797035315.241049855] [rviz2]: Trying to create a map of size 152 x 156 using 1 swatches
+[rviz2-1] [INFO] [1797035315.360886523] [rviz2]: Trying to create a map of size 304 x 312 using 1 swatches
+[rviz2-1] [INFO] [1797035551.362434074] [rviz2]: Trying to create a map of size 152 x 165 using 1 swatches
+[rviz2-1] [INFO] [1797035552.386336425] [rviz2]: Trying to create a map of size 304 x 330 using 1 swatches
+[rviz2-1] [INFO] [1797035563.327946978] [rviz2]: Trying to create a map of size 155 x 165 using 1 swatches
+[rviz2-1] [INFO] [1797035564.351772965] [rviz2]: Trying to create a map of size 310 x 330 using 1 swatches
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [rviz2-1]: sending signal 'SIGINT' to process[rviz2-1]
+[rviz2-1] [INFO] [1797035815.293830229] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-1] [INFO] [1797035815.303675488] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [rviz2-1]: process has finished cleanly [pid 278]

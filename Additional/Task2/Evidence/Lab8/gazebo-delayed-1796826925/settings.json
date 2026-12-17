@@ -1,0 +1,30 @@
+{
+  "scenario": "delayed",
+  "rviz": true,
+  "topics": [
+    "/clock",
+    "/tf",
+    "/tf_static",
+    "/rosout",
+    "/tb_lab8_a/odom",
+    "/tb_lab8_a/cmd_vel_nav",
+    "/tb_lab8_a/cmd_vel_smoothed",
+    "/tb_lab8_a/cmd_vel",
+    "/tb_lab8_a/amcl_pose",
+    "/tb_lab8_a/follow_path/_action/status",
+    "/tb_lab8_b/odom",
+    "/tb_lab8_b/cmd_vel_nav",
+    "/tb_lab8_b/cmd_vel_smoothed",
+    "/tb_lab8_b/cmd_vel",
+    "/tb_lab8_b/amcl_pose",
+    "/tb_lab8_b/follow_path/_action/status"
+  ],
+  "environment": {
+    "ROS_DISTRO": "humble",
+    "RMW_IMPLEMENTATION": null,
+    "ROS_DOMAIN_ID": "116",
+    "ROS_LOCALHOST_ONLY": "1",
+    "USE_SIM_TIME": "true",
+    "LAB8_GOAL_TOLERANCE_M": "0.03"
+  }
+}

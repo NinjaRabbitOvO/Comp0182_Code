@@ -1,0 +1,106 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33msurvey-rooms[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: .env)
+  ROS_DOMAIN_ID: [33m112[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796861005.371313854] [tb_112.room_survey]: Opposite wall faces have insufficient measured span
+[INFO] [1796861005.384384493] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796861005.397861971] [tb_112.room_survey]: Nav2 goal (1.71, 1.30)
+[INFO] [1796861035.688931315] [tb_112.room_survey]: Opposite wall faces have insufficient measured span
+[INFO] [1796861035.701247261] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796861035.714349547] [tb_112.room_survey]: Nav2 goal (3.86, -1.45)
+[INFO] [1796861071.853715358] [tb_112.room_survey]: LiDAR scale x=1.200 y=1.203, wall fit=0.88, L-wall support=1.00, orientation margin=0.221
+[INFO] [1796861071.866568813] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796861071.879470967] [tb_112.room_survey]: Nav2 goal (5.51, 2.05)
+[INFO] [1796861113.800906531] [tb_112.room_survey]: LiDAR scale x=1.204 y=1.201, wall fit=0.86, L-wall support=1.00, orientation margin=0.208
+[INFO] [1796861113.858349551] [tb_112.room_survey]: Scanning R3
+[INFO] [1796861113.872459914] [tb_112.room_survey]: Nav2 goal (5.86, 1.00)
+[INFO] [1796861143.749932182] [tb_112.room_survey]: R3: sweep complete, strawberry
+[INFO] [1796861143.801698099] [tb_112.room_survey]: Nav2 goal (4.91, 0.75)
+[INFO] [1796861167.627415568] [tb_112.room_survey]: Nav2 goal (4.56, 0.35)
+[INFO] [1796861179.553332615] [tb_112.room_survey]: Leaving R3 via the common aisle
+[INFO] [1796861179.568468257] [tb_112.room_survey]: Nav2 goal (4.46, 0.10)
+[INFO] [1796861187.208468073] [tb_112.room_survey]: LiDAR scale x=1.204 y=1.200, wall fit=0.84, L-wall support=1.00, orientation margin=0.213
+[INFO] [1796861187.269591437] [tb_112.room_survey]: Scanning R5
+[INFO] [1796861187.289268062] [tb_112.room_survey]: Nav2 goal (4.16, -0.60)
+[INFO] [1796861202.614654072] [tb_112.room_survey]: Nav2 goal (4.56, -0.90)
+[INFO] [1796861224.730183094] [tb_112.room_survey]: Nav2 goal (4.81, -1.15)
+[INFO] [1796861246.009163382] [tb_112.room_survey]: R5: sweep complete, no sign confirmed
+[INFO] [1796861246.056898130] [tb_112.room_survey]: Nav2 goal (4.56, -0.90)
+[INFO] [1796861259.984168736] [tb_112.room_survey]: Nav2 goal (4.16, -0.60)
+[INFO] [1796861278.259456926] [tb_112.room_survey]: Leaving R5 via the common aisle
+[INFO] [1796861278.271231143] [tb_112.room_survey]: Nav2 goal (4.01, -0.60)
+[INFO] [1796861280.408867211] [tb_112.room_survey]: LiDAR scale x=1.204 y=1.200, wall fit=0.82, L-wall support=1.00, orientation margin=0.207
+[INFO] [1796861280.461521132] [tb_112.room_survey]: Scanning R8
+[INFO] [1796861280.475471719] [tb_112.room_survey]: Nav2 goal (3.26, -1.15)
+[INFO] [1796861302.850552570] [tb_112.room_survey]: Nav2 goal (2.96, -1.55)
+[INFO] [1796861314.426903802] [tb_112.room_survey]: Nav2 goal (2.61, -2.40)
+[INFO] [1796861341.254018061] [tb_112.room_survey]: R8: sweep complete, no sign confirmed
+[INFO] [1796861341.309444134] [tb_112.room_survey]: Nav2 goal (2.96, -1.55)
+[INFO] [1796861357.437004666] [tb_112.room_survey]: Nav2 goal (3.26, -1.15)
+[INFO] [1796861363.316264586] [tb_112.room_survey]: Leaving R8 via the common aisle
+[INFO] [1796861363.331328676] [tb_112.room_survey]: Nav2 goal (3.41, -0.95)
+[INFO] [1796861367.571880979] [tb_112.room_survey]: LiDAR scale x=1.202 y=1.203, wall fit=0.82, L-wall support=1.00, orientation margin=0.211
+[INFO] [1796861367.633956520] [tb_112.room_survey]: Scanning R7
+[INFO] [1796861367.651107160] [tb_112.room_survey]: Nav2 goal (2.11, -0.05)
+[INFO] [1796861386.238567360] [tb_112.room_survey]: Nav2 goal (1.76, -0.45)
+[INFO] [1796861404.015008251] [tb_112.room_survey]: Nav2 goal (1.26, -1.05)
+[INFO] [1796861426.442044492] [tb_112.room_survey]: R7: sweep complete, no sign confirmed
+[INFO] [1796861426.493112727] [tb_112.room_survey]: Nav2 goal (1.76, -0.45)
+[INFO] [1796861443.921478291] [tb_112.room_survey]: Nav2 goal (2.11, -0.05)
+[INFO] [1796861452.989949586] [tb_112.room_survey]: Leaving R7 via the common aisle
+[INFO] [1796861453.004494923] [tb_112.room_survey]: Nav2 goal (2.21, 0.05)
+[INFO] [1796861455.808386765] [tb_112.room_survey]: LiDAR scale x=1.202 y=1.204, wall fit=0.81, L-wall support=1.00, orientation margin=0.215
+[INFO] [1796861455.880623261] [tb_112.room_survey]: Scanning R6
+[INFO] [1796861455.897563295] [tb_112.room_survey]: Nav2 goal (0.96, 1.00)
+[INFO] [1796861474.474971993] [tb_112.room_survey]: Nav2 goal (0.61, 0.60)
+[INFO] [1796861490.002630319] [tb_112.room_survey]: Nav2 goal (-0.49, 0.30)
+[INFO] [1796861516.379242633] [tb_112.room_survey]: R6: sweep complete, no sign confirmed
+[INFO] [1796861516.434448004] [tb_112.room_survey]: Nav2 goal (0.61, 0.60)
+[INFO] [1796861537.410912939] [tb_112.room_survey]: Nav2 goal (0.96, 1.00)
+[INFO] [1796861548.290114170] [tb_112.room_survey]: Leaving R6 via the common aisle
+[INFO] [1796861548.302955531] [tb_112.room_survey]: Nav2 goal (1.06, 1.05)
+[INFO] [1796861550.588608839] [tb_112.room_survey]: LiDAR scale x=1.203 y=1.203, wall fit=0.81, L-wall support=1.00, orientation margin=0.212
+[INFO] [1796861550.641754240] [tb_112.room_survey]: Scanning R4
+[INFO] [1796861550.655961482] [tb_112.room_survey]: Nav2 goal (1.71, 2.35)
+[INFO] [1796861574.638933638] [tb_112.room_survey]: Nav2 goal (1.31, 2.65)
+[INFO] [1796861587.114913289] [tb_112.room_survey]: Nav2 goal (0.86, 2.85)
+[INFO] [1796861608.141988984] [tb_112.room_survey]: R4: sweep complete, no sign confirmed
+[INFO] [1796861608.195375727] [tb_112.room_survey]: Nav2 goal (1.31, 2.65)
+[INFO] [1796861629.820179893] [tb_112.room_survey]: Nav2 goal (1.71, 2.35)
+[INFO] [1796861640.696795365] [tb_112.room_survey]: Leaving R4 via the common aisle
+[INFO] [1796861640.708859969] [tb_112.room_survey]: Nav2 goal (1.86, 2.20)
+[INFO] [1796861645.301865144] [tb_112.room_survey]: LiDAR scale x=1.203 y=1.204, wall fit=0.80, L-wall support=1.00, orientation margin=0.216
+[INFO] [1796861645.358278764] [tb_112.room_survey]: Scanning R1
+[INFO] [1796861645.371852594] [tb_112.room_survey]: Nav2 goal (2.11, 2.45)
+[INFO] [1796861660.948607453] [tb_112.room_survey]: Nav2 goal (2.46, 2.85)
+[INFO] [1796861671.387825262] [tb_112.room_survey]: Nav2 goal (2.66, 3.75)
+[INFO] [1796861696.416172560] [tb_112.room_survey]: R1: sweep complete, banana
+[INFO] [1796861696.473543335] [tb_112.room_survey]: Nav2 goal (2.46, 2.85)
+[INFO] [1796861718.695839068] [tb_112.room_survey]: Nav2 goal (2.11, 2.45)
+[INFO] [1796861728.629800372] [tb_112.room_survey]: Leaving R1 via the common aisle
+[INFO] [1796861728.646560490] [tb_112.room_survey]: Nav2 goal (1.91, 2.25)
+[INFO] [1796861733.493079548] [tb_112.room_survey]: LiDAR scale x=1.203 y=1.203, wall fit=0.79, L-wall support=1.00, orientation margin=0.201
+[INFO] [1796861733.552057240] [tb_112.room_survey]: Scanning R2
+[INFO] [1796861733.567190488] [tb_112.room_survey]: Nav2 goal (3.26, 1.30)
+[INFO] [1796861752.644923376] [tb_112.room_survey]: Nav2 goal (3.56, 1.70)
+[INFO] [1796861771.721796340] [tb_112.room_survey]: Nav2 goal (4.11, 2.30)
+[INFO] [1796861793.764331388] [tb_112.room_survey]: R2: sweep complete, apple
+[INFO] [1796861793.827433945] [tb_112.room_survey]: Nav2 goal (3.56, 1.70)
+[INFO] [1796861809.459176799] [tb_112.room_survey]: Nav2 goal (3.26, 1.30)
+[INFO] [1796861818.137812189] [tb_112.room_survey]: Leaving R2 via the common aisle
+[INFO] [1796861818.153896050] [tb_112.room_survey]: Nav2 goal (3.21, 1.15)
+[INFO] [1796861823.305711745] [tb_112.room_survey]: LiDAR scale x=1.203 y=1.204, wall fit=0.79, L-wall support=1.00, orientation margin=0.205
+[INFO] [1796861823.401239426] [tb_112.room_survey]: All 8 physical rooms scanned; parking in R1 (banana)
+[INFO] [1796861823.417306211] [tb_112.room_survey]: Nav2 goal (2.16, 2.40)
+[INFO] [1796861849.700056382] [tb_112.room_survey]: Nav2 goal (2.46, 2.80)
+[INFO] [1796861864.782772315] [tb_112.room_survey]: Nav2 goal (2.51, 3.85)
+[INFO] [1796861875.107003124] [tb_112.room_survey]: PARKED banana in R1; results /results/large-3/20261210-000323-983053

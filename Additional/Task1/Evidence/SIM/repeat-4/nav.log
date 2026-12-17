@@ -1,0 +1,584 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33mnav[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: command line)
+  ROS_DOMAIN_ID: [33m84[0m (source: command line)
+  USE_SIM_TIME: [33mtrue[0m (source: command line)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: command line)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: shell)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-12-01-02-28-705884-5e8fad5fe6cd-226
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [planner_service.py-1]: process started with pid [298]
+[INFO] [controller_server-2]: process started with pid [301]
+[INFO] [planner_server-3]: process started with pid [303]
+[INFO] [behavior_server-4]: process started with pid [305]
+[INFO] [velocity_smoother-5]: process started with pid [307]
+[INFO] [collision_monitor-6]: process started with pid [309]
+[INFO] [bt_navigator-7]: process started with pid [311]
+[INFO] [waypoint_follower-8]: process started with pid [313]
+[INFO] [lifecycle_manager-9]: process started with pid [315]
+[velocity_smoother-5] [INFO] [1797037348.890975400] [velocity_smoother]: 
+[velocity_smoother-5] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-5] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1797037348.898261630] [controller_server]: 
+[controller_server-2] 	controller_server lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-9] [INFO] [1797037348.898313800] [lifecycle_manager_navigation]: Creating
+[waypoint_follower-8] [INFO] [1797037348.902006433] [waypoint_follower]: 
+[waypoint_follower-8] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-8] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-8] [INFO] [1797037348.902576233] [waypoint_follower]: Creating
+[lifecycle_manager-9] [INFO] [1797037348.902231514] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-3] [INFO] [1797037348.903146050] [planner_server]: 
+[planner_server-3] 	planner_server lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-6] [INFO] [1797037348.906954177] [collision_monitor]: 
+[collision_monitor-6] 	collision_monitor lifecycle node launched. 
+[collision_monitor-6] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-4] [INFO] [1797037348.911193511] [behavior_server]: 
+[behavior_server-4] 	behavior_server lifecycle node launched. 
+[behavior_server-4] 	Waiting on external lifecycle transitions to activate
+[behavior_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-7] [INFO] [1797037348.913094821] [bt_navigator]: 
+[bt_navigator-7] 	bt_navigator lifecycle node launched. 
+[bt_navigator-7] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-7] [INFO] [1797037348.913155144] [bt_navigator]: Creating
+[planner_server-3] [INFO] [1797037348.913102190] [planner_server]: Creating
+[planner_server-3] [INFO] [1797037348.923525643] [global_costmap.global_costmap]: 
+[planner_server-3] 	global_costmap lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1797037348.923974592] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-2] [INFO] [1797037348.930370400] [controller_server]: Creating controller server
+[controller_server-2] [INFO] [1797037348.944298818] [local_costmap.local_costmap]: 
+[controller_server-2] 	local_costmap lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1797037348.944662867] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-9] [INFO] [1797037349.123096608] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-9] [INFO] [1797037349.123140976] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-2] [INFO] [1797037349.125753825] [controller_server]: Configuring controller interface
+[controller_server-2] [INFO] [1797037349.126222432] [controller_server]: getting goal checker plugins..
+[controller_server-2] [INFO] [1797037349.126570044] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-2] [INFO] [1797037349.126636513] [local_costmap.local_costmap]: Configuring
+[controller_server-2] [INFO] [1797037349.134145840] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-2] [INFO] [1797037349.138019016] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-2] [INFO] [1797037349.142327526] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-2] [INFO] [1797037349.142376767] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-2] [INFO] [1797037349.143574903] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-2] [INFO] [1797037349.159952149] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-2] [INFO] [1797037349.160679949] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-2] [INFO] [1797037349.161193762] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-2] [INFO] [1797037349.161589536] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1797037349.167657671] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-9] [INFO] [1797037349.175152527] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-3] [INFO] [1797037349.175411288] [planner_server]: Configuring
+[planner_server-3] [INFO] [1797037349.175434755] [global_costmap.global_costmap]: Configuring
+[planner_server-3] [INFO] [1797037349.181914966] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-3] [INFO] [1797037349.184655012] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-3] [INFO] [1797037349.185907230] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-3] [INFO] [1797037349.185934707] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-3] [INFO] [1797037349.186810734] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-3] [INFO] [1797037349.195803116] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-3] [INFO] [1797037349.195841627] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-3] [INFO] [1797037349.197045155] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-3] [INFO] [1797037349.210151872] [planner_server]: Created global planner plugin Student of type planner/StudentPlanner
+[planner_server-3] [WARN] [1797037349.210522668] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[planner_server-3] [INFO] [1797037349.221660646] [planner_server]: Planner Server has Student  planners available.
+[lifecycle_manager-9] [INFO] [1797037349.230884379] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-4] [INFO] [1797037349.231105265] [behavior_server]: Configuring
+[behavior_server-4] [INFO] [1797037349.239799733] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-4] [INFO] [1797037349.240402259] [behavior_server]: Configuring spin
+[behavior_server-4] [INFO] [1797037349.246001210] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-4] [INFO] [1797037349.246518205] [behavior_server]: Configuring wait
+[lifecycle_manager-9] [INFO] [1797037349.251274876] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-5] [INFO] [1797037349.251708008] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-9] [INFO] [1797037349.256099258] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-6] [INFO] [1797037349.256312495] [collision_monitor]: Configuring
+[collision_monitor-6] [INFO] [1797037349.262694175] [collision_monitor]: [Stop]: Creating Polygon
+[collision_monitor-6] [INFO] [1797037349.265144835] [collision_monitor]: [scan]: Creating Scan
+[lifecycle_manager-9] [INFO] [1797037349.268982466] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1797037349.269243666] [bt_navigator]: Configuring
+[lifecycle_manager-9] [INFO] [1797037349.345935668] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-8] [INFO] [1797037349.346172485] [waypoint_follower]: Configuring
+[waypoint_follower-8] [INFO] [1797037349.358190588] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[waypoint_follower-8] [INFO] [1797037349.358638317] [waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[lifecycle_manager-9] [INFO] [1797037349.359158085] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-2] [INFO] [1797037349.359350464] [controller_server]: Activating
+[controller_server-2] [INFO] [1797037349.359377897] [local_costmap.local_costmap]: Activating
+[controller_server-2] [INFO] [1797037349.359385300] [local_costmap.local_costmap]: Checking transform
+[controller_server-2] [INFO] [1797037349.359399671] [local_costmap.local_costmap]: Timed out waiting for transform from tb_112/base_footprint to tb_112/odom to become available, tf error: Invalid frame ID "tb_112/odom" passed to canTransform argument target_frame - frame does not exist
+[planner_server-3] [INFO] [1797037349.635722146] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 74 X 65 at 0.050000 m/pix
+[controller_server-2] [INFO] [1797037349.859551167] [local_costmap.local_costmap]: start
+[controller_server-2] [INFO] [1797037349.960504400] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1797037349.960555104] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797037350.065232737] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-9] [INFO] [1797037350.065283302] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-3] [INFO] [1797037350.065537771] [planner_server]: Activating
+[planner_server-3] [INFO] [1797037350.065568950] [global_costmap.global_costmap]: Activating
+[planner_server-3] [INFO] [1797037350.065575429] [global_costmap.global_costmap]: Checking transform
+[planner_server-3] [INFO] [1797037350.065658808] [global_costmap.global_costmap]: start
+[planner_server-3] [INFO] [1797037350.567757660] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797037350.671172387] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-9] [INFO] [1797037350.671223398] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-4] [INFO] [1797037350.671519911] [behavior_server]: Activating
+[behavior_server-4] [INFO] [1797037350.671542707] [behavior_server]: Activating spin
+[behavior_server-4] [INFO] [1797037350.671551092] [behavior_server]: Activating wait
+[behavior_server-4] [INFO] [1797037350.671558980] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797037350.775289794] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-9] [INFO] [1797037350.775359450] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-5] [INFO] [1797037350.775635609] [velocity_smoother]: Activating
+[velocity_smoother-5] [INFO] [1797037350.775682548] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797037350.880430025] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-9] [INFO] [1797037350.880475071] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-6] [INFO] [1797037350.880787759] [collision_monitor]: Activating
+[collision_monitor-6] [INFO] [1797037350.880816464] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797037350.985313676] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-9] [INFO] [1797037350.985365637] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1797037350.985665533] [bt_navigator]: Activating
+[bt_navigator-7] [INFO] [1797037351.029553989] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[planner_server-3] [INFO] [1797037351.065783051] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 74 X 66 at 0.050000 m/pix
+[lifecycle_manager-9] [INFO] [1797037351.134312482] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-9] [INFO] [1797037351.134364346] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-8] [INFO] [1797037351.134685999] [waypoint_follower]: Activating
+[waypoint_follower-8] [INFO] [1797037351.134716078] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797037351.239068208] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-9] [INFO] [1797037351.239114413] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-9] [INFO] [1797037351.239120880] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[planner_server-3] [INFO] [1797037354.065785698] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 95 X 67 at 0.050000 m/pix
+[bt_navigator-7] [INFO] [1797037360.948427734] [bt_navigator]: Begin navigating from current location (-0.00, -0.00) to (0.73, -0.03)
+[controller_server-2] [INFO] [1797037360.969153461] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [WARN] [1797037360.969232106] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[planner_server-3] [INFO] [1797037361.065787917] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 96 X 67 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797037362.065794951] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 97 X 72 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797037363.065803355] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 97 X 82 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797037367.065793758] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 145 X 83 at 0.050000 m/pix
+[controller_server-2] [INFO] [1797037368.579584954] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037368.618909154] [bt_navigator]: Goal succeeded
+[bt_navigator-7] [INFO] [1797037368.685609348] [bt_navigator]: Begin navigating from current location (0.64, 0.00) to (0.93, 0.67)
+[controller_server-2] [INFO] [1797037368.706206942] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-3] [INFO] [1797037370.065772866] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 157 X 83 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797037376.065788094] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 157 X 84 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797037377.065776456] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 157 X 85 at 0.050000 m/pix
+[controller_server-2] [INFO] [1797037384.956506769] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037384.995983923] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797037390.029261918] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037390.029393374] [behavior_server]: Turning -1.03 for spin behavior.
+[behavior_server-4] [INFO] [1797037392.929609145] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037398.525575656] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037398.525658814] [behavior_server]: Turning -0.35 for spin behavior.
+[behavior_server-4] [INFO] [1797037400.125877618] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037405.479165092] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037405.479247340] [behavior_server]: Turning -0.24 for spin behavior.
+[behavior_server-4] [INFO] [1797037406.579462011] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1797037408.065778831] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 160 X 85 at 0.050000 m/pix
+[behavior_server-4] [INFO] [1797037412.475108439] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037412.475179860] [behavior_server]: Turning 0.64 for spin behavior.
+[behavior_server-4] [INFO] [1797037414.475348585] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037416.267352503] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037416.267427164] [behavior_server]: Turning 0.12 for spin behavior.
+[behavior_server-4] [INFO] [1797037417.067613948] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037418.781176088] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037418.781250265] [behavior_server]: Turning 0.54 for spin behavior.
+[behavior_server-4] [INFO] [1797037420.581482700] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037422.460564689] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037422.460679645] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797037424.560899951] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037426.461718783] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037426.461791192] [behavior_server]: Turning 0.71 for spin behavior.
+[planner_server-3] [INFO] [1797037427.065792726] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 160 X 98 at 0.050000 m/pix
+[behavior_server-4] [INFO] [1797037428.662058434] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1797037430.065772912] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 160 X 99 at 0.050000 m/pix
+[behavior_server-4] [INFO] [1797037430.410018860] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037430.410095473] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797037432.610421568] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037434.401236168] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037434.401317227] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797037436.501507388] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037438.427985457] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037438.428079662] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037440.528407605] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037442.496107297] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037442.496177890] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797037444.596407601] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1797037446.065777131] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 160 X 103 at 0.050000 m/pix
+[bt_navigator-7] [INFO] [1797037457.623793142] [bt_navigator]: Begin navigating from current location (0.89, 0.65) to (0.93, 0.62)
+[controller_server-2] [INFO] [1797037457.644364442] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797037457.644550287] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037457.684132644] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797037464.248768591] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037464.248846283] [behavior_server]: Turning 0.37 for spin behavior.
+[planner_server-3] [INFO] [1797037465.065850790] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 160 X 107 at 0.050000 m/pix
+[behavior_server-4] [INFO] [1797037465.749040765] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037474.520416035] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037474.520487747] [behavior_server]: Turning -0.07 for spin behavior.
+[behavior_server-4] [INFO] [1797037475.120759209] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037482.174448525] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037482.174564473] [behavior_server]: Turning 0.41 for spin behavior.
+[behavior_server-4] [INFO] [1797037483.674815879] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037485.534527806] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037485.534606977] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037487.735773293] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037489.566798916] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037489.566862907] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797037491.667088281] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037493.568382666] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037493.568449648] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037495.768662427] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037497.499943791] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037497.500011176] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037499.600252750] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037501.501108581] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037501.501180720] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037503.601467804] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037505.449635148] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037505.449703577] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037507.649947631] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037509.436735212] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037509.436814315] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037511.637076698] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037517.154521139] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037517.154593170] [behavior_server]: Turning 3.04 for spin behavior.
+[behavior_server-4] [INFO] [1797037523.954977197] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1797037538.565794406] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 160 X 108 at 0.050000 m/pix
+[bt_navigator-7] [INFO] [1797037538.657942217] [bt_navigator]: Begin navigating from current location (0.65, 0.72) to (0.68, 0.72)
+[controller_server-2] [INFO] [1797037538.678332185] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797037538.678503034] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037538.718256122] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797037551.379043389] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037551.379127184] [behavior_server]: Turning -1.63 for spin behavior.
+[planner_server-3] [INFO] [1797037551.565792513] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 160 X 144 at 0.050000 m/pix
+[behavior_server-4] [INFO] [1797037555.379327920] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037569.876498483] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037569.876569525] [behavior_server]: Turning -0.09 for spin behavior.
+[behavior_server-4] [INFO] [1797037570.576753414] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037572.219483752] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037572.219562631] [behavior_server]: Turning 0.82 for spin behavior.
+[behavior_server-4] [INFO] [1797037574.519762375] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037576.380244105] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037576.380309979] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037578.580604056] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037580.389505261] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037580.389570872] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037582.589867632] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037584.378669705] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037584.378747222] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037586.478935920] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037588.413259491] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037588.413348120] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037590.613561275] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037592.412601485] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037592.412676757] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037594.512917626] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037596.414533506] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037596.414624454] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797037598.514860403] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037608.793545168] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037608.793632241] [behavior_server]: Turning 2.64 for spin behavior.
+[behavior_server-4] [INFO] [1797037614.893913624] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797037628.587893783] [bt_navigator]: Begin navigating from current location (0.65, -0.03) to (0.68, 0.02)
+[controller_server-2] [INFO] [1797037628.608451397] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797037628.628868710] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037628.668200500] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797037639.529093386] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037639.529172200] [behavior_server]: Turning 0.04 for spin behavior.
+[behavior_server-4] [INFO] [1797037640.129595854] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037652.974320137] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037652.974400504] [behavior_server]: Turning -0.23 for spin behavior.
+[behavior_server-4] [INFO] [1797037654.174874881] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037655.882746948] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037655.882815748] [behavior_server]: Turning 0.83 for spin behavior.
+[behavior_server-4] [INFO] [1797037658.183035051] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037660.091798224] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037660.091867268] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797037662.192094994] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037664.093967452] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037664.094054299] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037666.194285974] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037668.091266255] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037668.091433609] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037670.191624827] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037672.170683242] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037672.170781990] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037674.376986613] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037676.091235845] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037676.091384027] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797037678.291591965] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037680.187650374] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037680.187779182] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037682.288021870] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797037696.853708496] [bt_navigator]: Begin navigating from current location (0.63, -0.66) to (0.68, -0.63)
+[controller_server-2] [INFO] [1797037696.874128071] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797037696.874326723] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037696.913999179] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797037701.996319760] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037701.996446393] [behavior_server]: Turning -2.66 for spin behavior.
+[behavior_server-4] [INFO] [1797037707.696664172] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037715.457947745] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037715.458019151] [behavior_server]: Turning -0.07 for spin behavior.
+[behavior_server-4] [INFO] [1797037716.058297071] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037724.781662374] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037724.781731348] [behavior_server]: Turning -0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037726.982065133] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037728.765474735] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037728.765552402] [behavior_server]: Turning 0.85 for spin behavior.
+[behavior_server-4] [INFO] [1797037731.165804132] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037733.052957477] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037733.053131748] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037735.153391230] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037737.122519055] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037737.122596957] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037739.322884687] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037741.051466187] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037741.051539809] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797037743.251745750] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037745.056208367] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037745.056322117] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037747.156612690] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037749.021727009] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037749.021885957] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797037751.122215020] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037753.019287727] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037753.019456069] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037755.119715842] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037763.261128694] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037763.261197886] [behavior_server]: Turning 2.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037769.461404173] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1797037783.065843626] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 160 X 162 at 0.050000 m/pix
+[bt_navigator-7] [INFO] [1797037785.825080402] [bt_navigator]: Begin navigating from current location (0.65, -0.68) to (0.68, -0.68)
+[controller_server-2] [INFO] [1797037785.845584420] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797037785.846017538] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037785.885353371] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797037801.205495770] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037801.205635206] [behavior_server]: Turning 0.19 for spin behavior.
+[behavior_server-4] [INFO] [1797037802.405840003] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037810.806244301] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037810.806365957] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037812.906588770] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037814.831629468] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037814.831696074] [behavior_server]: Turning 0.68 for spin behavior.
+[behavior_server-4] [INFO] [1797037816.931920751] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037818.698410358] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037818.698492181] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797037820.898774816] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037822.716174610] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037822.716247689] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037824.816582996] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037826.714864221] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037826.714947818] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037828.815190411] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037830.748976452] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037830.749052332] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037832.949280042] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037834.812533636] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037834.812609816] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037836.912988489] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037838.780215819] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037838.780286088] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037840.880476136] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797037860.041034234] [bt_navigator]: Begin navigating from current location (1.21, -0.68) to (1.23, -0.63)
+[controller_server-2] [INFO] [1797037860.061767516] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797037860.061971770] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037860.101411931] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797037871.676918665] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037871.677000392] [behavior_server]: Turning -1.61 for spin behavior.
+[behavior_server-4] [INFO] [1797037875.577207306] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037881.223140959] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037881.223358305] [behavior_server]: Turning -0.14 for spin behavior.
+[behavior_server-4] [INFO] [1797037882.623596651] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037895.080263042] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037895.080337446] [behavior_server]: Turning -0.17 for spin behavior.
+[behavior_server-4] [INFO] [1797037896.080632122] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037897.757867690] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037897.757963180] [behavior_server]: Turning 0.83 for spin behavior.
+[behavior_server-4] [INFO] [1797037900.158296695] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037901.984318515] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037901.984435467] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037904.084650321] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037905.933468298] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037905.933540848] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797037908.142771410] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037909.918815895] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037909.918891647] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797037912.133888291] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037913.948509622] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037913.948587003] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797037916.048789675] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037917.948519579] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037917.948590461] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037920.048784632] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037921.950246447] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037921.950331360] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037924.050559647] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797037939.146532792] [bt_navigator]: Begin navigating from current location (1.21, -0.03) to (1.13, 0.02)
+[controller_server-2] [INFO] [1797037939.167021461] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797037939.167223432] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797037939.206870267] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797037951.026501540] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037951.026599735] [behavior_server]: Turning -1.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037955.126919318] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037964.089170434] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037964.089237636] [behavior_server]: Turning -0.09 for spin behavior.
+[behavior_server-4] [INFO] [1797037964.789416568] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037973.278262127] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037973.278327870] [behavior_server]: Turning -0.68 for spin behavior.
+[behavior_server-4] [INFO] [1797037975.378595189] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037977.128025149] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037977.128144507] [behavior_server]: Turning 0.85 for spin behavior.
+[behavior_server-4] [INFO] [1797037979.528358612] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037981.340613437] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037981.340683671] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037983.440898966] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037985.340897733] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037985.340968989] [behavior_server]: Turning 0.69 for spin behavior.
+[behavior_server-4] [INFO] [1797037987.441167116] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037989.404756125] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037989.404892312] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797037991.505101651] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037993.472986091] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037993.473057736] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797037995.573259492] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797037997.375101185] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797037997.375175336] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797037999.575453487] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797038001.373689499] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797038001.373764855] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797038003.573979035] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797038020.782201685] [bt_navigator]: Begin navigating from current location (1.16, 0.67) to (1.08, 0.62)
+[controller_server-2] [INFO] [1797038020.802735278] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797038020.802978526] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797038020.842657008] [bt_navigator]: Goal succeeded
+[bt_navigator-7] [INFO] [1797038021.017044682] [bt_navigator]: Begin navigating from current location (1.15, 0.67) to (1.18, -0.63)
+[controller_server-2] [INFO] [1797038021.037517249] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797038040.037860958] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797038040.077503565] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797038045.679214432] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797038045.679295353] [behavior_server]: Turning 1.70 for spin behavior.
+[behavior_server-4] [INFO] [1797038049.879706980] [behavior_server]: spin completed successfully
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[waypoint_follower-8] [INFO] [1797038069.934572710] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-8] [INFO] [1797038069.934645489] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[collision_monitor-6] [INFO] [1797038069.934575978] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-6] [INFO] [1797038069.934628275] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[collision_monitor-6] [INFO] [1797038069.934686141] [collision_monitor]: Deactivating
+[collision_monitor-6] [INFO] [1797038069.934697649] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[bt_navigator-7] [INFO] [1797038069.934607391] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-7] [INFO] [1797038069.934645661] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-7] [INFO] [1797038069.934712077] [bt_navigator]: Deactivating
+[bt_navigator-7] [INFO] [1797038069.934726475] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[behavior_server-4] [INFO] [1797038069.934684043] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-4] [INFO] [1797038069.934736720] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-4] [INFO] [1797038069.934797153] [behavior_server]: Deactivating
+[velocity_smoother-5] [INFO] [1797038069.934695544] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-5] [INFO] [1797038069.934758149] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-5] [INFO] [1797038069.934812559] [velocity_smoother]: Deactivating
+[INFO] [lifecycle_manager-9]: sending signal 'SIGINT' to process[lifecycle_manager-9]
+[INFO] [waypoint_follower-8]: sending signal 'SIGINT' to process[waypoint_follower-8]
+[INFO] [bt_navigator-7]: sending signal 'SIGINT' to process[bt_navigator-7]
+[INFO] [collision_monitor-6]: sending signal 'SIGINT' to process[collision_monitor-6]
+[INFO] [velocity_smoother-5]: sending signal 'SIGINT' to process[velocity_smoother-5]
+[ERROR] [waypoint_follower-8]: process has died [pid 313, exit code -2, cmd '/opt/ros/humble/lib/nav2_waypoint_follower/waypoint_follower --ros-args -r __node:=waypoint_follower --params-file /tmp/launch_params_y6506lj5 --params-file /tmp/launch_params_wuhpftc5'].
+[INFO] [behavior_server-4]: sending signal 'SIGINT' to process[behavior_server-4]
+[INFO] [planner_server-3]: sending signal 'SIGINT' to process[planner_server-3]
+[ERROR] [collision_monitor-6]: process has died [pid 309, exit code -2, cmd '/opt/ros/humble/lib/nav2_collision_monitor/collision_monitor --ros-args -r __node:=collision_monitor --params-file /tmp/launch_params_y6506lj5 --params-file /tmp/launch_params_p3_079si'].
+[ERROR] [velocity_smoother-5]: process has died [pid 307, exit code -2, cmd '/opt/ros/humble/lib/nav2_velocity_smoother/velocity_smoother --ros-args -r __node:=velocity_smoother --params-file /tmp/launch_params_y6506lj5 --params-file /tmp/launch_params_8k1ie412 -r cmd_vel:=cmd_vel_nav'].
+[INFO] [controller_server-2]: sending signal 'SIGINT' to process[controller_server-2]
+[ERROR] [behavior_server-4]: process has died [pid 305, exit code -2, cmd '/opt/ros/humble/lib/nav2_behaviors/behavior_server --ros-args -r __node:=behavior_server --params-file /tmp/launch_params_y6506lj5 --params-file /tmp/launch_params_jscrzvzy -r cmd_vel:=cmd_vel_nav'].
+[INFO] [planner_service.py-1]: sending signal 'SIGINT' to process[planner_service.py-1]
+[waypoint_follower-8] [INFO] [1797038069.938140455] [waypoint_follower]: Deactivating
+[waypoint_follower-8] [INFO] [1797038069.938180335] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[behavior_server-4] [INFO] [1797038069.934830413] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[velocity_smoother-5] [INFO] [1797038069.934835929] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[planner_server-3] [INFO] [1797038069.935089127] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-3] [INFO] [1797038069.935117983] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-3] [INFO] [1797038069.935149582] [planner_server]: Deactivating
+[planner_server-3] [INFO] [1797038069.935166767] [global_costmap.global_costmap]: Deactivating
+[ERROR] [planner_service.py-1]: process has died [pid 298, exit code -2, cmd '/lab/ros2_ws/install/planner/lib/planner/planner_service.py --ros-args --params-file /tmp/launch_params__caf68fi'].
+[lifecycle_manager-9] [INFO] [1797038069.935162959] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-9] [INFO] [1797038069.935223890] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-9] [INFO] [1797038069.935253330] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[controller_server-2] [INFO] [1797038069.935533894] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-2] [INFO] [1797038069.935575669] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-2] [INFO] [1797038069.935791424] [controller_server]: Deactivating
+[controller_server-2] [INFO] [1797038069.935817100] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1797038069.935849210] [local_costmap.local_costmap]: Deactivating
+[bt_navigator-7] [INFO] [1797038069.944920272] [bt_navigator]: Cleaning up
+[collision_monitor-6] [INFO] [1797038069.944935501] [collision_monitor]: Cleaning up
+[collision_monitor-6] [INFO] [1797038069.944987093] [collision_monitor]: [Stop]: Destroying Polygon
+[collision_monitor-6] [INFO] [1797038069.945010950] [collision_monitor]: [scan]: Destroying Scan
+[behavior_server-4] [INFO] [1797038069.945108166] [behavior_server]: Cleaning up
+[velocity_smoother-5] [INFO] [1797038069.945169002] [velocity_smoother]: Cleaning up
+[velocity_smoother-5] [INFO] [1797038069.945194141] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[waypoint_follower-8] [INFO] [1797038069.948403169] [waypoint_follower]: Cleaning up
+[collision_monitor-6] [INFO] [1797038069.949291648] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-5] [INFO] [1797038069.949607294] [velocity_smoother]: Destroying
+[planner_service.py-1] Traceback (most recent call last):
+[planner_service.py-1]   File "/lab/ros2_ws/install/planner/lib/planner/planner_service.py", line 87, in main
+[behavior_server-4] [INFO] [1797038069.951474569] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[waypoint_follower-8] [INFO] [1797038069.952712402] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[collision_monitor-6] [INFO] [1797038069.955613976] [collision_monitor]: Destroying
+[waypoint_follower-8] [INFO] [1797038069.957622205] [waypoint_follower]: Destroying
+[planner_service.py-1]     rclpy.spin(node)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[planner_service.py-1]     executor.spin_once()
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[planner_service.py-1]     self._spin_once_impl(timeout_sec)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[planner_service.py-1]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[planner_service.py-1]     return next(self._cb_iter)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+[planner_service.py-1]     wait_set.wait(timeout_nsec)
+[planner_service.py-1] KeyboardInterrupt
+[planner_service.py-1] 
+[planner_service.py-1] During handling of the above exception, another exception occurred:
+[planner_service.py-1] 
+[planner_service.py-1] Traceback (most recent call last):
+[planner_service.py-1]   File "/lab/ros2_ws/install/planner/lib/planner/planner_service.py", line 94, in <module>
+[controller_server-2] [INFO] [1797038069.959888475] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[behavior_server-4] [INFO] [1797038069.964887056] [behavior_server]: Destroying
+[planner_service.py-1]     main()
+[planner_service.py-1]   File "/lab/ros2_ws/install/planner/lib/planner/planner_service.py", line 90, in main
+[controller_server-2] [INFO] [1797038069.970294974] [controller_server]: Cleaning up
+[controller_server-2] [INFO] [1797038069.970359495] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1797038069.970432100] [local_costmap.local_costmap]: Cleaning up
+[planner_service.py-1]     rclpy.shutdown()
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[planner_service.py-1]     _shutdown(context=context)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[planner_service.py-1]     return context.shutdown()
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[planner_service.py-1]     self.__context.shutdown()
+[planner_service.py-1] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[controller_server-2] [INFO] [1797038069.986541778] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-2] [INFO] [1797038069.988449174] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-2] [INFO] [1797038069.989263930] [local_costmap.local_costmap]: Destroying
+[controller_server-2] [INFO] [1797038069.996230514] [controller_server]: Destroying
+[bt_navigator-7] [INFO] [1797038070.000036202] [bt_navigator]: Completed Cleaning up
+[bt_navigator-7] [INFO] [1797038070.000080807] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[bt_navigator-7] [INFO] [1797038070.001110494] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-7] [INFO] [1797038070.006587270] [bt_navigator]: Destroying
+[lifecycle_manager-9] [INFO] [1797038070.025729104] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-9] [INFO] [1797038070.026921488] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[planner_server-3] [INFO] [1797038070.065896709] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-3] [INFO] [1797038070.076125556] [planner_server]: Cleaning up
+[planner_server-3] [INFO] [1797038070.080343819] [global_costmap.global_costmap]: Cleaning up
+[planner_server-3] [INFO] [1797038070.088697772] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-3] [INFO] [1797038070.089052134] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-3] [INFO] [1797038070.090202138] [global_costmap.global_costmap]: Destroying
+[planner_server-3] [INFO] [1797038070.093438829] [planner_server]: Destroying
+[INFO] [controller_server-2]: process has finished cleanly [pid 301]
+[INFO] [bt_navigator-7]: process has finished cleanly [pid 311]
+[INFO] [lifecycle_manager-9]: process has finished cleanly [pid 315]
+[INFO] [planner_server-3]: process has finished cleanly [pid 303]

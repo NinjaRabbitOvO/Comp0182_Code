@@ -1,0 +1,63 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33msurvey-record[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: command line)
+  ROS_DOMAIN_ID: [33m118[0m (source: command line)
+  USE_SIM_TIME: [33mtrue[0m (source: command line)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: command line)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796905992.974682922] [tb_112.room_survey]: Opposite wall faces have insufficient measured span
+[INFO] [1796905993.002010087] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796905993.024196465] [tb_112.room_survey]: Nav2 goal (0.71, -0.07)
+[INFO] [1796906004.030144606] [tb_112.room_survey]: LiDAR scale x=0.485 y=0.493, wall fit=0.81, L-wall support=1.00, orientation margin=0.208
+[INFO] [1796906004.049230030] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796906004.066990897] [tb_112.room_survey]: Nav2 goal (2.01, 0.03)
+[INFO] [1796906019.550927100] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.491, wall fit=0.80, L-wall support=1.00, orientation margin=0.195
+[INFO] [1796906019.620043740] [tb_112.room_survey]: Scanning R2
+[INFO] [1796906019.638777165] [tb_112.room_survey]: Nav2 goal (1.86, -0.02)
+[WARN] [1796906020.624660815] [tb_112.room_survey]: R2: camera sweep covered 1/16 sectors
+[INFO] [1796906020.650542649] [tb_112.room_survey]: LiDAR scale x=0.488 y=0.494, wall fit=0.79, L-wall support=1.00, orientation margin=0.203
+[INFO] [1796906020.703454370] [tb_112.room_survey]: Scanning R2
+[INFO] [1796906020.721055234] [tb_112.room_survey]: Nav2 goal (1.76, -0.02)
+[WARN] [1796906021.390379304] [tb_112.room_survey]: Navigation goal did not succeed
+[WARN] [1796906021.405761078] [tb_112.room_survey]: Trying a short collision-checked Nav2 retreat
+[INFO] [1796906021.427491620] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.492, wall fit=0.79, L-wall support=1.00, orientation margin=0.196
+[INFO] [1796906021.474082896] [tb_112.room_survey]: Scanning R2
+[INFO] [1796906021.495615013] [tb_112.room_survey]: Nav2 goal (1.96, -0.02)
+[WARN] [1796906022.071947354] [tb_112.room_survey]: R2: camera sweep covered 1/16 sectors
+[INFO] [1796906022.093212336] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.492, wall fit=0.79, L-wall support=1.00, orientation margin=0.196
+[INFO] [1796906022.129219041] [tb_112.room_survey]: Scanning R5
+[INFO] [1796906022.143931788] [tb_112.room_survey]: Nav2 goal (0.96, -0.67)
+[WARN] [1796906032.313822699] [tb_112.room_survey]: Navigation goal did not succeed
+[WARN] [1796906032.326731728] [tb_112.room_survey]: Trying a short collision-checked Nav2 retreat
+[INFO] [1796906032.346300492] [tb_112.room_survey]: LiDAR scale x=0.488 y=0.494, wall fit=0.79, L-wall support=1.00, orientation margin=0.210
+[INFO] [1796906032.390478722] [tb_112.room_survey]: Scanning R7
+[INFO] [1796906032.411640857] [tb_112.room_survey]: Nav2 goal (0.66, -0.02)
+[WARN] [1796906035.561440766] [tb_112.room_survey]: Navigation goal did not succeed
+[WARN] [1796906035.577590891] [tb_112.room_survey]: Trying a short collision-checked Nav2 retreat
+[INFO] [1796906035.606149689] [tb_112.room_survey]: LiDAR scale x=0.488 y=0.492, wall fit=0.80, L-wall support=1.00, orientation margin=0.203
+[INFO] [1796906035.656004874] [tb_112.room_survey]: Scanning R5
+[INFO] [1796906035.670026750] [tb_112.room_survey]: Nav2 goal (0.96, -0.67)
+[WARN] [1796906036.763833595] [tb_112.room_survey]: Navigation goal did not succeed
+Saved path video: /lab/survey-results/sim/field-320x300-R7-retest-20261210-123301/20261210-123312-525589/motion-6x.mp4
+Saved path video: /lab/survey-results/sim/field-320x300-R7-retest-20261210-123301/20261210-123312-525589/mapping-6x.mp4
+Traceback (most recent call last):
+  File "/lab/scripts/survey_rooms.py", line 545, in <module>
+    main()
+  File "/lab/scripts/survey_rooms.py", line 520, in main
+    node.run()
+  File "/lab/scripts/survey_rooms.py", line 444, in run
+    if not self.inspect_room(name,goal):
+  File "/lab/scripts/survey_rooms.py", line 274, in inspect_room
+    if not self.cross_door(name,True) or not self.move(dest):
+  File "/lab/scripts/survey_rooms.py", line 269, in cross_door
+    if np.linalg.norm(goal-position)>.16 and not self.move(goal):
+  File "/lab/scripts/survey_rooms.py", line 224, in move
+    raise RuntimeError("Three navigation attempts failed; check Nav2 start cell and clearance")
+RuntimeError: Three navigation attempts failed; check Nav2 start cell and clearance
+make: *** [Makefile:189: survey-rooms] Error 1

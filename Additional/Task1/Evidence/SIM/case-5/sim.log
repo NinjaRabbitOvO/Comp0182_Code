@@ -1,0 +1,63 @@
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-12-00-49-21-790956-e2cd5b313e56-24
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [25]
+[INFO] [spawn_entity.py-2]: process started with pid [27]
+[INFO] [robot_state_publisher-3]: process started with pid [29]
+[robot_state_publisher-3] [INFO] [1797036562.285002847] [tb_112.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-3] [INFO] [1797036562.285600078] [tb_112.robot_state_publisher]: got segment base_link
+[robot_state_publisher-3] [INFO] [1797036562.285620725] [tb_112.robot_state_publisher]: got segment base_scan
+[robot_state_publisher-3] [INFO] [1797036562.285629262] [tb_112.robot_state_publisher]: got segment camera_link
+[robot_state_publisher-3] [INFO] [1797036562.285636655] [tb_112.robot_state_publisher]: got segment camera_optical_frame
+[robot_state_publisher-3] [INFO] [1797036562.285644321] [tb_112.robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-3] [INFO] [1797036562.285651677] [tb_112.robot_state_publisher]: got segment imu_link
+[robot_state_publisher-3] [INFO] [1797036562.285658911] [tb_112.robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-3] [INFO] [1797036562.285666273] [tb_112.robot_state_publisher]: got segment wheel_right_link
+[spawn_entity.py-2] [INFO] [1797036562.716380949] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-2] [INFO] [1797036562.717048904] [spawn_entity]: Loading entity XML from file /tmp/tb_112_kbjvb03q/model.sdf
+[spawn_entity.py-2] [INFO] [1797036562.718431461] [spawn_entity]: Waiting for service /spawn_entity, timeout = 180
+[spawn_entity.py-2] [INFO] [1797036562.718664964] [spawn_entity]: Waiting for service /spawn_entity
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[gzserver-1] ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+[gzserver-1] ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+[gzserver-1] ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+[gzserver-1] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[gzserver-1] ALSA lib conf.c:5705:(snd_config_expand) Evaluate error: No such file or directory
+[gzserver-1] ALSA lib pcm.c:2664:(snd_pcm_open_noupdate) Unknown PCM default
+[gzserver-1] AL lib: (EE) ALCplaybackAlsa_open: Could not open playback device 'default': No such file or directory
+[spawn_entity.py-2] [INFO] [1797036564.476225569] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1797036564.813178151] [tb_112.turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-2] [INFO] [1797036564.914131470] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [tb_112]
+[INFO] [spawn_entity.py-2]: process has finished cleanly [pid 27]
+[gzserver-1] [INFO] [1797036565.354777899] [FFMPEGPublisher]: using libav encoder: libx264
+[gzserver-1] [INFO] [1797036565.354888645] [FFMPEGPublisher]: setting AV option preset to ultrafast
+[gzserver-1] [INFO] [1797036565.354896176] [FFMPEGPublisher]: setting AV option tune to zerolatency
+[gzserver-1] [INFO] [1797036565.354898669] [FFMPEGPublisher]: setting AV option profile to baseline
+[gzserver-1] [INFO] [1797036565.354902726] [FFMPEGPublisher]: setting AV option x264-params to repeat-headers=1
+[gzserver-1] [INFO] [1797036565.355014404] [FFMPEGPublisher]: setting cv_bridge_target_format: bgr8
+[gzserver-1] [INFO] [1797036565.357634738] [tb_112.lab7_camera]: Publishing camera info to [/tb_112/camera/camera_info]
+[gzserver-1] [INFO] [1797036565.445077553] [tb_112.turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1797036565.445180665] [tb_112.turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1797036565.450443267] [tb_112.turtlebot3_diff_drive]: Subscribed to [/tb_112/cmd_vel]
+[gzserver-1] [INFO] [1797036565.453946438] [tb_112.turtlebot3_diff_drive]: Advertise odometry on [/tb_112/odom]
+[gzserver-1] [INFO] [1797036565.458850627] [tb_112.turtlebot3_diff_drive]: Publishing odom transforms between [tb_112/odom] and [tb_112/base_footprint]
+[gzserver-1] [INFO] [1797036565.470878205] [tb_112.turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1797036565.470936639] [tb_112.turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[gzserver-1] [INFO] [1797036569.091157194] [Encoder]: using av_source_pixel_format: yuv420p
+[gzserver-1] [INFO] [1797036569.091328123] [Encoder]: codec:    libx264, bit_rate:          0 qmax: -1 options:  preset=ultrafast tune=zerolatency profile=baseline x264-params=repeat-headers=1
+[gzserver-1] [INFO] [1797036569.091349063] [Encoder]: cv_bridge_target_format: bgr8 libav: bgr24
+[gzserver-1] [INFO] [1797036569.091352249] [Encoder]: av_source_pixel_format: yuv420p
+[gzserver-1] [INFO] [1797036569.091354338] [Encoder]: encoder (hw) format:    yuv420p
+[gzserver-1] [INFO] [1797036569.099931787] [Encoder]: opened codec: libx264
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [robot_state_publisher-3]: sending signal 'SIGINT' to process[robot_state_publisher-3]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[robot_state_publisher-3] [INFO] [1797037297.473158331] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-3] [INFO] [1797037297.484845874] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[gzserver-1] [INFO] [1797037297.579142336] [FFMPEGPublisher]: flushing encoder.
+[INFO] [robot_state_publisher-3]: process has finished cleanly [pid 29]
+[INFO] [gzserver-1]: process has finished cleanly [pid 25]

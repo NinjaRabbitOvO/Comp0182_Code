@@ -1,0 +1,26 @@
+# Room extents in the unrotated reference sketch (metres), never in the SLAM frame.
+# See SURVEY.md for registering a measured physical layout.
+walls: static/arena.json
+orientation_wall: [1.40, 2.06, 1.40, 2.87]
+# Clear circulation area between the bays, excluding divider tips.
+aisle: [1.80, 2.32, 4.68, 3.56]
+# Topology of the eight room mouths: inward direction, approximate face,
+# and lateral interval in the reference drawing. Auto measures both jambs.
+entrances:
+  R1: [north, 3.90, 1.40, 2.35]
+  R2: [north, 3.90, 2.65, 3.70]
+  R3: [north, 3.90, 4.00, 5.00]
+  R4: [west, 1.40, 3.00, 4.04]
+  R5: [east, 5.00, 1.90, 4.04]
+  R6: [south, 2.00, 1.40, 2.35]
+  R7: [south, 2.00, 2.65, 3.70]
+  R8: [south, 2.00, 4.00, 5.00]
+rooms:
+  R1: [0.30, 3.90, 2.35, 5.60]
+  R2: [2.65, 3.90, 3.70, 5.60]
+  R3: [4.00, 3.90, 6.05, 5.60]
+  R4: [0.30, 1.90, 1.40, 4.04]
+  R5: [5.00, 1.90, 6.05, 4.04]
+  R6: [0.30, 0.30, 2.35, 2.00]
+  R7: [2.65, 0.30, 3.70, 2.00]
+  R8: [4.00, 0.30, 6.05, 2.00]

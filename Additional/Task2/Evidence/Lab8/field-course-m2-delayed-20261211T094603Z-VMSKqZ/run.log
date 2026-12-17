@@ -1,0 +1,22 @@
+[amcl-3] [INFO] [1796982385.694522701] [tb_lab8_a.amcl]: Subscribed to map topic.
+[map_server-1] [INFO] [1796982385.768143914] [map_server]: Configuring
+[map_server-1] [INFO] [1796982385.768207151] [map_io]: Loading yaml file: /tmp/course/maps/field-320x300/field.yaml
+[map_server-1] [INFO] [1796982385.774044982] [map_io]: resolution: 0.025
+[map_server-1] [INFO] [1796982385.774074377] [map_io]: origin[0]: -0.15
+[map_server-1] [INFO] [1796982385.774077077] [map_io]: origin[1]: -0.15
+[map_server-1] [INFO] [1796982385.774079159] [map_io]: origin[2]: 0
+[map_server-1] [INFO] [1796982385.774081217] [map_io]: free_thresh: 0.196
+[map_server-1] [INFO] [1796982385.774083207] [map_io]: occupied_thresh: 0.65
+[map_server-1] [INFO] [1796982385.774085793] [map_io]: mode: trinary
+[map_server-1] [INFO] [1796982385.774088808] [map_io]: negate: 0
+[map_server-1] [INFO] [1796982385.774239579] [map_io]: Loading image_file: /tmp/course/maps/field-320x300/field.pgm
+[map_server-1] [INFO] [1796982385.790278994] [map_io]: Read map /tmp/course/maps/field-320x300/field.pgm: 140 X 132 map @ 0.025 m/cell
+[lifecycle_manager-2] [INFO] [1796982385.793772840] [lifecycle_manager_map]: [34m[1mActivating map_server[0m[0m
+[map_server-1] [INFO] [1796982385.793941092] [map_server]: Activating
+[map_server-1] [INFO] [1796982385.794053262] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-5] [INFO] [1796982385.794151778] [tb_lab8_b.amcl]: Received a 140 X 132 map @ 0.025 m/pix
+[lifecycle_manager-2] [INFO] [1796982385.795424253] [lifecycle_manager_map]: [34m[1mManaged nodes are active[0m[0m
+[amcl-3] [WARN] [1796982385.797671422] [tb_lab8_a.amcl.rclcpp]: failed to send response to /tb_lab8_a/amcl/change_state (timeout): client will not receive response, at ./src/rmw_response.cpp:154, at ./src/rcl/service.c:314
+[amcl-3] [INFO] [1796982386.865229535] [tb_lab8_a.amcl]: Received a 140 X 132 map @ 0.025 m/pix
+Missing readiness signal: tb_lab8_a.lifecycle_manager_localisation]: Managed nodes are active
+Run failed at line 71 (exit 1)

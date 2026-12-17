@@ -1,0 +1,115 @@
+============================================================
+LAB 8 PERFORMANCE BENCHMARK V1.0
+============================================================
+Time: 2026-12-03T08:11:21.063950
+Root: /home/msc_iot/group36_ws/Lab8
+PASS: Costmap interface validation
+Costmap size: 18 x 18
+Costmap data cells: 324
+Robots: 2
+Grid resolution: 0.500000 m
+Required separation: 0.424264 m
+Warm-up runs: 10
+Benchmark runs: 100
+
+===== REFERENCE PLANNING =====
+PASS: Independent A*
+  Robot A: 10 steps
+  Robot B: 10 steps
+PASS: CBS
+  Robot A: 12 steps
+  Robot B: 10 steps
+Saved schedule reproduced: YES
+
+===== PATH PERFORMANCE =====
+
+--- Independent A* ---
+total_cost: 20
+makespan: 10
+total_moves: 20
+total_waits: 0
+total_distance_m: 10.0
+minimum_separation_m: 0.0
+minimum_safety_margin_m: -0.4242640687119285
+minimum_separation_step: 5
+vertex_conflicts: 1
+edge_conflicts: 0
+cross_conflicts: 0
+clearance_conflicts: 2
+unsafe_pair_intervals: 2
+first_conflict: Conflict(kind='vertex', agents=('A', 'B'), step=5, cells=((8, 8),))
+safety_status: FAIL
+
+--- CBS ---
+total_cost: 22
+makespan: 12
+total_moves: 20
+total_waits: 2
+total_distance_m: 10.0
+minimum_separation_m: 0.5
+minimum_safety_margin_m: 0.07573593128807149
+minimum_separation_step: 5
+vertex_conflicts: 0
+edge_conflicts: 0
+cross_conflicts: 0
+clearance_conflicts: 0
+unsafe_pair_intervals: 0
+first_conflict: None
+safety_status: PASS
+
+===== WARM-UP =====
+PASS: Warm-up completed
+
+===== RUNTIME BENCHMARK =====
+Completed: 20/100
+Completed: 40/100
+Completed: 60/100
+Completed: 80/100
+Completed: 100/100
+
+===== RUNTIME STATISTICS =====
+
+--- Independent A* ---
+method: Independent A*
+samples: 100
+mean_ms: 0.482514
+median_ms: 0.482289
+std_ms: 0.006185
+min_ms: 0.471345
+max_ms: 0.506302
+p95_ms: 0.494963
+
+--- CBS ---
+method: CBS
+samples: 100
+mean_ms: 5.878423
+median_ms: 5.876711
+std_ms: 0.034892
+min_ms: 5.795221
+max_ms: 5.957129
+p95_ms: 5.940020
+
+===== COMPARATIVE RESULTS =====
+soc_change_pct: 10.000000
+makespan_change_pct: 20.000000
+distance_change_pct: 0.000000
+additional_waits: 2
+separation_improvement_m: 0.500000
+unsafe_interval_reduction_pct: 100.000000
+mean_runtime_ratio: 12.182897
+median_runtime_ratio: 12.185054
+saved_schedule_reproduced: True
+
+===== EXPORT RESULTS =====
+Saved: 04_method_comparison.csv
+Saved: 04_robot_comparison.csv
+Saved: 04_safety_comparison.csv
+Saved: 04_runtime_samples.csv
+Saved: 04_runtime_summary.csv
+Saved: 04_performance_summary.json
+
+===== FINAL BENCHMARK RESULT =====
+Independent A* safety: FAIL
+CBS safety: PASS
+Runtime samples: 200
+PERFORMANCE BENCHMARK: PASS

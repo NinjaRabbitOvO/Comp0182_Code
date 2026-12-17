@@ -1,0 +1,71 @@
+{
+  "acceptance": true,
+  "namespace": "tb_112",
+  "domain": 78,
+  "sim_time": true,
+  "reverse_enabled": false,
+  "collision_monitor_active": true,
+  "source_run": "20261211-160725-746520",
+  "sim_survey": "20261211-222810-765634",
+  "rooms_in_order": [
+    "R5",
+    "R3",
+    "R2",
+    "R1",
+    "R4",
+    "R6",
+    "R7",
+    "R8"
+  ],
+  "labels": {
+    "R1": {
+      "id": 7,
+      "fruit": "banana",
+      "frames": 64
+    },
+    "R2": {
+      "id": 23,
+      "fruit": "apple",
+      "frames": 64
+    },
+    "R3": {
+      "id": 42,
+      "fruit": "strawberry",
+      "frames": 16
+    }
+  },
+  "final_room": "R3",
+  "final_gazebo_xy": [
+    2.32161,
+    2.39792
+  ],
+  "one_second_drift_m": 1.0000000000065512e-05,
+  "parking_waits": 0,
+  "warnings_in_parking": [],
+  "actual_edge_retake_phases": [],
+  "doorway_probe_goals": 0,
+  "videos": {
+    "motion": {
+      "file": "20261211-222810-765634/motion-6x.mp4",
+      "frames": 1363,
+      "fps": 12.0,
+      "changed": 1338,
+      "seconds": 113.58
+    },
+    "mapping": {
+      "file": "20261211-222810-765634/mapping-6x.mp4",
+      "frames": 1385,
+      "fps": 12.0,
+      "changed": 1373,
+      "seconds": 115.42
+    }
+  },
+  "early_map_snapshots": 9,
+  "survey_map_snapshots": 642,
+  "source_sha256": {
+    "scripts/survey_rooms.py": "88857afee8d96f354bf08f14663dedb585337a855698838660ff65d3e4b09ec3",
+    "tests/replay_survey_revisit.py": "bae75c212d6b7b666a8402f80dfb015bf46239dbdfa4976c30752d6e65547e14",
+    "config/nav_tuning.yaml": "91f0354088f3e6d6890fdf9a96eb52123c64aa9acf5cbb59fe156579cdf398ae",
+    "config/sim_nav_tuning.yaml": "3ea5391e457bd417ea8d8e47ddc04a59d619ae28a08ecc3c6808789bee4598ad"
+  }
+}

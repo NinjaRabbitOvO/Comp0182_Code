@@ -1,0 +1,148 @@
+===== M8 NAVIGATION INTERFACE AUDIT =====
+
+===== ROS ENVIRONMENT =====
+ROS_DISTRO=humble
+ROS_DOMAIN_ID=36
+ROS_LOCALHOST_ONLY=1
+USE_SIM_TIME=true
+
+===== ACTIVE ROS NODES =====
+WARNING: Be aware that there are nodes in the graph that share an exact name, which can have unintended side effects.
+/gazebo
+/lifecycle_manager_map
+/map_server
+/tb_lab8_a/amcl
+/tb_lab8_a/behavior_server
+/tb_lab8_a/bt_navigator
+/tb_lab8_a/bt_navigator_navigate_through_poses_rclcpp_node
+/tb_lab8_a/bt_navigator_navigate_to_pose_rclcpp_node
+/tb_lab8_a/collision_monitor
+/tb_lab8_a/controller_server
+/tb_lab8_a/global_costmap/global_costmap
+/tb_lab8_a/lifecycle_manager_localisation
+/tb_lab8_a/lifecycle_manager_navigation
+/tb_lab8_a/local_costmap/local_costmap
+/tb_lab8_a/planner_server
+/tb_lab8_a/planner_server
+/tb_lab8_a/robot_state_publisher
+/tb_lab8_a/student_planner
+/tb_lab8_a/transform_listener_impl_59912cf85320
+/tb_lab8_a/transform_listener_impl_59ab7635ef20
+/tb_lab8_a/transform_listener_impl_5cb0448f7000
+/tb_lab8_a/transform_listener_impl_5cb1a5ac46a0
+/tb_lab8_a/transform_listener_impl_5ed2f6fc7690
+/tb_lab8_a/turtlebot3_diff_drive
+/tb_lab8_a/turtlebot3_imu
+/tb_lab8_a/turtlebot3_joint_state
+/tb_lab8_a/turtlebot3_laserscan
+/tb_lab8_a/velocity_smoother
+/tb_lab8_a/waypoint_follower
+/tb_lab8_b/amcl
+/tb_lab8_b/behavior_server
+/tb_lab8_b/bt_navigator
+/tb_lab8_b/bt_navigator_navigate_through_poses_rclcpp_node
+/tb_lab8_b/bt_navigator_navigate_to_pose_rclcpp_node
+/tb_lab8_b/collision_monitor
+/tb_lab8_b/controller_server
+/tb_lab8_b/global_costmap/global_costmap
+/tb_lab8_b/lifecycle_manager_localisation
+/tb_lab8_b/lifecycle_manager_navigation
+/tb_lab8_b/local_costmap/local_costmap
+/tb_lab8_b/planner_server
+/tb_lab8_b/planner_server
+/tb_lab8_b/robot_state_publisher
+/tb_lab8_b/student_planner
+/tb_lab8_b/transform_listener_impl_5740a722cf40
+/tb_lab8_b/transform_listener_impl_5ccb42af8d80
+/tb_lab8_b/transform_listener_impl_5d0dbbf9cd90
+/tb_lab8_b/transform_listener_impl_631e1774c4e0
+/tb_lab8_b/transform_listener_impl_6397393d0000
+/tb_lab8_b/turtlebot3_diff_drive
+/tb_lab8_b/turtlebot3_imu
+/tb_lab8_b/turtlebot3_joint_state
+/tb_lab8_b/turtlebot3_laserscan
+/tb_lab8_b/velocity_smoother
+/tb_lab8_b/waypoint_follower
+
+===== LOCALISATION LIFECYCLE =====
+active [3]
+active [3]
+active [3]
+
+===== NAVIGATION ACTIONS =====
+/tb_lab8_a/backup [nav2_msgs/action/BackUp]
+/tb_lab8_a/compute_path_through_poses [nav2_msgs/action/ComputePathThroughPoses]
+/tb_lab8_a/compute_path_to_pose [nav2_msgs/action/ComputePathToPose]
+/tb_lab8_a/follow_path [nav2_msgs/action/FollowPath]
+/tb_lab8_a/follow_waypoints [nav2_msgs/action/FollowWaypoints]
+/tb_lab8_a/navigate_through_poses [nav2_msgs/action/NavigateThroughPoses]
+/tb_lab8_a/navigate_to_pose [nav2_msgs/action/NavigateToPose]
+/tb_lab8_a/spin [nav2_msgs/action/Spin]
+/tb_lab8_a/wait [nav2_msgs/action/Wait]
+/tb_lab8_b/backup [nav2_msgs/action/BackUp]
+/tb_lab8_b/compute_path_through_poses [nav2_msgs/action/ComputePathThroughPoses]
+/tb_lab8_b/compute_path_to_pose [nav2_msgs/action/ComputePathToPose]
+/tb_lab8_b/follow_path [nav2_msgs/action/FollowPath]
+/tb_lab8_b/follow_waypoints [nav2_msgs/action/FollowWaypoints]
+/tb_lab8_b/navigate_through_poses [nav2_msgs/action/NavigateThroughPoses]
+/tb_lab8_b/navigate_to_pose [nav2_msgs/action/NavigateToPose]
+/tb_lab8_b/spin [nav2_msgs/action/Spin]
+/tb_lab8_b/wait [nav2_msgs/action/Wait]
+
+===== ROBOT A FOLLOWPATH =====
+Action: /tb_lab8_a/follow_path
+Action clients: 2
+    /tb_lab8_a/bt_navigator_navigate_to_pose_rclcpp_node
+    /tb_lab8_a/bt_navigator_navigate_through_poses_rclcpp_node
+Action servers: 1
+    /tb_lab8_a/controller_server
+
+===== ROBOT B FOLLOWPATH =====
+Action: /tb_lab8_b/follow_path
+Action clients: 2
+    /tb_lab8_b/bt_navigator_navigate_to_pose_rclcpp_node
+    /tb_lab8_b/bt_navigator_navigate_through_poses_rclcpp_node
+Action servers: 1
+    /tb_lab8_b/controller_server
+
+===== ROBOT A CONTROLLER =====
+active [3]
+
+===== ROBOT B CONTROLLER =====
+active [3]
+
+===== COSTMAP TOPICS =====
+/tb_lab8_a/global_costmap/costmap
+/tb_lab8_a/global_costmap/costmap_raw
+/tb_lab8_a/global_costmap/costmap_updates
+/tb_lab8_a/global_costmap/footprint
+/tb_lab8_a/global_costmap/global_costmap/transition_event
+/tb_lab8_a/global_costmap/published_footprint
+/tb_lab8_a/local_costmap/costmap
+/tb_lab8_a/local_costmap/costmap_raw
+/tb_lab8_a/local_costmap/costmap_updates
+/tb_lab8_a/local_costmap/footprint
+/tb_lab8_a/local_costmap/local_costmap/transition_event
+/tb_lab8_a/local_costmap/published_footprint
+/tb_lab8_b/global_costmap/costmap
+/tb_lab8_b/global_costmap/costmap_raw
+/tb_lab8_b/global_costmap/costmap_updates
+/tb_lab8_b/global_costmap/footprint
+/tb_lab8_b/global_costmap/global_costmap/transition_event
+/tb_lab8_b/global_costmap/published_footprint
+/tb_lab8_b/local_costmap/costmap
+/tb_lab8_b/local_costmap/costmap_raw
+/tb_lab8_b/local_costmap/costmap_updates
+/tb_lab8_b/local_costmap/footprint
+/tb_lab8_b/local_costmap/local_costmap/transition_event
+/tb_lab8_b/local_costmap/published_footprint
+
+===== VELOCITY COMMAND INTERFACES =====
+Type: geometry_msgs/msg/Twist
+Publisher count: 1
+Subscription count: 1
+Type: geometry_msgs/msg/Twist
+Publisher count: 1
+Subscription count: 1
+
+===== END OF NAVIGATION AUDIT =====

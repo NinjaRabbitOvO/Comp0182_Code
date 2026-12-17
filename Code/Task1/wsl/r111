@@ -1,0 +1,107 @@
+#!/usr/bin/env bash
+# WSL Ubuntu-26.04, local Lab7 live profile. Only "survey-record" runs the mission.
+set -euo pipefail
+container=lab7-tb111-live
+link=/mnt/c/Users/Micro-Star/AppData/Local/Temp/comp0182-tb111-zenoh-1.10.2
+action=${1:-help}
+if (( $# )); then shift; fi
+case "$action" in
+    bridge|windows|offline)
+        addr=$(ip -4 -o addr show dev eth0 scope global | awk 'NR==1{split($4,a,"/"); print a[1]}')
+        [[ $addr =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo 'No WSL eth0 IPv4 address'; exit 1; }
+        [[ -r "$link/windows.json" && -r "$link/linux.json" ]] || { echo "Missing Lab7 bridge files in $link"; exit 1; }
+        ;;
+esac
+case "$action" in
+    bridge|offline)
+        program="$link/x86_64-unknown-linux-gnu/zenoh-bridge-ros2dds"
+        [[ -x "$program" ]] || { echo "Missing $program"; exit 1; }
+        cfg=$(mktemp --suffix=.json)
+        trap 'rm -f -- "$cfg"' EXIT
+        python3 - "$link" "$addr" "$cfg" <<'PY'
+import json,sys
+from pathlib import Path
+base,ip,out=sys.argv[1:]
+linux,windows=[json.loads((Path(base)/(name+'.json')).read_text()) for name in ('linux','windows')]
+for data,domain in [(linux,151),(windows,111)]:
+    if data['plugins']['ros2dds']['domain']!=domain:
+        raise SystemExit('Unexpected bridge domain')
+if linux['mode']!='router' or windows['mode']!='client':
+    raise SystemExit('Unexpected bridge mode')
+linux['listen']['endpoints']=['tcp/'+ip+':17447']
+Path(out).write_text(json.dumps(linux))
+PY
+        echo "Local WSL endpoint $addr:17447, domain 151"
+        if [[ $action == bridge ]]; then
+            if [[ $(podman inspect -f '{{.State.Running}}' "$container") != true ]]; then
+                podman start "$container"
+            fi
+            export ROS_DOMAIN_ID=151 ROS_LOCALHOST_ONLY=0
+            "$program" --config "$cfg"
+            exit
+        fi
+        "$program" --help >/dev/null
+        ;;
+esac
+case "$action" in
+    windows|offline)
+        # Native Windows DDS must select the actual lab adapter after reconnecting.
+        # Generate a client config in a temporary file without changing either template.
+        ps=$(cat <<'PS'
+$ErrorActionPreference='Stop'
+$dir=[IO.Path]::Combine($env:LOCALAPPDATA,'Temp','comp0182-tb111-zenoh-1.10.2')
+$bin=[IO.Path]::Combine($dir,'x86_64-pc-windows-msvc')
+$exe=[IO.Path]::Combine($bin,'zenoh-bridge-ros2dds.exe')
+if(![IO.File]::Exists($exe)){throw "Missing $exe"}
+$env:Path="$bin;$bin\deps;$env:Path"
+$ips=@(foreach($nic in [Net.NetworkInformation.NetworkInterface]::GetAllNetworkInterfaces()){
+    if($nic.OperationalStatus -ne 'Up'){continue}
+    foreach($u in $nic.GetIPProperties().UnicastAddresses){
+        $s=$u.Address.IPAddressToString
+        if($s -match '^192\.168\.0\.\d+$' -and $s -ne '192.168.0.111'){$s}
+    }
+})
+$json=[IO.File]::ReadAllText([IO.Path]::Combine($dir,'windows.json'))
+if($json -notmatch '"domain"\s*:\s*111\b' -or $json -notmatch 'tcp/[0-9.]+:17447'){throw 'Unexpected Windows bridge template'}
+$json=$json -replace 'tcp/[0-9.]+:17447',"tcp/${wslIP}:17447"
+if($mode -eq 'offline'){
+    & $exe --help > $null
+    if($LASTEXITCODE -ne 0){throw 'Windows bridge executable check failed'}
+    "Bridge files OK. Lab IPv4: $ips (must have one before starting Windows bridge)"
+    exit 0
+}
+if($ips.Count -ne 1){throw "Expected one active Windows 192.168.0.x address. Found: $ips"}
+$env:ROS_DOMAIN_ID='111'
+$env:ROS_LOCALHOST_ONLY='0'
+$env:CYCLONEDDS_URI='<CycloneDDS><Domain><General><Interfaces><NetworkInterface address="'+$ips[0]+'"/></Interfaces></General></Domain></CycloneDDS>'
+$tmp=[IO.Path]::Combine([IO.Path]::GetTempPath(),('lab7-win-'+[guid]::NewGuid().ToString('N')+'.json'))
+try {
+    [IO.File]::WriteAllText($tmp,$json,[Text.UTF8Encoding]::new($false))
+    "Windows $ips domain 111 -> WSL ${wslIP}:17447"
+    & $exe --config $tmp
+    exit $LASTEXITCODE
+} finally {[IO.File]::Delete($tmp)}
+PS
+)
+        powershell.exe -NoProfile -Command "\$wslIP='$addr'; \$mode='$action'; $ps"
+        ;;
+    mast-head|check-hardware|mapping-record|rviz|nav|check|survey-record)
+        term=(-i)
+        if [[ -t 0 && -t 1 ]]; then term+=(-t); fi
+        if [[ $action == survey-record ]]; then
+            [[ $# == 1 && $1 == TARGET_FRUIT=strawberry ]] || { echo 'Specify TARGET_FRUIT=strawberry'; exit 2; }
+            echo 'This will start autonomous movement. Clear the arena and keep a stop control ready.'
+            read -r -p 'Type START to move tb_111: ' answer
+            [[ $answer == START ]] || exit 1
+        elif (( $# )); then
+            echo "Unexpected arguments for $action"; exit 2
+        fi
+        exec podman exec "${term[@]}" -w /lab "$container" make "$action" "$@" \
+            ROBOT_NAME=tb_111 ROS_DOMAIN_ID=151 USE_SIM_TIME=false ROS_LOCALHOST_ONLY=0 CAMERA_TOPIC= \
+            LAB7_MAP_DB_DIR=/lab/survey-results/real/rtabmap SURVEY_DIR=/lab/survey-results/real \
+            SURVEY_SCALE=auto SURVEY_ALLOW_REVERSE=0
+        ;;
+    *)
+        echo 'Usage: bash r111 offline | bridge | windows | mast-head | check-hardware | mapping-record | rviz | nav | check | survey-record TARGET_FRUIT=strawberry'
+        ;;
+esac

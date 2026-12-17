@@ -1,0 +1,84 @@
+{
+  "world": "maps/field-320x300/field.world",
+  "world_sha256": "6085c37f57c1d15349e2f76ab197234dd9b37d2c9e8691e36a4ea6fc871124a7",
+  "requested_start": [
+    1.6,
+    0.57,
+    1.5707963267948966
+  ],
+  "nav_git_blob": "d9a835232098b1c15f118a8aa2b4ea7c51506658",
+  "target": "strawberry",
+  "expected": {
+    "R1": [
+      "banana",
+      7
+    ],
+    "R2": [
+      "apple",
+      23
+    ],
+    "R3": [
+      "strawberry",
+      42
+    ]
+  },
+  "visits": [
+    {
+      "room": "R5",
+      "label": "no sign confirmed",
+      "log_stamp": "1796908131.858513023",
+      "gazebo_xy": [
+        2.68846,
+        1.65505
+      ],
+      "inside": true
+    },
+    {
+      "room": "R3",
+      "label": "strawberry",
+      "log_stamp": "1796908251.415219232",
+      "gazebo_xy": [
+        2.35432,
+        2.44786
+      ],
+      "inside": true
+    }
+  ],
+  "passed": false,
+  "spawn_world": [
+    1.6,
+    0.570003,
+    0.008556,
+    2e-06,
+    0.000297,
+    1.5708
+  ],
+  "planning_grid_resolution_m": 0.02500000037252903,
+  "survey_exit": 2,
+  "state": "incomplete",
+  "error": "Could not safely exit R3 through its measured doorway",
+  "target_room": null,
+  "detected": {
+    "R3": [
+      "strawberry",
+      42,
+      10
+    ]
+  },
+  "scanned": [
+    "R3",
+    "R5"
+  ],
+  "final_world_xy": [
+    2.37718,
+    2.40992
+  ],
+  "one_second_later_xy": [
+    2.37718,
+    2.40992
+  ],
+  "stationary_drift_m": 0.0,
+  "final_inside_R3": true,
+  "result": "20261210-130755-614748",
+  "parking_event_order": []
+}

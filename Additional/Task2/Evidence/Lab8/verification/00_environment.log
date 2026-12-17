@@ -1,0 +1,82 @@
+============================================================
+LAB 8 ENVIRONMENT VERIFICATION V1.0
+============================================================
+Time: 2026-12-03T07:55:22.586324
+Root: /home/msc_iot/group36_ws/Lab8
+Python: 3.10.12
+Platform: Linux-6.8.0-149-generic-x86_64-with-glibc2.35
+
+===== REQUIRED FILES =====
+PASS: Makefile
+PASS: README.md
+PASS: config/endpoints.yaml
+PASS: config/nav_tuning.yaml
+PASS: maps/arena.yaml
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: exercises/supplied/grid.py
+PASS: exercises/supplied/paths.py
+PASS: exercises/supplied/constraints.py
+PASS: exercises/supplied/planner_api.py
+PASS: scripts/planning_case.py
+PASS: scripts/schedule_io.py
+PASS: scripts/plan_view.py
+PASS: scripts/plan_view.html
+PASS: tests/test_space_time.py
+PASS: tests/test_conflicts.py
+PASS: tests/test_cbs.py
+
+===== DEPENDENCIES =====
+PASS: GNU Make
+PASS: yaml
+      5.4.1
+PASS: cv2
+      4.9.0
+
+===== PYTHON SYNTAX =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+
+===== IMPLEMENTATION CHECK =====
+PASS: space_time_a_star
+      Implementation present
+PASS: vertex_conflict
+      Implementation present
+PASS: edge_conflict
+      Implementation present
+PASS: cross_conflict
+      Implementation present
+PASS: clearance_conflict
+      Implementation present
+PASS: detect_conflict
+      Implementation present
+PASS: conflict_to_constraint
+      Implementation present
+PASS: CBS.root_node
+      Implementation present
+PASS: CBS.replan_child
+      Implementation present
+PASS: CBS.plan
+      Implementation present
+
+===== PLANNING CASE =====
+PASS: Load planning case
+Grid width: 18
+Grid height: 18
+Free cells: 47
+Resolution: 0.500 m
+Required separation: 0.424264 m
+Robot A: (5, 6) -> (10, 11)
+PASS: Robot A endpoints
+Robot B: (10, 11) -> (5, 6)
+PASS: Robot B endpoints
+
+===== FINAL SUMMARY =====
+Total checks: 38
+Passed: 38
+Failed: 0
+Result file: /home/msc_iot/group36_ws/Lab8/results/verification/00_environment.json
+
+ENVIRONMENT VERIFICATION: PASS

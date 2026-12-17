@@ -1,0 +1,61 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Global Options: {Fixed Frame: map, Background Color: "40; 45; 49", Frame Rate: 20}
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Measured field 3.20 x 3.00 m
+      Enabled: true
+      Topic: {Value: /map, Depth: 1, Reliability Policy: Reliable, Durability Policy: Transient Local}
+    - Class: rviz_default_plugins/LaserScan
+      Name: 111 live scan
+      Enabled: true
+      Topic: {Value: /tb_111/scan, Reliability Policy: Best Effort, Durability Policy: Volatile, Depth: 10}
+      Color Transformer: FlatColor
+      Color: 24; 190; 255
+      Style: Flat Squares
+      Size (m): 0.025
+    - Class: rviz_default_plugins/PoseWithCovariance
+      Name: 111 AMCL pose
+      Enabled: true
+      Topic: {Value: /tb_111/amcl_pose, Reliability Policy: Best Effort, Depth: 5}
+      Shape: Arrow
+      Shaft Length: 0.18
+      Shaft Radius: 0.025
+      Head Length: 0.07
+      Head Radius: 0.05
+      Color: 24; 190; 255
+    - Class: rviz_default_plugins/LaserScan
+      Name: 116 live scan
+      Enabled: true
+      Topic: {Value: /tb_116/scan, Reliability Policy: Best Effort, Durability Policy: Volatile, Depth: 10}
+      Color Transformer: FlatColor
+      Color: 245; 116; 12
+      Style: Flat Squares
+      Size (m): 0.025
+    - Class: rviz_default_plugins/PoseWithCovariance
+      Name: 116 AMCL pose
+      Enabled: true
+      Topic: {Value: /tb_116/amcl_pose, Reliability Policy: Best Effort, Depth: 5}
+      Shape: Arrow
+      Shaft Length: 0.18
+      Shaft Radius: 0.025
+      Head Length: 0.07
+      Head Radius: 0.05
+      Color: 245; 116; 12
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/SetInitialPose
+      Topic: {Value: /tb_116/initialpose, Depth: 5, Durability Policy: Volatile, Reliability Policy: Reliable}
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Field
+      Target Frame: <Fixed Frame>
+      Scale: 148
+      X: 1.6
+      Y: 1.5
+Window Geometry: {Width: 1060, Height: 730}

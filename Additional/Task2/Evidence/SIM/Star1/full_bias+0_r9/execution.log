@@ -1,0 +1,9 @@
+release 1 A
+Traceback (most recent call last):
+  File "/out/policy/sim_executor.py", line 165, in <module>
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 122, in run_plan
+    self.send(k,row)
+  File "/out/policy/sim_executor.py", line 102, in send
+    if not self.goal_handle.accepted: raise RuntimeError("Rejected path")
+RuntimeError: Rejected path

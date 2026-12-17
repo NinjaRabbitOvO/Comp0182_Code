@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双机交换起点 · 串行预检</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#172f34;font:16px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1060px;margin:auto;padding:26px}h1{font-size:32px;margin:0}p{margin:5px 0 14px}
+.layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+.panel{background:white;border:1px solid #d5ddda;border-radius:12px;padding:16px}
+svg{width:100%;display:block}svg text{font-family:inherit}.controls,.key{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.key{justify-content:space-between;border-bottom:1px solid #d5ddda;padding-bottom:10px;font-size:14px}
+button{border:1px solid #668283;background:white;color:#103e42;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}
+#play{background:#174e52;color:white}button:focus-visible,input:focus-visible,tr:focus-visible{outline:3px solid #dab82a}
+input{width:100%;accent-color:#174e52}button:disabled{opacity:.45;cursor:auto}
+#status{min-height:1.6em;margin:8px 0 2px;font-weight:650}small{color:#4b6265}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px}
+.metrics div{padding:8px 10px;background:#eaf1ee;border-radius:5px;font-size:13px}
+.metrics strong{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.scroll{max-height:445px;overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}
+caption{text-align:left;font-weight:bold;padding:0 0 8px}th{position:sticky;top:0;background:#f0f4f2}
+th,td{padding:5px 7px;border-bottom:1px solid #e1e7e4}tbody tr{cursor:pointer}tr.selected{background:#ffebbd}
+.a{color:#006c83}.b{color:#ab4316}
+@media(max-width:750px){main{padding:12px}.layout{grid-template-columns:1fr}.scroll{max-height:260px}h1{font-size:26px}}
+</style>
+<main><h1>双机交换起点 · 串行预检</h1>
+<p>起点来自静止仿真的定位读数。动画演示 CBS 计划的放行顺序，播放速度仅供观察。</p>
+<div class="layout"><section class="panel"><div class="key"><b class="a" id="routeA"></b><b class="b" id="routeB"></b><span>圆圈为规划包络</span></div>
+<svg id="map" role="img" aria-label="新场地等比地图、CBS 路线和两台机器人的当前位置"></svg>
+<div class="controls"><button id="prev">上一步</button><button id="play">播放</button><button id="next">下一步</button></div>
+<input id="slider" type="range" min="0" step="1" value="0" aria-label="串行放行序号">
+<div id="status"></div><small id="detail"></small></section>
+<section class="panel"><div class="metrics"><div>最小中心间距<strong id="minPeer"></strong></div><div>最小中心到墙距离<strong id="minWall"></strong></div></div>
+<p><small id="guards"></small></p><div class="scroll"><table><caption>串行放行表</caption>
+<thead><tr><th>序号</th><th>CBS 步</th><th>放行</th><th>等待</th><th>最近间距</th></tr></thead><tbody></tbody></table></div>
+</section></div></main>
+<script type="application/json" id="plan">__PLAN_JSON__</script>
+<script>
+const d=JSON.parse(document.getElementById('plan').textContent), rows=d.releases;
+const el=id=>document.getElementById(id);
+const rooms=d.start_rooms||{};
+el('routeA').textContent='A ━ '+(rooms.A||'A 起点')+' → '+(rooms.B||'B 起点');
+el('routeB').textContent='B ┄ '+(rooms.B||'B 起点')+' → '+(rooms.A||'A 起点');
+const map=el('map'), slider=el('slider'), colors={A:'#00738d',B:'#b74a18'};
+const [width,height]=d.field_size_m.map(n=>100*n);
+map.setAttribute('viewBox',[-3,-3,width+6,height+15].join(' '));
+function shape(tag,attrs,parent=map,content=''){
+  const n=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [k,v] of Object.entries(attrs)) n.setAttribute(k,v);
+  n.textContent=content;parent.append(n);return n;
+}
+function xy([x,y]){return [100*x,height-100*y]}
+function metric(v){return v.toFixed(3)+' m'}
+const fmt=p=>'('+p.map(v=>v.toFixed(3)).join(', ')+')';
+for(const [x,y,r,t] of d.walls)shape('rect',{x:100*x,y:height-100*t,width:100*(r-x),height:100*(t-y),fill:'#354b50'});
+for(const [k,pos] of Object.entries(d.starts)){
+  const path=[pos,...rows.filter(r=>r.move===k).map(r=>r.end)];
+  shape('polyline',{points:path.map(p=>xy(p).join(',')).join(' '),fill:'none',stroke:colors[k],
+    'stroke-linejoin':'round','stroke-width':k==='A'?4:2.5,'stroke-dasharray':k==='A'?'none':'4 2.5'});
+}
+for(const [x,y,label] of [[.78,2.51,'R1'],[1.6,2.69,'R2'],[2.48,2.51,'R3'],[.32,1.76,'R4'],[2.75,1.58,'R5'],[.75,.48,'R6'],[1.6,.30,'R7'],[2.48,.48,'R8']]){
+  const [sx,sy]=xy([x,y]);shape('text',{x:sx,y:sy,'text-anchor':'middle','font-size':9,fill:'#778588'},map,label);
+}
+shape('line',{x1:1,y1:height+7,x2:51,y2:height+7,stroke:'#354b50','stroke-width':1.4});
+shape('text',{x:55,y:height+10,'font-size':7,fill:'#354b50'},map,'0.50 m');
+const robots={};
+for(const k of ['A','B']){
+  const g=shape('g',{'data-robot':k});
+  shape('circle',{r:d.radius_m*100,fill:colors[k],'fill-opacity':.14,stroke:colors[k],'stroke-width':.8},g);
+  shape('circle',{r:6.8,fill:colors[k]},g);
+  shape('text',{'text-anchor':'middle',y:3,'font-size':8,'font-weight':'bold',fill:'white'},g,k);
+  robots[k]=g;
+}
+el('minPeer').textContent=metric(d.min_peer_m);el('minWall').textContent=metric(d.min_wall_m);
+el('guards').textContent='按整段路径计算。串行中心间距阈值 '+metric(d.guard_m)+'，单车规划半径 '+metric(d.radius_m)+'。';
+slider.max=rows.length;
+const tbody=document.querySelector('tbody');
+const trList=rows.map(r=>{
+  const tr=tbody.insertRow();tr.tabIndex=0;
+  for(const s of [r.index,r.phase.replace('CBS ',''),r.move,r.hold,metric(r.gap_m)]){
+    const td=tr.insertCell();td.textContent=s;if(s==='A'||s==='B')td.className=s.toLowerCase();
+  }
+  tr.onclick=()=>jump(r.index);tr.onkeydown=e=>{if(e.key==='Enter')jump(r.index)};return tr;
+});
+let cursor=0, frame=0, previous=0;
+function paint(v){
+  cursor=Math.max(0,Math.min(v,rows.length));
+  const completed=Math.floor(cursor),frac=cursor-completed,active=Math.ceil(cursor)-1;
+  const pos={...d.starts};for(let i=0;i<completed;i++)pos[rows[i].move]=rows[i].end;
+  if(frac){const r=rows[completed];pos[r.move]=r.start.map((x,j)=>x+(r.end[j]-x)*frac)}
+  for(const k of ['A','B'])robots[k].setAttribute('transform','translate('+xy(pos[k]).join(' ')+')');
+  slider.value=Math.ceil(cursor);el('prev').disabled=cursor===0;el('next').disabled=cursor===rows.length;
+  trList.forEach((tr,i)=>tr.classList.toggle('selected',i===active));
+  const r=rows[active];
+  el('status').textContent=r?'放行 '+r.index+' / '+rows.length+'　'+r.phase+' · '+r.move+(frac?' 行进':' 到位')+'，'+r.hold+' 等待':'起点 · 两车静止';
+  el('detail').textContent=r?'本段 '+fmt(r.start)+' → '+fmt(r.end)+' m，最近中心间距 '+metric(r.gap_m):'A '+fmt(pos.A)+' m　 B '+fmt(pos.B)+' m';
+}
+function stop(){cancelAnimationFrame(frame);frame=0;previous=0;el('play').textContent='播放'}
+function jump(i){stop();paint(i)}
+function tick(t){
+  if(previous)paint(cursor+Math.min(t-previous,100)/650);previous=t;
+  if(cursor===rows.length){stop();return}frame=requestAnimationFrame(tick);
+}
+el('play').onclick=()=>{if(frame){stop();return}if(cursor===rows.length)paint(0);el('play').textContent='暂停';frame=requestAnimationFrame(tick)};
+el('prev').onclick=()=>jump(Math.ceil(cursor)-1);el('next').onclick=()=>jump(Math.floor(cursor)+1);
+slider.oninput=()=>jump(Number(slider.value));paint(0);
+</script></html>

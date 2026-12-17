@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/out/policy/sim_executor.py", line 163, in <module>
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 105, in run_plan
+    self.ready()
+  File "/out/policy/sim_executor.py", line 73, in ready
+    self.tick()
+  File "/tmp/test/stack/run_once.py", line 105, in tick
+    sep=self.sample()
+  File "/out/policy/sim_executor.py", line 36, in sample
+    sep=super().sample()
+  File "/tmp/test/stack/run_once.py", line 78, in sample
+    tr=self.buffer.lookup_transform("map",n+"/base_footprint",Time())
+  File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/buffer.py", line 136, in lookup_transform
+    return self.lookup_transform_core(target_frame, source_frame, time)
+tf2.LookupException: "map" passed to lookupTransform argument target_frame does not exist. 

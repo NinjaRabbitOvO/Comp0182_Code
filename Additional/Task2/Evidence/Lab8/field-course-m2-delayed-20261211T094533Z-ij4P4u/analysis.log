@@ -1,0 +1,120 @@
+{
+  "localization": "AMCL only",
+  "tf_authority_ok": false,
+  "map_to_odom_publishers": {
+    "A": {
+      "_NODE_NAMESPACE_UNKNOWN_/_NODE_NAME_UNKNOWN_": 1,
+      "/tb_lab8_a/amcl": 922
+    },
+    "B": {
+      "_NODE_NAMESPACE_UNKNOWN_/_NODE_NAME_UNKNOWN_": 1,
+      "/tb_lab8_b/amcl": 922
+    }
+  },
+  "resumed": false,
+  "replans_after_start": 0,
+  "executor_exit": 1,
+  "planned_releases": 6,
+  "confirmed_releases": 4,
+  "last_release": {
+    "index": 5,
+    "phase": "CBS route section",
+    "move": "A",
+    "hold": "B",
+    "start": [
+      0.9250000000000003,
+      1.23
+    ],
+    "end": [
+      0.9250000000000447,
+      2.4450000435993684
+    ],
+    "parked": [
+      2.2750000000000004,
+      1.77
+    ],
+    "gap_m": 1.3499999999999803,
+    "wall_m": 0.22499999999995524
+  },
+  "exchange_completed_by_executor": false,
+  "both_true_ends_within_tolerance": false,
+  "both_ends_within_peer_true_start_tolerance": false,
+  "stop_reason": "RuntimeError: A: FollowPath failed",
+  "hold_violation": null,
+  "limits": {
+    "stopped_goal_m": 0.055,
+    "nav2_goal_m": 0.03,
+    "final_nav_goal_m": 0.02,
+    "stopped_turn_radps": 0.08,
+    "settle_duration_s": 0.4,
+    "centre_guard_m": 0.44426406871192853,
+    "footprint_radius_m": 0.21213203435596426,
+    "cbs_tracking_margin_m": 0.06
+  },
+  "planned_min_centre_m": 0.54,
+  "truth_min_centre_m": 0.5924732278607953,
+  "truth_min_at_sim_s": 112.507,
+  "truth_closest_poses_m": {
+    "A": [
+      0.9739475093584304,
+      1.2095869858865238
+    ],
+    "B": [
+      0.9752346760397805,
+      1.8020588155406638
+    ]
+  },
+  "truth_synchronized_samples": 10118,
+  "truth_max_paired_sample_gap_s": 0.019000000000005457,
+  "recorded_execution_sim_s": 164.1,
+  "amcl_min_centre_m": 0.5673753301258624,
+  "truth_guard_met": true,
+  "robots": {
+    "A": {
+      "target_m": [
+        0.9250000000000447,
+        2.4450000435993684
+      ],
+      "amcl_end_m": [
+        0.9535029744787444,
+        2.1074929547336523
+      ],
+      "gazebo_end_m": [
+        0.9669801020390368,
+        2.1257768008936804
+      ],
+      "amcl_target_error_m": 0.33870850976723893,
+      "gazebo_target_error_m": 0.32197174977121645,
+      "gazebo_error_to_peer_true_start_m": 0.3219120321619007,
+      "end_localization_error_m": 0.022714136516274776,
+      "stop_samples": 60,
+      "max_stopped_speed_mps": 7.330885793758376e-08,
+      "gazebo_min_centre_to_wall_m": 0.17166449221417743,
+      "min_sampled_footprint_wall_clearance_lower_bound_m": 0.018842464308393436,
+      "truth_yaw_samples": 10118
+    },
+    "B": {
+      "target_m": [
+        2.2750000000001736,
+        0.6899999404773307
+      ],
+      "amcl_end_m": [
+        2.2472441611232292,
+        1.7719084947380388
+      ],
+      "gazebo_end_m": [
+        2.2491266449413017,
+        1.7922975588203376
+      ],
+      "amcl_target_error_m": 1.0822645269869369,
+      "gazebo_target_error_m": 1.1026012288704687,
+      "gazebo_error_to_peer_true_start_m": 1.102540485407269,
+      "end_localization_error_m": 0.02047578275615834,
+      "stop_samples": 60,
+      "max_stopped_speed_mps": 7.310030645737788e-08,
+      "gazebo_min_centre_to_wall_m": 0.20091569891704383,
+      "min_sampled_footprint_wall_clearance_lower_bound_m": 0.04831426501816333,
+      "truth_yaw_samples": 10118
+    }
+  }
+}

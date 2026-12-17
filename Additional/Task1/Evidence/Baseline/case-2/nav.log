@@ -1,0 +1,992 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33mnav[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: command line)
+  ROS_DOMAIN_ID: [33m82[0m (source: command line)
+  USE_SIM_TIME: [33mtrue[0m (source: command line)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: command line)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: shell)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-12-00-23-28-290130-f3659592910f-237
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [planner_service.py-1]: process started with pid [313]
+[INFO] [controller_server-2]: process started with pid [315]
+[INFO] [planner_server-3]: process started with pid [317]
+[INFO] [behavior_server-4]: process started with pid [319]
+[INFO] [velocity_smoother-5]: process started with pid [321]
+[INFO] [collision_monitor-6]: process started with pid [323]
+[INFO] [bt_navigator-7]: process started with pid [325]
+[INFO] [waypoint_follower-8]: process started with pid [327]
+[INFO] [lifecycle_manager-9]: process started with pid [329]
+[planner_server-3] [INFO] [1797035008.496057531] [planner_server]: 
+[planner_server-3] 	planner_server lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[velocity_smoother-5] [INFO] [1797035008.498408974] [velocity_smoother]: 
+[velocity_smoother-5] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-5] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-9] [INFO] [1797035008.499204561] [lifecycle_manager_navigation]: Creating
+[behavior_server-4] [INFO] [1797035008.500386568] [behavior_server]: 
+[behavior_server-4] 	behavior_server lifecycle node launched. 
+[behavior_server-4] 	Waiting on external lifecycle transitions to activate
+[behavior_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-6] [INFO] [1797035008.501857917] [collision_monitor]: 
+[collision_monitor-6] 	collision_monitor lifecycle node launched. 
+[collision_monitor-6] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1797035008.502460742] [controller_server]: 
+[controller_server-2] 	controller_server lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-9] [INFO] [1797035008.505520856] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-3] [INFO] [1797035008.508407630] [planner_server]: Creating
+[bt_navigator-7] [INFO] [1797035008.510780711] [bt_navigator]: 
+[bt_navigator-7] 	bt_navigator lifecycle node launched. 
+[bt_navigator-7] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-7] [INFO] [1797035008.511065430] [bt_navigator]: Creating
+[waypoint_follower-8] [INFO] [1797035008.512517765] [waypoint_follower]: 
+[waypoint_follower-8] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-8] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-8] [INFO] [1797035008.513028317] [waypoint_follower]: Creating
+[planner_server-3] [INFO] [1797035008.524331776] [global_costmap.global_costmap]: 
+[planner_server-3] 	global_costmap lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1797035008.524826089] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-2] [INFO] [1797035008.533577406] [controller_server]: Creating controller server
+[controller_server-2] [INFO] [1797035008.551946156] [local_costmap.local_costmap]: 
+[controller_server-2] 	local_costmap lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1797035008.552470551] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-9] [INFO] [1797035008.988048399] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-9] [INFO] [1797035008.988203224] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-2] [INFO] [1797035008.988468029] [controller_server]: Configuring controller interface
+[controller_server-2] [INFO] [1797035008.988664188] [controller_server]: getting goal checker plugins..
+[controller_server-2] [INFO] [1797035008.988943503] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-2] [INFO] [1797035008.988972801] [local_costmap.local_costmap]: Configuring
+[controller_server-2] [INFO] [1797035008.996161235] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-2] [INFO] [1797035008.999565268] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-2] [INFO] [1797035009.004136547] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-2] [INFO] [1797035009.004188853] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-2] [INFO] [1797035009.005438966] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-2] [INFO] [1797035009.017529673] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-2] [INFO] [1797035009.018228996] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-2] [INFO] [1797035009.018656463] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-2] [INFO] [1797035009.019386913] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1797035009.027840987] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-9] [INFO] [1797035009.035812102] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-3] [INFO] [1797035009.036171356] [planner_server]: Configuring
+[planner_server-3] [INFO] [1797035009.036218130] [global_costmap.global_costmap]: Configuring
+[planner_server-3] [INFO] [1797035009.044690234] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-3] [INFO] [1797035009.047993330] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-3] [INFO] [1797035009.049882546] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-3] [INFO] [1797035009.049916628] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-3] [INFO] [1797035009.051907273] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-3] [INFO] [1797035009.057873941] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-3] [INFO] [1797035009.057919157] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-3] [INFO] [1797035009.059052866] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-3] [INFO] [1797035009.069087822] [planner_server]: Created global planner plugin Student of type planner/StudentPlanner
+[planner_server-3] [WARN] [1797035009.069317892] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[planner_server-3] [INFO] [1797035009.084194667] [planner_server]: Planner Server has Student  planners available.
+[lifecycle_manager-9] [INFO] [1797035009.096770271] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-4] [INFO] [1797035009.097161503] [behavior_server]: Configuring
+[behavior_server-4] [INFO] [1797035009.107329312] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-4] [INFO] [1797035009.107901085] [behavior_server]: Configuring spin
+[behavior_server-4] [INFO] [1797035009.114161179] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-4] [INFO] [1797035009.114650419] [behavior_server]: Configuring wait
+[lifecycle_manager-9] [INFO] [1797035009.120308202] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-5] [INFO] [1797035009.120628945] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-9] [INFO] [1797035009.125348943] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-6] [INFO] [1797035009.125606373] [collision_monitor]: Configuring
+[collision_monitor-6] [INFO] [1797035009.133624900] [collision_monitor]: [Stop]: Creating Polygon
+[collision_monitor-6] [INFO] [1797035009.137784434] [collision_monitor]: [scan]: Creating Scan
+[lifecycle_manager-9] [INFO] [1797035009.142049449] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1797035009.142335460] [bt_navigator]: Configuring
+[lifecycle_manager-9] [INFO] [1797035009.216700578] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-8] [INFO] [1797035009.217268477] [waypoint_follower]: Configuring
+[waypoint_follower-8] [INFO] [1797035009.230649169] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[waypoint_follower-8] [INFO] [1797035009.231276829] [waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[lifecycle_manager-9] [INFO] [1797035009.231915992] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-2] [INFO] [1797035009.232255121] [controller_server]: Activating
+[controller_server-2] [INFO] [1797035009.232299562] [local_costmap.local_costmap]: Activating
+[controller_server-2] [INFO] [1797035009.232316278] [local_costmap.local_costmap]: Checking transform
+[controller_server-2] [INFO] [1797035009.232455526] [local_costmap.local_costmap]: start
+[planner_server-3] [INFO] [1797035009.235849714] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 95 X 56 at 0.050000 m/pix
+[controller_server-2] [INFO] [1797035009.333486996] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1797035009.333579200] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797035009.438740841] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-9] [INFO] [1797035009.438788665] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-3] [INFO] [1797035009.439063206] [planner_server]: Activating
+[planner_server-3] [INFO] [1797035009.439089632] [global_costmap.global_costmap]: Activating
+[planner_server-3] [INFO] [1797035009.439096375] [global_costmap.global_costmap]: Checking transform
+[planner_server-3] [INFO] [1797035009.439186029] [global_costmap.global_costmap]: start
+[planner_server-3] [INFO] [1797035009.941569889] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797035010.048573295] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-9] [INFO] [1797035010.048651710] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-4] [INFO] [1797035010.048961370] [behavior_server]: Activating
+[behavior_server-4] [INFO] [1797035010.048981194] [behavior_server]: Activating spin
+[behavior_server-4] [INFO] [1797035010.048989018] [behavior_server]: Activating wait
+[behavior_server-4] [INFO] [1797035010.048996439] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797035010.153352212] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-9] [INFO] [1797035010.153395856] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-5] [INFO] [1797035010.153650828] [velocity_smoother]: Activating
+[velocity_smoother-5] [INFO] [1797035010.153690632] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797035010.258040887] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-9] [INFO] [1797035010.258084338] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-6] [INFO] [1797035010.258351773] [collision_monitor]: Activating
+[collision_monitor-6] [INFO] [1797035010.258376095] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797035010.362808110] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-9] [INFO] [1797035010.362857387] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1797035010.363295736] [bt_navigator]: Activating
+[bt_navigator-7] [INFO] [1797035010.413261281] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[planner_server-3] [INFO] [1797035010.439377607] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 96 X 56 at 0.050000 m/pix
+[lifecycle_manager-9] [INFO] [1797035010.519865999] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-9] [INFO] [1797035010.519915958] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-8] [INFO] [1797035010.520183511] [waypoint_follower]: Activating
+[waypoint_follower-8] [INFO] [1797035010.520211557] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797035010.625003519] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-9] [INFO] [1797035010.625067475] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-9] [INFO] [1797035010.625075139] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[planner_server-3] [INFO] [1797035011.439345424] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 96 X 56 at 0.050000 m/pix
+[bt_navigator-7] [INFO] [1797035019.586244776] [bt_navigator]: Begin navigating from current location (-0.00, -0.00) to (0.71, -0.15)
+[controller_server-2] [INFO] [1797035019.608342854] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [WARN] [1797035019.608614571] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-2] [WARN] [1797035019.960276421] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[planner_server-3] [INFO] [1797035021.939662074] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 96 X 78 at 0.050000 m/pix
+[controller_server-2] [WARN] [1797035023.561076490] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[bt_navigator-7] [WARN] [1797035028.557659329] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[planner_server-3] [INFO] [1797035028.939384579] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 96 X 99 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797035029.940810465] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 97 X 99 at 0.050000 m/pix
+[controller_server-2] [INFO] [1797035031.309294713] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035031.346773312] [bt_navigator]: Goal succeeded
+[bt_navigator-7] [INFO] [1797035031.404695618] [bt_navigator]: Begin navigating from current location (0.66, -0.07) to (0.91, -0.75)
+[controller_server-2] [INFO] [1797035031.425550760] [controller_server]: Received a goal, begin computing control effort.
+[planner_server-3] [INFO] [1797035033.939447080] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 97 X 104 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797035038.939811003] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 129 X 104 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797035041.439805705] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 138 X 104 at 0.050000 m/pix
+[controller_server-2] [INFO] [1797035047.876187811] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035047.915211923] [bt_navigator]: Goal succeeded
+[planner_server-3] [INFO] [1797035054.439469211] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 155 X 104 at 0.050000 m/pix
+[behavior_server-4] [INFO] [1797035055.357365595] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035055.357527559] [behavior_server]: Turning -0.14 for spin behavior.
+[behavior_server-4] [INFO] [1797035056.157983312] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035071.457361740] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035071.457496714] [behavior_server]: Turning -0.08 for spin behavior.
+[behavior_server-4] [INFO] [1797035072.157755736] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035073.839784042] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035073.839935946] [behavior_server]: Turning 0.82 for spin behavior.
+[planner_server-3] [INFO] [1797035075.939352106] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 155 X 110 at 0.050000 m/pix
+[behavior_server-4] [INFO] [1797035076.140265800] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035077.986100296] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035077.986223524] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035080.086616054] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035081.985786167] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035081.985915308] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035084.086183242] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035086.081711471] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035086.081796426] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035088.282231985] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035090.080915978] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035090.081058742] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035092.181387889] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035094.006783500] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035094.007134977] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035096.207592600] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035098.138503220] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035098.138611672] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035100.239050107] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035110.790761359] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035110.790937481] [behavior_server]: Turning 2.81 for spin behavior.
+[behavior_server-4] [INFO] [1797035117.191234168] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797035132.024076223] [bt_navigator]: Begin navigating from current location (0.68, -0.70) to (0.71, -0.70)
+[controller_server-2] [INFO] [1797035132.044789229] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035132.045419973] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035132.084636512] [bt_navigator]: Goal succeeded
+[collision_monitor-6] [ERROR] [1797035134.764667144] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 126.568000 but the latest data is at time 126.566000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[planner_server-3] [INFO] [1797035136.939739832] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 155 X 123 at 0.050000 m/pix
+[collision_monitor-6] [ERROR] [1797035140.169161442] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 131.769000 but the latest data is at time 131.768000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035143.492377149] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035143.492486777] [behavior_server]: Turning 1.59 for spin behavior.
+[behavior_server-4] [INFO] [1797035147.293052863] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035156.005099313] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035156.005196098] [behavior_server]: Turning 0.09 for spin behavior.
+[behavior_server-4] [INFO] [1797035156.805481690] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035165.851576794] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035165.851690832] [behavior_server]: Turning 0.77 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035166.164055830] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 157.371000 but the latest data is at time 157.370000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035168.052007250] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035169.873791407] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035169.873882039] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035172.074144008] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035173.969373187] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035173.969508485] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035176.169795839] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035178.008617154] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035178.008759995] [behavior_server]: Turning 0.72 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035179.864184954] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 170.973000 but the latest data is at time 170.970000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035180.109189431] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035182.033441107] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035182.033537239] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035184.133753881] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035186.066297291] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035186.066421574] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035188.167041882] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035190.074829323] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035190.074901488] [behavior_server]: Turning 0.71 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035191.714266263] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 182.773000 but the latest data is at time 182.768000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035191.914163669] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 182.973000 but the latest data is at time 182.972000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035192.175148485] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035194.099755021] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035194.100063567] [behavior_server]: Turning 0.71 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035195.364255182] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 186.375000 but the latest data is at time 186.372000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035196.300323525] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035200.414417656] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 191.374000 but the latest data is at time 191.370000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035202.234800620] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 193.174000 but the latest data is at time 193.172000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035202.616543847] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035202.616648131] [behavior_server]: Turning -2.80 for spin behavior.
+[behavior_server-4] [INFO] [1797035209.017076449] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035209.064839400] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 199.974000 but the latest data is at time 199.972000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035212.274183111] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 203.175000 but the latest data is at time 203.168000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035212.474183627] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 203.375000 but the latest data is at time 203.372000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035214.284262647] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 205.175000 but the latest data is at time 205.174000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [INFO] [1797035226.701320749] [bt_navigator]: Begin navigating from current location (0.68, -0.05) to (0.66, -0.05)
+[controller_server-2] [INFO] [1797035226.721923075] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035226.722464773] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035226.761763050] [bt_navigator]: Goal succeeded
+[collision_monitor-6] [ERROR] [1797035229.514349227] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 220.375000 but the latest data is at time 220.372000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035231.314168669] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 222.175000 but the latest data is at time 222.174000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035236.124374757] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 226.975000 but the latest data is at time 226.968000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035236.324390240] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 227.175000 but the latest data is at time 227.172000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035241.406447606] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035241.406595404] [behavior_server]: Turning -0.12 for spin behavior.
+[behavior_server-4] [INFO] [1797035242.406960906] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035251.453326254] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035251.453442087] [behavior_server]: Turning -0.57 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035251.764293296] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 242.575000 but the latest data is at time 242.574000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035253.353838380] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035253.364167800] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 244.175000 but the latest data is at time 244.172000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035255.217478833] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035255.217574359] [behavior_server]: Turning 0.87 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035256.574444317] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 247.375000 but the latest data is at time 247.368000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035256.774218953] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 247.575000 but the latest data is at time 247.572000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035257.717823907] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035259.624425087] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035259.624594850] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797035261.725095441] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035263.654891886] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035263.655006592] [behavior_server]: Turning 0.72 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035265.014392427] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 255.775000 but the latest data is at time 255.766000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035265.855444399] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035267.688831847] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035267.688927367] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035269.789163664] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035271.596181212] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035271.596317695] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035273.796611409] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035275.546488609] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035275.546652545] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035277.746934183] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035279.557482444] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035279.557694891] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035281.757955178] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035285.864103184] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 276.575000 but the latest data is at time 276.574000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035287.464206340] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 278.175000 but the latest data is at time 278.172000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035289.064054679] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 279.775000 but the latest data is at time 279.770000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035292.226935729] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035292.227256719] [behavior_server]: Turning 3.00 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035292.474198913] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 283.175000 but the latest data is at time 283.170000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035292.674126689] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 283.375000 but the latest data is at time 283.374000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035299.027658111] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035306.124436559] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 296.775000 but the latest data is at time 296.770000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[planner_server-3] [INFO] [1797035309.439371447] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 155 X 163 at 0.050000 m/pix
+[bt_navigator-7] [INFO] [1797035313.102595338] [bt_navigator]: Begin navigating from current location (1.19, -0.05) to (1.21, -0.05)
+[controller_server-2] [INFO] [1797035313.123359276] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035313.123685668] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035313.162911050] [bt_navigator]: Goal succeeded
+[collision_monitor-6] [ERROR] [1797035318.164080056] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 308.775000 but the latest data is at time 308.772000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035319.764203795] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 310.375000 but the latest data is at time 310.370000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035319.964003099] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 310.575000 but the latest data is at time 310.574000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035320.635496297] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035320.635579818] [behavior_server]: Turning 1.59 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035321.364010963] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 311.975000 but the latest data is at time 311.968000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035321.564062500] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 312.175000 but the latest data is at time 312.172000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035323.374206131] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 313.975000 but the latest data is at time 313.974000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035324.535799571] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035324.974135627] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 315.575000 but the latest data is at time 315.572000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035333.054914085] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035333.055167275] [behavior_server]: Turning 0.35 for spin behavior.
+[behavior_server-4] [INFO] [1797035334.455457659] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035339.257402064] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035339.257532566] [behavior_server]: Turning -0.22 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035340.214228833] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 330.775000 but the latest data is at time 330.770000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035340.357836999] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035342.260987195] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035342.261082899] [behavior_server]: Turning 0.84 for spin behavior.
+[behavior_server-4] [INFO] [1797035344.661430290] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035346.608474986] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035346.608596055] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035348.708890560] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035349.074576726] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 339.577000 but the latest data is at time 339.576000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035350.727747481] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035350.727822119] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797035352.828244467] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035354.664508209] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035354.664587480] [behavior_server]: Turning 0.72 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035355.963930803] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 346.377000 but the latest data is at time 346.376000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035356.764780577] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035358.693611176] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035358.693760354] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035360.794068862] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035362.692954963] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035362.693104034] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035364.793332634] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035366.693758741] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035366.693881087] [behavior_server]: Turning 0.72 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035367.814440586] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 358.177000 but the latest data is at time 358.174000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035368.894125215] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035369.414121144] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 359.777000 but the latest data is at time 359.772000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035370.660805644] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035370.660894575] [behavior_server]: Turning 1.14 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035371.014272352] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 361.377000 but the latest data is at time 361.370000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035373.024320035] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 363.377000 but the latest data is at time 363.376000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035373.661315972] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035376.024363561] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 366.377000 but the latest data is at time 366.368000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035376.224218523] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 366.577000 but the latest data is at time 366.572000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035376.424297931] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 366.777000 but the latest data is at time 366.776000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035382.864056078] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 373.177000 but the latest data is at time 373.168000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035383.264051357] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 373.577000 but the latest data is at time 373.576000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035384.874558477] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 375.178000 but the latest data is at time 375.174000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035388.114274509] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 378.377000 but the latest data is at time 378.370000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035388.314210873] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 378.577000 but the latest data is at time 378.574000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035391.763902431] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 381.977000 but the latest data is at time 381.974000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035392.730461412] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035392.730553658] [behavior_server]: Turning -0.14 for spin behavior.
+[behavior_server-4] [INFO] [1797035393.430940460] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035396.814434304] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 386.977000 but the latest data is at time 386.972000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035397.014952019] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 387.177000 but the latest data is at time 387.176000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035398.425075291] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 388.577000 but the latest data is at time 388.570000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035398.624691402] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 388.777000 but the latest data is at time 388.774000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035402.064315765] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 392.177000 but the latest data is at time 392.174000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035403.674377528] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 393.777000 but the latest data is at time 393.772000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035403.874203917] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 393.977000 but the latest data is at time 393.976000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [INFO] [1797035408.754287830] [bt_navigator]: Begin navigating from current location (1.26, -0.03) to (1.21, -0.05)
+[controller_server-2] [INFO] [1797035408.776591232] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035408.776746307] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035408.794834328] [bt_navigator]: Goal succeeded
+[collision_monitor-6] [ERROR] [1797035408.964061819] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 398.978000 but the latest data is at time 398.974000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035412.424413325] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 402.377000 but the latest data is at time 402.374000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035414.234312837] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 404.177000 but the latest data is at time 404.176000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035417.878524201] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035417.878611033] [behavior_server]: Turning 1.68 for spin behavior.
+[behavior_server-4] [INFO] [1797035421.878997790] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035427.674606030] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 417.577000 but the latest data is at time 417.572000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035430.461103389] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035430.461192862] [behavior_server]: Turning 0.10 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035431.114844551] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 420.977000 but the latest data is at time 420.972000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035431.261862421] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035431.318194734] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 421.177000 but the latest data is at time 421.176000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035436.377267946] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 426.178000 but the latest data is at time 426.174000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035437.256141713] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035437.256210058] [behavior_server]: Turning 0.09 for spin behavior.
+[behavior_server-4] [INFO] [1797035438.056510811] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035439.702721472] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035439.702859871] [behavior_server]: Turning 0.75 for spin behavior.
+[behavior_server-4] [INFO] [1797035441.903171052] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035443.728897374] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035443.728975462] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035445.829364881] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035447.760270320] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035447.760408577] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035449.960582842] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035450.064148988] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 439.779000 but the latest data is at time 439.774000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035450.264060901] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 439.979000 but the latest data is at time 439.978000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035451.762841119] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035451.762944278] [behavior_server]: Turning 0.71 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035451.874204568] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 441.580000 but the latest data is at time 441.576000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035453.963323118] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035455.793211272] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035455.793286649] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035457.993488314] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035459.762184449] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035459.762503042] [behavior_server]: Turning 0.72 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035460.113996687] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 449.781000 but the latest data is at time 449.770000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035460.314064699] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 449.981000 but the latest data is at time 449.974000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035460.524192705] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 450.182000 but the latest data is at time 450.178000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035461.962825710] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035463.764833871] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035463.765053566] [behavior_server]: Turning 0.72 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035465.364153709] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 454.984000 but the latest data is at time 454.972000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035465.576282618] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 455.184000 but the latest data is at time 455.176000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035465.774228378] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 455.384000 but the latest data is at time 455.380000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035465.965717403] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035474.014528968] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 463.584000 but the latest data is at time 463.574000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035474.214305828] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 463.784000 but the latest data is at time 463.778000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035474.414045516] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 463.984000 but the latest data is at time 463.982000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035475.824288238] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 465.384000 but the latest data is at time 465.376000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035476.024426421] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 465.584000 but the latest data is at time 465.580000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [INFO] [1797035481.511467090] [bt_navigator]: Begin navigating from current location (1.19, -0.70) to (1.16, -0.70)
+[controller_server-2] [INFO] [1797035481.532960165] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035481.535391271] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035481.571922519] [bt_navigator]: Goal succeeded
+[collision_monitor-6] [ERROR] [1797035482.663968100] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 472.184000 but the latest data is at time 472.176000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035482.864309736] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 472.384000 but the latest data is at time 472.380000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035484.264025134] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 473.784000 but the latest data is at time 473.774000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035484.474140971] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 473.984000 but the latest data is at time 473.978000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035486.074210661] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 475.584000 but the latest data is at time 475.576000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035486.274151884] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 475.784000 but the latest data is at time 475.780000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[planner_server-3] [INFO] [1797035488.939394277] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 164 X 163 at 0.050000 m/pix
+[collision_monitor-6] [ERROR] [1797035492.714376733] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 482.186000 but the latest data is at time 482.172000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035492.914326736] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 482.386000 but the latest data is at time 482.376000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035492.987820038] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035492.987953494] [behavior_server]: Turning 0.07 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035493.114290514] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 482.586000 but the latest data is at time 482.580000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035493.314494541] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 482.786000 but the latest data is at time 482.784000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035493.688170144] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035502.483533839] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035502.483599155] [behavior_server]: Turning -0.11 for spin behavior.
+[behavior_server-4] [INFO] [1797035503.483957075] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035503.564029927] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 492.986000 but the latest data is at time 492.984000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035505.171336235] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035505.171628638] [behavior_server]: Turning 0.12 for spin behavior.
+[behavior_server-4] [INFO] [1797035505.972016637] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035510.421074420] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035510.421140353] [behavior_server]: Turning 0.42 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035511.814203621] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 501.186000 but the latest data is at time 501.178000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035512.021481971] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035513.893253665] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035513.893333030] [behavior_server]: Turning 0.71 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035515.014163735] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 504.386000 but the latest data is at time 504.374000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035515.214112820] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 504.586000 but the latest data is at time 504.578000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035515.414034915] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 504.786000 but the latest data is at time 504.782000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035516.093546866] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035517.795220434] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035517.795381355] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035519.995585161] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035521.729137966] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035521.729208391] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [WARN] [1797035523.129448274] [behavior_server]: Collision Ahead - Exiting Spin
+[behavior_server-4] [WARN] [1797035523.129486325] [behavior_server]: spin failed
+[behavior_server-4] [WARN] [1797035523.129492287] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[collision_monitor-6] [ERROR] [1797035523.863934690] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 513.186000 but the latest data is at time 513.180000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035525.063955677] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 514.386000 but the latest data is at time 514.370000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035525.264085402] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 514.586000 but the latest data is at time 514.574000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035525.474015296] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 514.786000 but the latest data is at time 514.778000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035525.674126467] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 514.986000 but the latest data is at time 514.982000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035528.353333142] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035528.353435024] [behavior_server]: Turning 2.77 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035531.915890333] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 521.187000 but the latest data is at time 521.170000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035532.314170854] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 521.587000 but the latest data is at time 521.578000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035532.524259947] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 521.787000 but the latest data is at time 521.782000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035532.724398743] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 521.987000 but the latest data is at time 521.986000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035534.653877068] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035536.588700881] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035536.588838013] [behavior_server]: Turning -0.10 for spin behavior.
+[behavior_server-4] [INFO] [1797035537.289343012] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035539.044728822] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035539.044815811] [behavior_server]: Turning 0.83 for spin behavior.
+[behavior_server-4] [INFO] [1797035541.445343813] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035543.264860941] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035543.264937217] [behavior_server]: Turning 0.71 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035544.364028045] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 533.587000 but the latest data is at time 533.580000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035544.564073036] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 533.787000 but the latest data is at time 533.784000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035545.365125220] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035545.564019154] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 534.787000 but the latest data is at time 534.770000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035545.764055307] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 534.987000 but the latest data is at time 534.974000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035545.974123604] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 535.187000 but the latest data is at time 535.178000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035547.346065673] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035547.346126780] [behavior_server]: Turning 0.71 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035547.574214200] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 536.787000 but the latest data is at time 536.776000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035549.446501655] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035551.342228993] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035551.342346008] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035553.542596151] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035555.342303760] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035555.342387482] [behavior_server]: Turning 0.71 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035556.264387623] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 545.387000 but the latest data is at time 545.378000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035557.442618938] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035559.317663542] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035559.317782255] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035561.517993245] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035563.309510389] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035563.309582803] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035565.409819063] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035578.514030779] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 567.588000 but the latest data is at time 567.580000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035578.714164231] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 567.788000 but the latest data is at time 567.784000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [INFO] [1797035578.907316427] [bt_navigator]: Begin navigating from current location (1.21, -0.02) to (1.21, -0.05)
+[controller_server-2] [INFO] [1797035578.928004926] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035578.929269057] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035578.967623833] [bt_navigator]: Goal succeeded
+[bt_navigator-7] [INFO] [1797035579.055994267] [bt_navigator]: Begin navigating from current location (1.21, -0.03) to (1.16, -1.35)
+[controller_server-2] [INFO] [1797035579.076607705] [controller_server]: Received a goal, begin computing control effort.
+[collision_monitor-6] [ERROR] [1797035579.914005225] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 568.988000 but the latest data is at time 568.974000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035580.114157652] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 569.188000 but the latest data is at time 569.178000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035580.314046400] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 569.388000 but the latest data is at time 569.382000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035580.514023292] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 569.588000 but the latest data is at time 569.586000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035581.513969829] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 570.588000 but the latest data is at time 570.572000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035581.714074151] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 570.788000 but the latest data is at time 570.776000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035581.913974816] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 570.988000 but the latest data is at time 570.980000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035582.114052102] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 571.188000 but the latest data is at time 571.184000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035583.113962356] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 572.188000 but the latest data is at time 572.170000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035583.314154704] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 572.388000 but the latest data is at time 572.374000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035583.514198822] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 572.588000 but the latest data is at time 572.578000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035583.724167600] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 572.788000 but the latest data is at time 572.782000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035583.914033950] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 572.988000 but the latest data is at time 572.986000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [WARN] [1797035584.201734475] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-7] [WARN] [1797035584.223934613] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-7] [WARN] [1797035584.322130669] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-7] [WARN] [1797035584.724422346] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-7] [WARN] [1797035584.728157480] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-7] [WARN] [1797035584.746963953] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[collision_monitor-6] [ERROR] [1797035585.064540564] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 573.989000 but the latest data is at time 573.972000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035585.274828019] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 574.189000 but the latest data is at time 574.176000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [WARN] [1797035585.427399622] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-7] [WARN] [1797035585.857608456] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[collision_monitor-6] [ERROR] [1797035591.763920438] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 580.589000 but the latest data is at time 580.568000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035591.963944125] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 580.789000 but the latest data is at time 580.772000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[controller_server-2] [INFO] [1797035594.077973500] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035594.116324601] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797035594.119832488] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035594.120051546] [behavior_server]: Turning 0.13 for spin behavior.
+[behavior_server-4] [INFO] [1797035594.520399803] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035601.214026765] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 589.989000 but the latest data is at time 589.986000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035602.414054256] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 591.189000 but the latest data is at time 591.176000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035602.614096579] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 591.389000 but the latest data is at time 591.380000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035602.814113169] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 591.589000 but the latest data is at time 591.584000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035603.014115899] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 591.789000 but the latest data is at time 591.788000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035603.814236545] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 592.589000 but the latest data is at time 592.570000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035604.014154388] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 592.789000 but the latest data is at time 592.774000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035604.214017197] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 592.989000 but the latest data is at time 592.978000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035604.414102310] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 593.189000 but the latest data is at time 593.182000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035604.614203742] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 593.389000 but the latest data is at time 593.386000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035605.115339942] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035605.115466357] [behavior_server]: Turning 0.10 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035605.414241342] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 594.189000 but the latest data is at time 594.168000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035605.715696294] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035606.317323449] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 594.990000 but the latest data is at time 594.984000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035608.315341114] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 596.795000 but the latest data is at time 596.786000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035610.364106977] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 598.795000 but the latest data is at time 598.792000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035612.214183310] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 600.595000 but the latest data is at time 600.594000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035615.163183075] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035615.163371623] [behavior_server]: Turning 0.74 for spin behavior.
+[behavior_server-4] [INFO] [1797035617.363620612] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035619.285140643] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035619.285392003] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797035621.486126430] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035623.374591983] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035623.374723965] [behavior_server]: Turning 0.72 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035623.814055352] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 611.995000 but the latest data is at time 611.984000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035625.575050939] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035627.425006108] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035627.425126729] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035629.625465834] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035631.460354349] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035631.460547579] [behavior_server]: Turning 0.72 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035632.714290913] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 620.795000 but the latest data is at time 620.790000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035633.660778756] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035635.520912780] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035635.521134775] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797035637.621355600] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035639.521269593] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035639.521348127] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797035641.621554397] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035643.472907534] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035643.472981007] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035645.673343812] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035654.598816864] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035654.598899723] [behavior_server]: Turning 2.85 for spin behavior.
+[behavior_server-4] [INFO] [1797035660.999126799] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797035676.021048768] [bt_navigator]: Begin navigating from current location (1.19, -1.35) to (1.11, -1.40)
+[controller_server-2] [INFO] [1797035676.041669501] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035676.042037020] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035676.081372433] [bt_navigator]: Goal succeeded
+[bt_navigator-7] [INFO] [1797035676.173178402] [bt_navigator]: Begin navigating from current location (1.18, -1.35) to (1.21, -0.05)
+[controller_server-2] [INFO] [1797035676.193855775] [controller_server]: Received a goal, begin computing control effort.
+[collision_monitor-6] [ERROR] [1797035678.063935384] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 665.995000 but the latest data is at time 665.976000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035678.263921219] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 666.195000 but the latest data is at time 666.180000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035678.463923511] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 666.395000 but the latest data is at time 666.384000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035678.665112884] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 666.595000 but the latest data is at time 666.588000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035678.864042154] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 666.795000 but the latest data is at time 666.792000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[controller_server-2] [INFO] [1797035691.644265440] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035691.683513035] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797035691.685455614] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035691.685684784] [behavior_server]: Turning 0.13 for spin behavior.
+[behavior_server-4] [INFO] [1797035692.486052842] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035702.183689286] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035702.183765092] [behavior_server]: Turning -0.10 for spin behavior.
+[behavior_server-4] [INFO] [1797035703.284046522] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035704.958983366] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035704.959092590] [behavior_server]: Turning 0.12 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035705.314072990] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 693.196000 but the latest data is at time 693.176000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035705.514138696] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 693.396000 but the latest data is at time 693.380000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035705.714161471] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 693.596000 but the latest data is at time 693.584000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035705.759391289] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035705.914009633] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 693.796000 but the latest data is at time 693.788000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035706.114015459] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 693.996000 but the latest data is at time 693.992000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [INFO] [1797035728.753422028] [bt_navigator]: Begin navigating from current location (1.24, -0.03) to (1.21, -0.05)
+[controller_server-2] [INFO] [1797035728.773979061] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035728.774238289] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035728.813745880] [bt_navigator]: Goal succeeded
+[bt_navigator-7] [INFO] [1797035728.904533989] [bt_navigator]: Begin navigating from current location (1.24, -0.03) to (1.01, -1.35)
+[controller_server-2] [INFO] [1797035728.925112535] [controller_server]: Received a goal, begin computing control effort.
+[collision_monitor-6] [ERROR] [1797035734.363938448] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 722.196000 but the latest data is at time 722.178000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035734.763945414] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 722.596000 but the latest data is at time 722.586000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035734.963983759] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 722.796000 but the latest data is at time 722.790000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035735.163868243] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 722.996000 but the latest data is at time 722.994000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035735.963991527] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 723.796000 but the latest data is at time 723.776000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035736.163930898] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 723.996000 but the latest data is at time 723.980000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035736.363956936] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 724.196000 but the latest data is at time 724.184000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035736.563949384] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 724.396000 but the latest data is at time 724.388000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035736.763994937] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 724.596000 but the latest data is at time 724.592000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[controller_server-2] [INFO] [1797035747.025524344] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035747.065081729] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797035747.067730843] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035747.067966002] [behavior_server]: Turning 0.04 for spin behavior.
+[behavior_server-4] [INFO] [1797035747.368282871] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035756.657348124] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035756.657568247] [behavior_server]: Turning 0.11 for spin behavior.
+[behavior_server-4] [INFO] [1797035757.457843419] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035763.655190572] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035763.655360321] [behavior_server]: Turning 1.10 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035763.714254982] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 751.396000 but the latest data is at time 751.384000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035763.914089015] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 751.596000 but the latest data is at time 751.588000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035764.114085966] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 751.796000 but the latest data is at time 751.792000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035764.914019743] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 752.596000 but the latest data is at time 752.574000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035766.556033568] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035768.440566705] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035768.440679523] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035770.641017475] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035772.449912271] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035772.450075067] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035774.550352849] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035776.512672836] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035776.512800148] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035778.713026728] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035780.512120830] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035780.512189345] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035782.612401237] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035784.585212437] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035784.585294275] [behavior_server]: Turning 0.70 for spin behavior.
+[collision_monitor-6] [ERROR] [1797035785.563844258] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 773.197000 but the latest data is at time 773.178000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035785.763893334] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 773.397000 but the latest data is at time 773.382000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035785.963860093] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 773.597000 but the latest data is at time 773.586000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035786.163927162] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 773.797000 but the latest data is at time 773.790000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035786.363923586] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 773.997000 but the latest data is at time 773.994000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035786.685527971] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035788.545177098] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035788.545300048] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035790.645635600] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035792.544182021] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035792.544263406] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035794.644497462] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035805.656490982] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035805.656570546] [behavior_server]: Turning -2.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035811.856823158] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035817.813982771] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 805.397000 but the latest data is at time 805.376000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035819.613907973] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 807.197000 but the latest data is at time 807.178000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035820.014014240] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 807.597000 but the latest data is at time 807.586000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035820.213888062] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 807.797000 but the latest data is at time 807.790000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035820.413964445] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 807.997000 but the latest data is at time 807.994000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035821.213885368] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 808.797000 but the latest data is at time 808.776000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035821.414072252] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 808.997000 but the latest data is at time 808.980000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035821.613928209] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 809.197000 but the latest data is at time 809.184000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [INFO] [1797035822.822331384] [bt_navigator]: Begin navigating from current location (1.02, -1.43) to (1.01, -1.40)
+[controller_server-2] [INFO] [1797035822.843139911] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035822.863767841] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035822.902650053] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797035846.261406952] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035846.261486169] [behavior_server]: Turning -0.82 for spin behavior.
+[behavior_server-4] [INFO] [1797035848.561731430] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035850.496347788] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035850.496504658] [behavior_server]: Turning 0.88 for spin behavior.
+[behavior_server-4] [INFO] [1797035852.996748627] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035854.850342726] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035854.850430407] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035856.950641711] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035858.848911919] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035858.849037410] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035861.049248559] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035862.849771903] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035862.849865662] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035864.950052670] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035866.789631650] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035866.789707980] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035868.989918728] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035870.784504388] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035870.784626808] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035872.984843504] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035874.791422715] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035874.791514543] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035876.991777988] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035879.913911443] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 867.397000 but the latest data is at time 867.392000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035881.313978091] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 868.797000 but the latest data is at time 868.786000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035881.513910165] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 868.997000 but the latest data is at time 868.990000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035882.514046379] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 869.997000 but the latest data is at time 869.976000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035882.713861552] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 870.197000 but the latest data is at time 870.180000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035883.114021061] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 870.597000 but the latest data is at time 870.588000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[collision_monitor-6] [ERROR] [1797035883.513966938] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 870.997000 but the latest data is at time 870.996000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[bt_navigator-7] [INFO] [1797035893.901418670] [bt_navigator]: Begin navigating from current location (0.68, -1.40) to (0.71, -1.35)
+[controller_server-2] [INFO] [1797035893.922033989] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035893.922217228] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035893.961729826] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797035898.206095951] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035898.206180758] [behavior_server]: Turning -1.61 for spin behavior.
+[behavior_server-4] [INFO] [1797035902.106396635] [behavior_server]: spin completed successfully
+[collision_monitor-6] [ERROR] [1797035914.163845466] [getTransform]: Failed to get "tb_112/base_scan"->"tb_112/base_footprint" frame transform: Lookup would require extrapolation into the future.  Requested time 901.599000 but the latest data is at time 901.596000, when looking up transform from frame [tb_112/base_scan] to frame [tb_112/odom]
+[behavior_server-4] [INFO] [1797035917.152192466] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035917.152349139] [behavior_server]: Turning 1.39 for spin behavior.
+[behavior_server-4] [INFO] [1797035920.652557230] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035922.409853946] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035922.409949551] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035924.610255889] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035926.411149198] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035926.411232956] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797035928.511481763] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035930.336563428] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035930.336643779] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797035932.536980080] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035934.368486057] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035934.368571226] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035936.468934016] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035938.432747973] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035938.432817241] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797035940.533047031] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035942.432966664] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035942.433044216] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797035944.533270822] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035946.433314874] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035946.433389858] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797035948.633706309] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035960.302757742] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035960.302897470] [behavior_server]: Turning -2.76 for spin behavior.
+[behavior_server-4] [INFO] [1797035966.603207012] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797035977.348830029] [bt_navigator]: Begin navigating from current location (1.02, -1.43) to (1.01, -1.40)
+[controller_server-2] [INFO] [1797035977.369293170] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797035977.369469735] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797035977.389423573] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797035983.452981410] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035983.453082493] [behavior_server]: Turning -0.09 for spin behavior.
+[behavior_server-4] [INFO] [1797035984.053272673] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797035992.706066337] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797035992.706137882] [behavior_server]: Turning -0.04 for spin behavior.
+[behavior_server-4] [INFO] [1797035993.306389904] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036003.052850486] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036003.052966246] [behavior_server]: Turning 0.86 for spin behavior.
+[behavior_server-4] [INFO] [1797036005.453211244] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036007.297929724] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036007.298003544] [behavior_server]: Turning 0.69 for spin behavior.
+[behavior_server-4] [INFO] [1797036009.398307003] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036011.263395566] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036011.263477058] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797036013.463663135] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036015.334238272] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036015.334304862] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797036017.434732740] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036019.296503613] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036019.296648548] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036021.396855088] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036023.207988905] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036023.208064948] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797036025.408288539] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036027.232095992] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036027.232163777] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036029.332340457] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036031.296955422] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036031.297024975] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036033.397269450] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036055.830889904] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036055.830966303] [behavior_server]: Turning -0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036057.931182218] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797036072.110258560] [bt_navigator]: Begin navigating from current location (1.19, -1.40) to (1.16, -1.40)
+[controller_server-2] [INFO] [1797036072.130789468] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797036072.130978328] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797036072.170556197] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797036084.573960159] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036084.574040149] [behavior_server]: Turning 0.95 for spin behavior.
+[behavior_server-4] [INFO] [1797036087.274253929] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036095.890359895] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036095.890487119] [behavior_server]: Turning 0.05 for spin behavior.
+[behavior_server-4] [INFO] [1797036096.390727840] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036104.773119524] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036104.773200048] [behavior_server]: Turning 0.80 for spin behavior.
+[behavior_server-4] [INFO] [1797036107.073428862] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036109.057761715] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036109.057839299] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797036111.158079105] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036113.058373321] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036113.058574778] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797036115.158784003] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036117.089368600] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036117.089455292] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036119.189659166] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036121.025993219] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036121.026102888] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797036123.226315413] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036125.059626696] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036125.059696258] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036127.259898456] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036129.116850707] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036129.116919595] [behavior_server]: Turning 0.71 for spin behavior.
+[behavior_server-4] [INFO] [1797036131.217178704] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036142.680963924] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036142.681154547] [behavior_server]: Turning 2.95 for spin behavior.
+[behavior_server-4] [INFO] [1797036149.381430992] [behavior_server]: spin completed successfully
+[bt_navigator-7] [INFO] [1797036164.100221154] [bt_navigator]: Begin navigating from current location (0.68, -0.70) to (0.71, -0.70)
+[controller_server-2] [INFO] [1797036164.120752618] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797036164.120953036] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1797036164.160507294] [bt_navigator]: Goal succeeded
+[behavior_server-4] [INFO] [1797036175.455952471] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036175.456030411] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-4] [INFO] [1797036179.256186657] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036187.801097648] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036187.801215787] [behavior_server]: Turning 0.19 for spin behavior.
+[behavior_server-4] [INFO] [1797036188.801448726] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036194.552291432] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036194.552365633] [behavior_server]: Turning 0.35 for spin behavior.
+[behavior_server-4] [INFO] [1797036196.052709947] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036197.758120796] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036197.758197121] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797036199.958379115] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036201.820957544] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036201.821034793] [behavior_server]: Turning 0.70 for spin behavior.
+[behavior_server-4] [INFO] [1797036203.921291157] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036205.769040408] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036205.769125855] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036207.969338180] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036209.789135439] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036209.789279433] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036211.989632281] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036213.788329405] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036213.788402511] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036215.888706294] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036217.795820446] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036217.795890222] [behavior_server]: Turning 0.72 for spin behavior.
+[behavior_server-4] [INFO] [1797036219.996103145] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036221.724709949] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036221.724787092] [behavior_server]: Turning 0.73 for spin behavior.
+[behavior_server-4] [INFO] [1797036223.925015463] [behavior_server]: spin completed successfully
+[behavior_server-4] [INFO] [1797036232.985735746] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1797036232.985855861] [behavior_server]: Turning 3.09 for spin behavior.
+[behavior_server-4] [INFO] [1797036234.385994220] [behavior_server]: Canceling spin
+[behavior_server-4] [INFO] [1797036234.386092460] [behavior_server]: [spin] [ActionServer] Client requested to cancel the goal. Cancelling.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [lifecycle_manager-9]: sending signal 'SIGINT' to process[lifecycle_manager-9]
+[INFO] [waypoint_follower-8]: sending signal 'SIGINT' to process[waypoint_follower-8]
+[INFO] [bt_navigator-7]: sending signal 'SIGINT' to process[bt_navigator-7]
+[INFO] [collision_monitor-6]: sending signal 'SIGINT' to process[collision_monitor-6]
+[INFO] [velocity_smoother-5]: sending signal 'SIGINT' to process[velocity_smoother-5]
+[INFO] [behavior_server-4]: sending signal 'SIGINT' to process[behavior_server-4]
+[INFO] [planner_server-3]: sending signal 'SIGINT' to process[planner_server-3]
+[INFO] [controller_server-2]: sending signal 'SIGINT' to process[controller_server-2]
+[ERROR] [velocity_smoother-5]: process has died [pid 321, exit code -2, cmd '/opt/ros/humble/lib/nav2_velocity_smoother/velocity_smoother --ros-args -r __node:=velocity_smoother --params-file /tmp/launch_params_6rz2tziu --params-file /tmp/launch_params_1jhki281 -r cmd_vel:=cmd_vel_nav'].
+[ERROR] [behavior_server-4]: process has died [pid 319, exit code -2, cmd '/opt/ros/humble/lib/nav2_behaviors/behavior_server --ros-args -r __node:=behavior_server --params-file /tmp/launch_params_6rz2tziu --params-file /tmp/launch_params_e60cxtgz -r cmd_vel:=cmd_vel_nav'].
+[ERROR] [collision_monitor-6]: process has died [pid 323, exit code -2, cmd '/opt/ros/humble/lib/nav2_collision_monitor/collision_monitor --ros-args -r __node:=collision_monitor --params-file /tmp/launch_params_6rz2tziu --params-file /tmp/launch_params_lfzrmgmg'].
+[INFO] [planner_service.py-1]: sending signal 'SIGINT' to process[planner_service.py-1]
+[ERROR] [planner_server-3]: process has died [pid 317, exit code -2, cmd '/opt/ros/humble/lib/nav2_planner/planner_server --ros-args -r __node:=planner_server --params-file /tmp/launch_params_6rz2tziu --params-file /tmp/launch_params_78mfey6i'].
+[controller_server-2] [INFO] [1797036248.881802564] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-2] [INFO] [1797036248.881854824] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-2] [INFO] [1797036248.881919586] [controller_server]: Deactivating
+[controller_server-2] [INFO] [1797036248.881931429] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1797036248.881946704] [local_costmap.local_costmap]: Deactivating
+[ERROR] [controller_server-2]: process has died [pid 315, exit code -2, cmd '/opt/ros/humble/lib/nav2_controller/controller_server --ros-args -r __node:=controller_server --params-file /tmp/launch_params_6rz2tziu --params-file /tmp/launch_params_8r2di10u -r cmd_vel:=cmd_vel_nav'].
+[behavior_server-4] [INFO] [1797036248.883111534] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-4] [INFO] [1797036248.884372417] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-4] [INFO] [1797036248.888287162] [behavior_server]: Deactivating
+[behavior_server-4] [INFO] [1797036248.888325603] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[waypoint_follower-8] [INFO] [1797036248.881786487] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-8] [INFO] [1797036248.884701429] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-8] [INFO] [1797036248.884802717] [waypoint_follower]: Deactivating
+[waypoint_follower-8] [INFO] [1797036248.884823739] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-9] [INFO] [1797036248.882015465] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-9] [INFO] [1797036248.883689989] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-9] [INFO] [1797036248.885058214] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[collision_monitor-6] [INFO] [1797036248.883885398] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-6] [INFO] [1797036248.887742963] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[collision_monitor-6] [INFO] [1797036248.887970850] [collision_monitor]: Deactivating
+[collision_monitor-6] [INFO] [1797036248.888001896] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-5] [INFO] [1797036248.883380693] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-5] [INFO] [1797036248.884786190] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-5] [INFO] [1797036248.887169102] [velocity_smoother]: Deactivating
+[velocity_smoother-5] [INFO] [1797036248.887207362] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[bt_navigator-7] [INFO] [1797036248.884364340] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-7] [INFO] [1797036248.886172111] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-7] [INFO] [1797036248.886436056] [bt_navigator]: Deactivating
+[bt_navigator-7] [INFO] [1797036248.886477431] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[planner_server-3] [INFO] [1797036248.884648648] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-3] [INFO] [1797036248.887087192] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-3] [INFO] [1797036248.889923572] [planner_server]: Deactivating
+[planner_server-3] [INFO] [1797036248.889950398] [global_costmap.global_costmap]: Deactivating
+[velocity_smoother-5] [INFO] [1797036248.897489617] [velocity_smoother]: Cleaning up
+[velocity_smoother-5] [INFO] [1797036248.897522080] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[bt_navigator-7] [INFO] [1797036248.898197981] [bt_navigator]: Cleaning up
+[behavior_server-4] [INFO] [1797036248.898566841] [behavior_server]: Cleaning up
+[collision_monitor-6] [INFO] [1797036248.899455563] [collision_monitor]: Cleaning up
+[collision_monitor-6] [INFO] [1797036248.899479674] [collision_monitor]: [Stop]: Destroying Polygon
+[collision_monitor-6] [INFO] [1797036248.901198853] [collision_monitor]: [scan]: Destroying Scan
+[planner_service.py-1] Traceback (most recent call last):
+[planner_service.py-1]   File "/lab/ros2_ws/install/planner/lib/planner/planner_service.py", line 87, in main
+[behavior_server-4] [INFO] [1797036248.913471247] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[behavior_server-4] [INFO] [1797036248.919282652] [behavior_server]: Destroying
+[velocity_smoother-5] [INFO] [1797036248.929141513] [velocity_smoother]: Destroying
+[controller_server-2] [INFO] [1797036248.932724248] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-2] [INFO] [1797036248.945764560] [controller_server]: Cleaning up
+[controller_server-2] [INFO] [1797036248.945790868] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-2] [INFO] [1797036248.946309176] [local_costmap.local_costmap]: Cleaning up
+[controller_server-2] [INFO] [1797036248.958438065] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-2] [INFO] [1797036248.965377304] [local_costmap.local_costmap]: Destroying
+[controller_server-2] [INFO] [1797036248.976160046] [controller_server]: Destroying
+[planner_server-3] [INFO] [1797036248.939451264] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-3] [INFO] [1797036248.949878209] [planner_server]: Cleaning up
+[planner_server-3] [INFO] [1797036248.955040263] [global_costmap.global_costmap]: Cleaning up
+[waypoint_follower-8] [INFO] [1797036248.955036447] [waypoint_follower]: Cleaning up
+[waypoint_follower-8] [INFO] [1797036248.962296857] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[waypoint_follower-8] [INFO] [1797036248.964317582] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-8] [INFO] [1797036248.979589928] [waypoint_follower]: Destroying
+[collision_monitor-6] [INFO] [1797036248.971387368] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[collision_monitor-6] [INFO] [1797036248.973781345] [collision_monitor]: Destroying
+[planner_server-3] [INFO] [1797036248.984011707] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-3] [INFO] [1797036248.986961957] [global_costmap.global_costmap]: Destroying
+[bt_navigator-7] [INFO] [1797036248.989649685] [bt_navigator]: Completed Cleaning up
+[bt_navigator-7] [INFO] [1797036248.989685980] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[bt_navigator-7] [INFO] [1797036248.989965461] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-3] [INFO] [1797036249.000650991] [planner_server]: Destroying
+[bt_navigator-7] [INFO] [1797036249.001004767] [bt_navigator]: Destroying
+[lifecycle_manager-9] [INFO] [1797036249.003000362] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-9] [INFO] [1797036249.003120819] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[planner_service.py-1]     rclpy.spin(node)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[planner_service.py-1]     executor.spin_once()
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[planner_service.py-1]     self._spin_once_impl(timeout_sec)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[planner_service.py-1]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[planner_service.py-1]     return next(self._cb_iter)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+[planner_service.py-1]     wait_set.wait(timeout_nsec)
+[planner_service.py-1] KeyboardInterrupt
+[planner_service.py-1] 
+[planner_service.py-1] During handling of the above exception, another exception occurred:
+[planner_service.py-1] 
+[planner_service.py-1] Traceback (most recent call last):
+[planner_service.py-1]   File "/lab/ros2_ws/install/planner/lib/planner/planner_service.py", line 94, in <module>
+[planner_service.py-1]   File "/lab/ros2_ws/install/planner/lib/planner/planner_service.py", line 90, in main
+[planner_service.py-1]     rclpy.shutdown()
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[planner_service.py-1]     _shutdown(context=context)
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[planner_service.py-1]     return context.shutdown()
+[planner_service.py-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[planner_service.py-1]     self.__context.shutdown()
+[planner_service.py-1] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[INFO] [waypoint_follower-8]: process has finished cleanly [pid 327]
+[INFO] [lifecycle_manager-9]: process has finished cleanly [pid 329]
+[INFO] [bt_navigator-7]: process has finished cleanly [pid 325]
+[ERROR] [planner_service.py-1]: process has died [pid 313, exit code 1, cmd '/lab/ros2_ws/install/planner/lib/planner/planner_service.py --ros-args --params-file /tmp/launch_params_5smp6vwr'].

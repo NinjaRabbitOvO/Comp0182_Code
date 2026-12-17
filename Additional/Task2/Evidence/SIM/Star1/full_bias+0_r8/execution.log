@@ -1,0 +1,46 @@
+release 1 A
+release 2 B
+release 3 A
+release 4 B
+release 5 A
+release 6 B
+release 7 A
+release 8 B
+release 9 A
+release 10 B
+release 11 A
+release 12 B
+release 13 A
+release 14 B
+release 15 A
+release 16 B
+release 17 A
+release 18 B
+release 19 A
+release 20 B
+release 21 A
+release 22 B
+release 23 A
+release 24 B
+release 25 A
+release 26 B
+release 27 B
+release 28 A
+release 29 A
+release 30 B
+release 31 A
+release 32 B
+release 33 A
+release 34 B
+Traceback (most recent call last):
+  File "/out/policy/sim_executor.py", line 165, in <module>
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 119, in run_plan
+    self.aligner.align()
+  File "/out/policy/align_entry.py", line 164, in align
+    self.motion(heading)
+  File "/out/policy/align_entry.py", line 151, in motion
+    node.tick(enable=True)
+  File "/tmp/test/stack/run_once.py", line 118, in tick
+    if np.linalg.norm(np.array([x,y])-a-u*line)>.046: raise RuntimeError(n+" beyond route tolerance")
+RuntimeError: tb_lab8_a beyond route tolerance

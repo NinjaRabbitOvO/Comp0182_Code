@@ -1,0 +1,23 @@
+test_malformed_inputs_raise_value_error (tests.test_space_time.PlannerInputTests) ... ok
+test_reject_malformed_constraint (tests.test_space_time.PlannerInputTests) ... ok
+test_an_open_corridor (tests.test_space_time.SpaceTimeTests) ... ok
+test_blocked_and_unknown_cells (tests.test_space_time.SpaceTimeTests) ... ok
+test_cost_tie_break (tests.test_space_time.SpaceTimeTests) ... ok
+test_directed_edge_and_reverse (tests.test_space_time.SpaceTimeTests) ... ok
+test_forbidden_start_at_zero (tests.test_space_time.SpaceTimeTests) ... ok
+test_future_constraint_can_make_single_cell_infeasible (tests.test_space_time.SpaceTimeTests) ... ok
+test_goal_occupied_in_future (tests.test_space_time.SpaceTimeTests) ... ok
+test_goal_wait_edge_in_future (tests.test_space_time.SpaceTimeTests) ... ok
+test_lab7_costmap_detour (tests.test_space_time.SpaceTimeTests)
+Find a 20-step detour around the inflated Lab 7 arena wall. ... ok
+test_native_diagonals_avoid_costly_centre_in_two_steps (tests.test_space_time.SpaceTimeTests) ... ok
+test_no_route (tests.test_space_time.SpaceTimeTests) ... ok
+test_start_at_goal (tests.test_space_time.SpaceTimeTests) ... ok
+test_start_at_goal_with_future_constraint (tests.test_space_time.SpaceTimeTests) ... ok
+test_wait_for_vertex_constraint (tests.test_space_time.SpaceTimeTests) ... ok
+test_wait_has_entered_cell_cost (tests.test_space_time.SpaceTimeTests) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.004s
+
+OK

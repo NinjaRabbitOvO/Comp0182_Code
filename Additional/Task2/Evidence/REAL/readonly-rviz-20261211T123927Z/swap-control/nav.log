@@ -1,0 +1,245 @@
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-11-13-14-27-019923-MSI-420
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_server-1]: process started with pid [429]
+[INFO] [velocity_smoother-2]: process started with pid [431]
+[INFO] [collision_monitor-3]: process started with pid [433]
+[INFO] [lifecycle_manager-4]: process started with pid [435]
+[INFO] [controller_server-5]: process started with pid [437]
+[INFO] [velocity_smoother-6]: process started with pid [439]
+[INFO] [collision_monitor-7]: process started with pid [441]
+[INFO] [lifecycle_manager-8]: process started with pid [443]
+[lifecycle_manager-4] [INFO] [1796994867.205806678] [tb_111.swap_lifecycle]: Creating
+[velocity_smoother-6] [INFO] [1796994867.208414026] [tb_116.velocity_smoother]: 
+[velocity_smoother-6] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-6] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1796994867.209463103] [tb_116.swap_lifecycle]: Creating
+[lifecycle_manager-4] [INFO] [1796994867.211499117] [tb_111.swap_lifecycle]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-8] [INFO] [1796994867.213053770] [tb_116.swap_lifecycle]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[velocity_smoother-2] [INFO] [1796994867.215665016] [tb_111.velocity_smoother]: 
+[velocity_smoother-2] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-2] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1796994867.227875125] [tb_111.controller_server]: 
+[controller_server-1] 	controller_server lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-7] [INFO] [1796994867.229940925] [tb_116.collision_monitor]: 
+[collision_monitor-7] 	collision_monitor lifecycle node launched. 
+[collision_monitor-7] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-3] [INFO] [1796994867.231016348] [tb_111.collision_monitor]: 
+[collision_monitor-3] 	collision_monitor lifecycle node launched. 
+[collision_monitor-3] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-5] [INFO] [1796994867.240298202] [tb_116.controller_server]: 
+[controller_server-5] 	controller_server lifecycle node launched. 
+[controller_server-5] 	Waiting on external lifecycle transitions to activate
+[controller_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-5] [INFO] [1796994867.247554890] [tb_116.controller_server]: Creating controller server
+[controller_server-1] [INFO] [1796994867.248244975] [tb_111.controller_server]: Creating controller server
+[controller_server-5] [INFO] [1796994867.265298777] [tb_116.local_costmap.local_costmap]: 
+[controller_server-5] 	local_costmap lifecycle node launched. 
+[controller_server-5] 	Waiting on external lifecycle transitions to activate
+[controller_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-5] [INFO] [1796994867.267307705] [tb_116.local_costmap.local_costmap]: Creating Costmap
+[controller_server-1] [INFO] [1796994867.267489808] [tb_111.local_costmap.local_costmap]: 
+[controller_server-1] 	local_costmap lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1796994867.267814114] [tb_111.local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1796994867.283879604] [tb_116.swap_lifecycle]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1796994867.283977971] [tb_116.swap_lifecycle]: [34m[1mConfiguring controller_server[0m[0m
+[lifecycle_manager-4] [INFO] [1796994867.290494573] [tb_111.swap_lifecycle]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-4] [INFO] [1796994867.290612020] [tb_111.swap_lifecycle]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-1] [INFO] [1796994867.291037185] [tb_111.controller_server]: Configuring controller interface
+[controller_server-1] [INFO] [1796994867.292151080] [tb_111.controller_server]: getting goal checker plugins..
+[controller_server-1] [INFO] [1796994867.292627554] [tb_111.controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-1] [INFO] [1796994867.292671295] [tb_111.local_costmap.local_costmap]: Configuring
+[controller_server-1] [INFO] [1796994867.300646745] [tb_111.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-1] [INFO] [1796994867.307369797] [tb_111.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-1] [INFO] [1796994867.312691767] [tb_111.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-1] [INFO] [1796994867.312734368] [tb_111.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-1] [INFO] [1796994867.314036710] [tb_111.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-1] [INFO] [1796994867.327092247] [tb_111.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-1] [INFO] [1796994867.328671314] [tb_111.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-1] [INFO] [1796994867.329268653] [tb_111.controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-1] [INFO] [1796994867.331234021] [tb_111.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1796994867.339064590] [tb_111.controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-4] [INFO] [1796994867.350729590] [tb_111.swap_lifecycle]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-2] [INFO] [1796994867.350964652] [tb_111.velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-4] [INFO] [1796994867.355230522] [tb_111.swap_lifecycle]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-3] [INFO] [1796994867.355460543] [tb_111.collision_monitor]: Configuring
+[collision_monitor-3] [INFO] [1796994867.363791315] [collision_monitor]: [Stop]: Creating Polygon
+[collision_monitor-3] [INFO] [1796994867.366682740] [collision_monitor]: [scan]: Creating Scan
+[lifecycle_manager-4] [INFO] [1796994867.370371870] [tb_111.swap_lifecycle]: [34m[1mActivating controller_server[0m[0m
+[controller_server-1] [INFO] [1796994867.370577587] [tb_111.controller_server]: Activating
+[controller_server-1] [INFO] [1796994867.370610670] [tb_111.local_costmap.local_costmap]: Activating
+[controller_server-1] [INFO] [1796994867.370618986] [tb_111.local_costmap.local_costmap]: Checking transform
+[controller_server-1] [INFO] [1796994867.370787855] [tb_111.local_costmap.local_costmap]: start
+[controller_server-5] [INFO] [1796994867.384348188] [tb_116.controller_server]: Configuring controller interface
+[controller_server-5] [INFO] [1796994867.384604353] [tb_116.controller_server]: getting goal checker plugins..
+[controller_server-5] [INFO] [1796994867.384917974] [tb_116.controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-5] [INFO] [1796994867.384950941] [tb_116.local_costmap.local_costmap]: Configuring
+[controller_server-5] [INFO] [1796994867.391721115] [tb_116.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-5] [INFO] [1796994867.394331794] [tb_116.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-5] [INFO] [1796994867.398968308] [tb_116.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-5] [INFO] [1796994867.399004059] [tb_116.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-5] [INFO] [1796994867.400295966] [tb_116.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-5] [INFO] [1796994867.413186091] [tb_116.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-5] [INFO] [1796994867.414055277] [tb_116.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-5] [INFO] [1796994867.414639948] [tb_116.controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-5] [INFO] [1796994867.414999123] [tb_116.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-5] [INFO] [1796994867.421946533] [tb_116.controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-8] [INFO] [1796994867.432460667] [tb_116.swap_lifecycle]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-6] [INFO] [1796994867.432693900] [tb_116.velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-8] [INFO] [1796994867.437357168] [tb_116.swap_lifecycle]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-7] [INFO] [1796994867.437621026] [tb_116.collision_monitor]: Configuring
+[collision_monitor-7] [INFO] [1796994867.444214732] [collision_monitor]: [Stop]: Creating Polygon
+[collision_monitor-7] [INFO] [1796994867.446755861] [collision_monitor]: [scan]: Creating Scan
+[lifecycle_manager-8] [INFO] [1796994867.450298872] [tb_116.swap_lifecycle]: [34m[1mActivating controller_server[0m[0m
+[controller_server-5] [INFO] [1796994867.450489377] [tb_116.controller_server]: Activating
+[controller_server-5] [INFO] [1796994867.450521298] [tb_116.local_costmap.local_costmap]: Activating
+[controller_server-5] [INFO] [1796994867.450528656] [tb_116.local_costmap.local_costmap]: Checking transform
+[controller_server-5] [INFO] [1796994867.450614127] [tb_116.local_costmap.local_costmap]: start
+[controller_server-1] [INFO] [1796994867.472154459] [tb_111.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1796994867.472209250] [tb_111.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[controller_server-5] [INFO] [1796994867.551642204] [tb_116.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-5] [INFO] [1796994867.551693691] [tb_116.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-4] [INFO] [1796994867.578341257] [tb_111.swap_lifecycle]: Server controller_server connected with bond.
+[lifecycle_manager-4] [INFO] [1796994867.578392029] [tb_111.swap_lifecycle]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-2] [INFO] [1796994867.578640828] [tb_111.velocity_smoother]: Activating
+[velocity_smoother-2] [INFO] [1796994867.578681090] [tb_111.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796994867.656597218] [tb_116.swap_lifecycle]: Server controller_server connected with bond.
+[lifecycle_manager-8] [INFO] [1796994867.656642422] [tb_116.swap_lifecycle]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-6] [INFO] [1796994867.656869956] [tb_116.velocity_smoother]: Activating
+[velocity_smoother-6] [INFO] [1796994867.656906888] [tb_116.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[controller_server-1] [INFO] [1796994867.672386304] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994867.542 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[lifecycle_manager-4] [INFO] [1796994867.683182199] [tb_111.swap_lifecycle]: Server velocity_smoother connected with bond.
+[lifecycle_manager-4] [INFO] [1796994867.683234804] [tb_111.swap_lifecycle]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-3] [INFO] [1796994867.683479755] [tb_111.collision_monitor]: Activating
+[collision_monitor-3] [INFO] [1796994867.683508696] [tb_111.collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796994867.761977710] [tb_116.swap_lifecycle]: Server velocity_smoother connected with bond.
+[lifecycle_manager-8] [INFO] [1796994867.762060296] [tb_116.swap_lifecycle]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-7] [INFO] [1796994867.762603294] [tb_116.collision_monitor]: Activating
+[collision_monitor-7] [INFO] [1796994867.762650308] [tb_116.collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-4] [INFO] [1796994867.788424742] [tb_111.swap_lifecycle]: Server collision_monitor connected with bond.
+[lifecycle_manager-4] [INFO] [1796994867.788482449] [tb_111.swap_lifecycle]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-4] [INFO] [1796994867.788489347] [tb_111.swap_lifecycle]: [34m[1mCreating bond timer...[0m[0m
+[lifecycle_manager-8] [INFO] [1796994867.867872528] [tb_116.swap_lifecycle]: Server collision_monitor connected with bond.
+[lifecycle_manager-8] [INFO] [1796994867.867933914] [tb_116.swap_lifecycle]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1796994867.867940884] [tb_116.swap_lifecycle]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-1] [INFO] [1796994870.224896311] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994870.092 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994872.770456921] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994872.642 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994875.329831741] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994875.202 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994877.885782879] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994877.752 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994880.431643737] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994880.302 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994882.989212220] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994882.862 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994885.540720025] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994885.412 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994888.092128057] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994887.962 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994890.640226639] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994890.512 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994893.199303765] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994893.072 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-1] [INFO] [1796994895.769005706] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796994895.642 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-5] [INFO] [1796995189.808268895] [tb_116.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796995192.358650158] [tb_116.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796995193.024474392] [tb_111.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796995196.424875706] [tb_111.controller_server]: Reached the goal!
+[controller_server-5] [INFO] [1796995197.097010407] [tb_116.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796995201.597467663] [tb_116.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796995202.297212380] [tb_111.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796995206.847560219] [tb_111.controller_server]: Reached the goal!
+[controller_server-5] [INFO] [1796995207.555798242] [tb_116.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796995212.656258256] [tb_116.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796995213.250115146] [tb_111.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796995218.050563363] [tb_111.controller_server]: Reached the goal!
+[controller_server-5] [INFO] [1796995218.717556993] [tb_116.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1796995223.568013782] [tb_116.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796995224.016904302] [tb_111.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796995226.267329773] [tb_111.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1796995228.567341552] [tb_111.controller_server]: Reached the goal!
+[controller_server-5] [INFO] [1796995229.296426408] [tb_116.controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [ERROR] [1796995239.296670656] [tb_116.controller_server]: Failed to make progress
+[controller_server-5] [WARN] [1796995239.296838472] [tb_116.controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796995272.285296184] [tb_111.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_111/base_scan' at time 1796995272.152 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-5] [INFO] [1796995272.351770715] [tb_116.local_costmap.local_costmap]: Message Filter dropping message: frame 'tb_116/base_scan' at time 1796995272.213 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [lifecycle_manager-8]: sending signal 'SIGINT' to process[lifecycle_manager-8]
+[INFO] [collision_monitor-7]: sending signal 'SIGINT' to process[collision_monitor-7]
+[INFO] [velocity_smoother-6]: sending signal 'SIGINT' to process[velocity_smoother-6]
+[INFO] [controller_server-5]: sending signal 'SIGINT' to process[controller_server-5]
+[INFO] [lifecycle_manager-4]: sending signal 'SIGINT' to process[lifecycle_manager-4]
+[INFO] [collision_monitor-3]: sending signal 'SIGINT' to process[collision_monitor-3]
+[INFO] [velocity_smoother-2]: sending signal 'SIGINT' to process[velocity_smoother-2]
+[INFO] [controller_server-1]: sending signal 'SIGINT' to process[controller_server-1]
+[lifecycle_manager-8] [INFO] [1796995403.759717516] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-8] [INFO] [1796995403.759797644] [tb_116.swap_lifecycle]: Running Nav2 LifecycleManager rcl preshutdown (swap_lifecycle)
+[lifecycle_manager-8] [INFO] [1796995403.759836003] [tb_116.swap_lifecycle]: [34m[1mTerminating bond timer...[0m[0m
+[collision_monitor-7] [INFO] [1796995403.762314338] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-7] [INFO] [1796995403.762417158] [tb_116.collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[collision_monitor-7] [INFO] [1796995403.762526131] [tb_116.collision_monitor]: Deactivating
+[collision_monitor-7] [INFO] [1796995403.762569708] [tb_116.collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-6] [INFO] [1796995403.763911043] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-6] [INFO] [1796995403.763979702] [tb_116.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-6] [INFO] [1796995403.764038254] [tb_116.velocity_smoother]: Deactivating
+[velocity_smoother-6] [INFO] [1796995403.764053452] [tb_116.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[controller_server-5] [INFO] [1796995403.765538387] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-5] [INFO] [1796995403.765570438] [tb_116.controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-5] [INFO] [1796995403.765646139] [tb_116.controller_server]: Deactivating
+[controller_server-5] [INFO] [1796995403.765657975] [tb_116.controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-5] [INFO] [1796995403.765672758] [tb_116.local_costmap.local_costmap]: Deactivating
+[lifecycle_manager-4] [INFO] [1796995403.767519985] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-4] [INFO] [1796995403.767587284] [tb_111.swap_lifecycle]: Running Nav2 LifecycleManager rcl preshutdown (swap_lifecycle)
+[lifecycle_manager-4] [INFO] [1796995403.767620436] [tb_111.swap_lifecycle]: [34m[1mTerminating bond timer...[0m[0m
+[collision_monitor-3] [INFO] [1796995403.768972081] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-3] [INFO] [1796995403.769110556] [tb_111.collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[collision_monitor-3] [INFO] [1796995403.769166521] [tb_111.collision_monitor]: Deactivating
+[collision_monitor-3] [INFO] [1796995403.769177521] [tb_111.collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-2] [INFO] [1796995403.772548294] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-2] [INFO] [1796995403.772813851] [tb_111.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-2] [INFO] [1796995403.772966730] [tb_111.velocity_smoother]: Deactivating
+[velocity_smoother-2] [INFO] [1796995403.773022014] [tb_111.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[collision_monitor-7] [INFO] [1796995403.772985484] [tb_116.collision_monitor]: Cleaning up
+[collision_monitor-7] [INFO] [1796995403.773024886] [collision_monitor]: [Stop]: Destroying Polygon
+[collision_monitor-7] [INFO] [1796995403.773045638] [collision_monitor]: [scan]: Destroying Scan
+[velocity_smoother-6] [INFO] [1796995403.774405001] [tb_116.velocity_smoother]: Cleaning up
+[velocity_smoother-6] [INFO] [1796995403.774437648] [tb_116.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[controller_server-1] [INFO] [1796995403.777271440] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-1] [INFO] [1796995403.777595407] [tb_111.controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-1] [INFO] [1796995403.778030736] [tb_111.controller_server]: Deactivating
+[controller_server-1] [INFO] [1796995403.778054517] [tb_111.controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1796995403.778069251] [tb_111.local_costmap.local_costmap]: Deactivating
+[collision_monitor-3] [INFO] [1796995403.779461833] [tb_111.collision_monitor]: Cleaning up
+[collision_monitor-7] [INFO] [1796995403.780997319] [tb_116.collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-6] [INFO] [1796995403.781337230] [tb_116.velocity_smoother]: Destroying
+[velocity_smoother-2] [INFO] [1796995403.783291964] [tb_111.velocity_smoother]: Cleaning up
+[velocity_smoother-2] [INFO] [1796995403.783323019] [tb_111.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[collision_monitor-7] [INFO] [1796995403.786609818] [tb_116.collision_monitor]: Destroying
+[velocity_smoother-2] [INFO] [1796995403.788554957] [tb_111.velocity_smoother]: Destroying
+[collision_monitor-3] [INFO] [1796995403.789124652] [collision_monitor]: [Stop]: Destroying Polygon
+[collision_monitor-3] [INFO] [1796995403.789159819] [collision_monitor]: [scan]: Destroying Scan
+[collision_monitor-3] [INFO] [1796995403.795857553] [tb_111.collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[collision_monitor-3] [INFO] [1796995403.798722479] [tb_111.collision_monitor]: Destroying
+[lifecycle_manager-8] [INFO] [1796995403.802828755] [tb_116.swap_lifecycle]: Destroying swap_lifecycle
+[lifecycle_manager-4] [INFO] [1796995403.811617021] [tb_111.swap_lifecycle]: Destroying swap_lifecycle
+[controller_server-5] [INFO] [1796995403.850896642] [tb_116.controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-5] [INFO] [1796995403.861128250] [tb_116.controller_server]: Cleaning up
+[controller_server-5] [INFO] [1796995403.861177851] [tb_116.controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-5] [INFO] [1796995403.861215475] [tb_116.local_costmap.local_costmap]: Cleaning up
+[controller_server-1] [INFO] [1796995403.871058242] [tb_111.controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-1] [INFO] [1796995403.881260172] [tb_111.controller_server]: Cleaning up
+[controller_server-1] [INFO] [1796995403.881301658] [tb_111.controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1796995403.881330392] [tb_111.local_costmap.local_costmap]: Cleaning up
+[controller_server-5] [INFO] [1796995403.881571970] [tb_116.controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-5] [INFO] [1796995403.884537535] [tb_116.local_costmap.local_costmap]: Destroying
+[controller_server-5] [INFO] [1796995403.896394060] [tb_116.controller_server]: Destroying
+[controller_server-1] [INFO] [1796995403.901967881] [tb_111.controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-1] [INFO] [1796995403.903918690] [tb_111.local_costmap.local_costmap]: Destroying
+[INFO] [velocity_smoother-6]: process has finished cleanly [pid 439]
+[INFO] [collision_monitor-7]: process has finished cleanly [pid 441]
+[controller_server-1] [INFO] [1796995403.917083367] [tb_111.controller_server]: Destroying
+[INFO] [velocity_smoother-2]: process has finished cleanly [pid 431]
+[INFO] [collision_monitor-3]: process has finished cleanly [pid 433]
+[INFO] [lifecycle_manager-8]: process has finished cleanly [pid 443]
+[INFO] [lifecycle_manager-4]: process has finished cleanly [pid 435]
+[INFO] [controller_server-5]: process has finished cleanly [pid 437]
+[INFO] [controller_server-1]: process has finished cleanly [pid 429]

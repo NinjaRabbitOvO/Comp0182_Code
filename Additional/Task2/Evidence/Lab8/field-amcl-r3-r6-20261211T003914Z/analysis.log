@@ -1,0 +1,116 @@
+{
+  "localization": "AMCL only",
+  "tf_authority_ok": true,
+  "map_to_odom_publishers": {
+    "A": {
+      "/tb_lab8_a/amcl": 1271
+    },
+    "B": {
+      "/tb_lab8_b/amcl": 1271
+    }
+  },
+  "resumed": false,
+  "replans_after_start": 0,
+  "executor_exit": 1,
+  "planned_releases": 38,
+  "confirmed_releases": 13,
+  "last_release": {
+    "index": 14,
+    "phase": "CBS 7",
+    "move": "B",
+    "hold": "A",
+    "start": [
+      1.4650000000000003,
+      1.23
+    ],
+    "end": [
+      1.6,
+      1.23
+    ],
+    "parked": [
+      1.7350000000000003,
+      1.77
+    ],
+    "gap_m": 0.5566192594583843,
+    "wall_m": 0.2571478174124759
+  },
+  "exchange_completed_by_executor": false,
+  "both_true_ends_within_tolerance": false,
+  "stop_reason": "RuntimeError: A moved while holding: speed=0.000000 m/s (limit 0.015), turn=0.054341 rad/s (limit 0.05), error=0.016652 m (limit 0.030), sim_ns=274200000000, odom_ns=274227000000",
+  "hold_violation": {
+    "held": "A",
+    "moving": "B",
+    "speed_mps": 4.909963803171444e-08,
+    "turn_radps": 0.05434132372487357,
+    "waypoint_error_m": 0.016652274322483628,
+    "odom_ns": 274227000000,
+    "separation_estimate_m": 0.6182101629844708
+  },
+  "limits": {
+    "stopped_goal_m": 0.03,
+    "nav2_goal_m": 0.02,
+    "centre_guard_m": 0.44426406871192853,
+    "footprint_radius_m": 0.21213203435596426,
+    "cbs_tracking_margin_m": 0.06
+  },
+  "planned_min_centre_m": 0.54,
+  "truth_min_centre_m": 0.5948060297667175,
+  "truth_min_at_sim_s": 274.452,
+  "truth_closest_poses_m": {
+    "A": [
+      1.757872946878257,
+      1.769174250626281
+    ],
+    "B": [
+      1.4739525919094771,
+      1.2465047134603513
+    ]
+  },
+  "truth_synchronized_samples": 6981,
+  "truth_max_paired_sample_gap_s": 0.018000000000029104,
+  "recorded_execution_sim_s": 113.69999999999999,
+  "amcl_min_centre_m": 0.618204199473385,
+  "truth_guard_met": true,
+  "robots": {
+    "A": {
+      "target_m": [
+        0.9250000000009415,
+        0.9499996329000142
+      ],
+      "amcl_end_m": [
+        1.7516315590952867,
+        1.769175678531376
+      ],
+      "gazebo_end_m": [
+        1.7578723990720522,
+        1.7691737678460293
+      ],
+      "amcl_target_error_m": 1.1637736585036553,
+      "gazebo_target_error_m": 1.1682134635840402,
+      "gazebo_error_to_peer_true_start_m": 1.1681568581935906,
+      "end_localization_error_m": 0.006240840269251641,
+      "stop_samples": 60,
+      "max_stopped_speed_mps": 7.130439376564467e-08
+    },
+    "B": {
+      "target_m": [
+        2.2749999999992796,
+        2.1250003669357045
+      ],
+      "amcl_end_m": [
+        1.4458386934055985,
+        1.233029429990619
+      ],
+      "gazebo_end_m": [
+        1.4739493293263293,
+        1.246504603568991
+      ],
+      "amcl_target_error_m": 1.2178343995415937,
+      "gazebo_target_error_m": 1.1888805588615066,
+      "gazebo_error_to_peer_true_start_m": 1.1888212404410643,
+      "end_localization_error_m": 0.031173516882686457,
+      "stop_samples": 60,
+      "max_stopped_speed_mps": 7.05412511672172e-08
+    }
+  }
+}

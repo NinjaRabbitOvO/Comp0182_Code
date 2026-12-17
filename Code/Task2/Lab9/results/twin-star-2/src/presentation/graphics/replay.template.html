@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双星二号 · 共线会车</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f4;color:#18343c;font:15px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1140px;margin:auto;padding:20px 24px}header,.row,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{margin-bottom:16px}h1,h2,p{margin:0}h1{font-size:clamp(23px,3vw,31px)}h2{font-size:19px}
+small,.note{color:#50696f;font-size:13px}
+article{display:grid;grid-template-columns:1.16fr 1fr;gap:18px;align-items:start}
+section,aside,details{background:white;border:1px solid #d4dfdf;border-radius:15px;padding:18px;min-width:0}
+.legend{font-size:14px;margin-bottom:12px}.legend b:before{content:'';display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;margin-right:6px}
+.a{color:#007c95}.b{color:#bf4e19}.joint{color:#7458c6}
+svg{display:block;width:100%}#field{max-height:60vh;margin:0 auto 12px}
+label{display:flex;align-items:center;gap:4px;font-size:13px;cursor:pointer}input{accent-color:#20454b}
+select,button{font:inherit;color:inherit;border:1px solid #bfcfd0;border-radius:8px;background:white;padding:7px 11px;cursor:pointer}
+button:hover,select:hover{background:#f1f5f4}button:disabled{opacity:.38;cursor:default}
+:focus-visible{outline:3px solid #d9a342;outline-offset:3px}
+select{font-size:14px}#play{background:#18343c;color:white;min-width:90px}
+#step{font:600 14px Consolas,monospace}
+.actions{justify-content:start;gap:7px}.actions select{margin-left:auto}#seek{width:100%;margin:13px 0;cursor:pointer}
+.readout{border-top:1px solid #dae3e3;padding-top:11px}
+#distance{font-size:29px;line-height:1.3}#graph{margin:7px 0 12px;cursor:crosshair}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stats strong{display:block;font-size:20px}.stats div{border-left:2px solid #d9e3e3;padding-left:10px}
+#events{display:grid;gap:5px;margin:14px 0}
+#events button{border:none;background:#f3f6f6;display:flex;justify-content:space-between;align-items:center;text-align:left;padding:8px 12px;font-size:14px}
+#events button:hover,#events button.active{background:#e3f1f0;color:#075e60}
+#info{margin:6px 0;min-height:45px;color:#50696f;font-size:14px}
+details{margin:14px 0;padding:12px 18px}summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}td,th{padding:6px 10px;border-bottom:1px solid #e4eaea;text-align:left}tbody button{border:none;padding:1px 5px;color:#075e60;text-decoration:underline}.table{overflow:auto;max-height:310px}
+@media(max-width:830px){main{padding:12px}article{grid-template-columns:1fr;gap:12px}section,aside{padding:12px}#field{max-height:49vh}.legend{font-size:12px;gap:5px}.stats strong{font-size:17px}.actions{gap:4px}.actions button,.actions select{font-size:14px;padding:7px}.row{gap:5px}#stage{font-size:17px}}
+</style>
+<main>
+<header><div><h1>双星二号 · 共线会车</h1><small>Lab 9　/　CBS 离线规划　·　3.20 × 3.00 m 场地</small></div>
+<select id="mode" aria-label="播放模式"><option value="sync">CBS 同步步进</option><option value="serial">逐车串行放行</option></select></header>
+<article>
+<section>
+<div class="row legend"><b class="a">116　R8 → R1</b><b class="b">111　R1 → R8</b><b class="joint">错时共用</b></div>
+<svg id="field" role="img" aria-label="两车沿紫色共用路段相向出发，116 走上方、111 走下方，在中央分流后交换房间" viewBox="0 0 640 600">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#dae4e2" stroke-width="1"/></pattern></defs>
+<rect width="640" height="600" fill="#f7faf9"/><rect width="640" height="600" fill="url(#grid)"/>
+</svg>
+<div class="row"><label><input type="checkbox" id="envelope" checked>规划包络</label><label><input type="checkbox" id="old">叠加双星一号</label><small>每格 10 cm</small></div>
+</section>
+<aside>
+<div class="row"><h2 id="stage">载入计划</h2><span id="step"></span></div>
+<p id="info" aria-live="polite">两端错时共用，中央分道会车。如未显示地图，请用浏览器打开完整 HTML 文件。</p>
+<div class="actions"><button id="play">▶ 播放</button><button id="prev">上一步</button><button id="next">下一步</button>
+<select id="speed" aria-label="播放速度"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+<input id="seek" type="range" min="0" step=".01" value="0" aria-label="播放进度">
+<div class="row readout"><div><small>当前车心间距</small><div><strong id="distance"></strong> m</div></div><div style="text-align:right"><small>双星一号规划最小值</small><h2 id="baseline"></h2></div></div>
+<svg id="graph" viewBox="0 0 430 105" role="img" aria-label="中心距随进度变化，点击曲线跳转"></svg>
+<div class="stats"><div><small>最近车心距</small><strong id="minimum"></strong></div><div><small>共用路长</small><strong class="joint" id="shared"></strong></div><div><small>路线重合率</small><strong id="percent"></strong></div></div>
+<div id="events"></div>
+<p class="note" id="note"></p>
+</aside></article>
+<details><summary>查看共用路段的占用时序</summary><p class="note">每行对应一段共用中心线，点击步号查看该车通过的时刻。</p><div class="table"><table><thead><tr><th>区段</th><th>长度</th><th class="a">116</th><th class="b">111</th></tr></thead><tbody id="edges"></tbody></table></div></details>
+<noscript>请启用 JavaScript 查看路线。116 经上方、111 经下方交换位置。</noscript>
+</main>
+<script type="application/json" id="data">__PLAN_JSON__</script>
+<script>
+const el=id=>document.getElementById(id);
+const plan=JSON.parse(el('data').textContent);
+const field=el('field'), graph=el('graph'), seek=el('seek');
+const names={A:'116',B:'111'}, colors={A:'#007c95',B:'#bf4e19'};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const point=([x,y])=>[200*x,600-200*y];
+const distance=([x,y],[u,v])=>Math.hypot(x-u,y-v);
+const metres=v=>v.toFixed(3)+' m';
+function add(parent,tag,attributes,text=''){
+  const node=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [key,value] of Object.entries(attributes)) node.setAttribute(key,value);
+  node.textContent=text;
+  parent.append(node);
+  return node;
+}
+function line(parent,path,stroke,width,dash='none'){
+  return add(parent,'polyline',{points:path.map(p=>point(p).join(',')).join(' '),stroke,fill:'none',
+    'stroke-width':width,'stroke-linecap':'round','stroke-linejoin':'round','stroke-dasharray':dash});
+}
+for(const [x,y,u,v] of plan.walls){
+  add(field,'rect',{x:200*x,y:600-200*v,width:200*(u-x),height:200*(v-y),fill:'#263e45'});
+}
+for(const [x,y,label] of [[.48,2.51,'R1'],[1.6,2.49,'R2'],[2.49,2.49,'R3'],[.40,1.83,'R4'],[2.77,1.5,'R5'],[.68,.56,'R6'],[1.6,.56,'R7'],[2.72,.56,'R8']]){
+  add(field,'text',{x:200*x,y:606-200*y,'text-anchor':'middle','font-size':20,fill:'#6b8085','font-weight':600},label);
+}
+const oldRoutes=add(field,'g',{visibility:'hidden'});
+for(const path of Object.values(plan.previous)) line(oldRoutes,path,'#829191',4,'4 7');
+const routeLength=plan.routes.A.slice(1).reduce((s,p,i)=>s+distance(p,plan.routes.A[i]),0);
+for(const [key,path] of Object.entries(plan.routes)) line(field,path,colors[key],6);
+for(const edge of plan.shared) line(field,[edge.start,edge.end],'#7458c6',7);
+for(const key of ['A','B']){
+  const path=plan.routes[key];
+  for(const i of [10,16,20,25,29]){
+    const p=point(path[i]),q=point(path[i+1]);
+    const angle=Math.atan2(q[1]-p[1],q[0]-p[0])*180/Math.PI;
+    add(field,'path',{d:'M-7,-7 L2,0 L-7,7',fill:'none',stroke:colors[key],'stroke-width':4,
+      'stroke-linecap':'round','stroke-linejoin':'round',transform:'translate('+p+') rotate('+angle+')'});
+  }
+}
+const connector=add(field,'line',{stroke:'#425965','stroke-width':2,'stroke-dasharray':'5 5'});
+const robots={};
+for(const key of ['A','B']){
+  const g=add(field,'g',{'data-robot':key});
+  const ring=add(g,'circle',{r:plan.radius_m*200,fill:colors[key],'fill-opacity':.12,stroke:colors[key],'stroke-width':2});
+  add(g,'circle',{r:23,fill:colors[key],stroke:'#fff','stroke-width':3});
+  add(g,'text',{'text-anchor':'middle',y:6,'font-size':17,'font-weight':'bold',fill:'white'},names[key]);
+  robots[key]={g,ring};
+}
+const sync=plan.routes.A.map((A,i)=>({A,B:plan.routes.B[i]}));
+const serial=[plan.starts];
+for(const r of plan.releases) serial.push({...serial.at(-1),[r.move]:r.end});
+const chapters=[
+  [0,'原位出发','116 从右下方 R8 出发，111 从左上方 R1 出发。'],
+  [9,'共用通道','两车驶向中央分岔，紫色中心线将在返程时由对方使用。'],
+  [14,'中央分流','116 向上，111 向下，沿不同的支路接近。'],
+  [17,'分道会车','两车分居上下通道，虚线标出当前车心间距。'],
+  [24,'重新汇入','两车已通过对方，准备驶入对方走过的路段。'],
+  [27,'交换通道','两车沿共用中心线向对方的起点行进。'],
+  [32,'进入目标房间','116 向北进入 R1，111 向南进入 R8。'],
+  [41,'交换完成','两台车均已到达对方的计划起点。']
+];
+let route=sync,index=0,frame=0,last=0,marker,dot,near;
+const serialMode=()=>route===serial;
+const logical=i=>i/(serialMode()?2:1);
+const native=t=>t*(serialMode()?2:1);
+function positions(t){
+  const i=Math.floor(t),f=t-i,a=route[i],b=route[i+1]||a;
+  return Object.fromEntries(['A','B'].map(k=>[k,a[k].map((v,j)=>v+f*(b[k][j]-v))]));
+}
+function gap(t){const p=positions(t);return distance(p.A,p.B)}
+function closest(){
+  let best=Infinity,at=0;
+  for(let i=0;i<route.length-1;i++){
+    const delta=p=>p.A.map((v,j)=>v-p.B[j]);
+    const a=delta(route[i]),b=delta(route[i+1]),vx=b[0]-a[0],vy=b[1]-a[1];
+    const f=Math.max(0,Math.min(1,-(vx*a[0]+vy*a[1])/(vx*vx+vy*vy||1)));
+    if(gap(i+f)<best-1e-10){best=gap(i+f);at=i+f}
+  }
+  return at;
+}
+const gx=t=>6+418*t/(route.length-1),gy=v=>99-v*44;
+function chart(){
+  graph.replaceChildren();
+  const points=[];
+  for(let i=0;i<=10*(route.length-1);i++) points.push(gx(i/10)+','+gy(gap(i/10)));
+  add(graph,'polygon',{points:'6,99 '+points.join(' ')+' 424,99',fill:'#e9f4f3'});
+  add(graph,'polyline',{points:points.join(' '),stroke:'#147e79','stroke-width':2.5,fill:'none'});
+  const y=gy(plan.planning_gap_m);
+  add(graph,'line',{x1:6,x2:424,y1:y,y2:y,stroke:'#b95526','stroke-dasharray':'5 4'});
+  add(graph,'text',{x:12,y:95,'font-size':13,fill:'#99411c'},'规划下限 '+metres(plan.planning_gap_m));
+  add(graph,'circle',{cx:gx(near),cy:gy(gap(near)),r:4,fill:'#b95526'});
+  marker=add(graph,'line',{y1:3,y2:99,stroke:'#152e37','stroke-width':1.5});
+  dot=add(graph,'circle',{r:4.5,fill:'#152e37'});
+}
+function draw(t){
+  index=Math.min(route.length-1,Math.max(0,t));
+  const p=positions(index),a=point(p.A),b=point(p.B),phase=logical(index);
+  for(const k of ['A','B']) robots[k].g.setAttribute('transform','translate('+point(p[k])+')');
+  for(const [k,v] of Object.entries({x1:a[0],y1:a[1],x2:b[0],y2:b[1]})) connector.setAttribute(k,v);
+  const chapter=chapters.filter(c=>c[0]<=phase).at(-1);
+  const closestNow=Math.abs(gap(index)-gap(near))<.00001;
+  el('stage').textContent=closestNow?'最近会车点':chapter[1];
+  let info=closestNow?'两车规划包络之间剩余 '+Math.round((gap(index)-2*plan.radius_m)*1000)+' mm。':chapter[2];
+  if(serialMode()&&index>0&&index<route.length-1){
+    const r=plan.releases[Math.ceil(index)-1];
+    info='第 '+r.index+' 次放行 · '+names[r.move]+' 行进，'+names[r.hold]+' 等待。'+info;
+  }
+  if(el('info').textContent!==info) el('info').textContent=info;
+  el('step').textContent=(serialMode()?'串行 ':'CBS ')+Math.ceil(index)+' / '+(route.length-1);
+  el('distance').textContent=gap(index).toFixed(3);
+  marker.setAttribute('x1',gx(index));marker.setAttribute('x2',gx(index));
+  dot.setAttribute('cx',gx(index));dot.setAttribute('cy',gy(gap(index)));
+  seek.value=index;
+  el('prev').disabled=index===0;el('next').disabled=index===route.length-1;
+  for(const button of el('events').children) button.classList.toggle('active',Math.abs(index-Number(button.value))<.05);
+}
+function pause(){
+  cancelAnimationFrame(frame);frame=0;last=0;
+  el('play').textContent=reduced.matches?'单步播放':'▶ 播放';
+}
+function jump(t){pause();draw(t)}
+function tick(now){
+  if(last) draw(index+native(Math.min(now-last,100)/550*Number(el('speed').value)));
+  last=now;
+  if(index>=route.length-1) pause();
+  else frame=requestAnimationFrame(tick);
+}
+function toggle(){
+  if(frame){pause();return}
+  if(index===route.length-1) draw(0);
+  if(reduced.matches){jump(Math.floor(index)+1);return}
+  el('play').textContent='Ⅱ 暂停';frame=requestAnimationFrame(tick);
+}
+function configure(){
+  const phase=logical(index);
+  route=el('mode').value==='serial'?serial:sync;
+  seek.max=route.length-1;near=closest();
+  el('minimum').textContent=metres(gap(near));
+  el('events').replaceChildren();
+  for(const [label,t] of [['回到起点',0],['进入分岔',native(14)],['最近会车',near],['汇入共用路段',native(27)],['交换完成',route.length-1]]){
+    const button=document.createElement('button');
+    button.value=t;button.textContent=label;
+    const tag=document.createElement('span');tag.textContent=(serialMode()?'放行 ':'CBS ')+Number(t.toFixed(2))+'　↗';
+    button.append(tag);button.onclick=()=>jump(t);el('events').append(button);
+  }
+  chart();jump(native(phase));
+}
+el('shared').textContent=metres(plan.shared_m);
+el('percent').textContent=(100*plan.shared_m/routeLength).toFixed(1)+'%';
+el('baseline').textContent=metres(plan.old_min_m);
+el('note').textContent='两端共用路段含中央横向 '+metres(plan.central_shared_m)+'。重合率按 116 的路线长度计算。播放按逻辑步插值，尚未做动态仿真。';
+el('old').onchange=e=>oldRoutes.setAttribute('visibility',e.target.checked?'visible':'hidden');
+el('envelope').onchange=e=>Object.values(robots).forEach(r=>r.ring.setAttribute('visibility',e.target.checked?'visible':'hidden'));
+el('play').onclick=toggle;
+el('prev').onclick=()=>jump(Math.ceil(index)-1);
+el('next').onclick=()=>jump(Math.floor(index)+1);
+el('mode').onchange=configure;
+seek.oninput=()=>jump(Number(seek.value));
+graph.onclick=e=>jump(((e.clientX-graph.getBoundingClientRect().left)/graph.getBoundingClientRect().width*430-6)/418*(route.length-1));
+for(const edge of plan.shared){
+  const row=el('edges').insertRow();
+  row.insertCell().textContent=edge.start[1]===edge.end[1]?'中央横道':edge.start[0]<1.5?'R1 门道':'R8 门道';
+  row.insertCell().textContent=metres(distance(edge.start,edge.end));
+  for(const key of ['A','B']){
+    const button=document.createElement('button');
+    button.textContent='CBS '+edge[key];
+    button.onclick=()=>{
+      const r=plan.releases.find(r=>r.move===key&&r.phase==='CBS '+edge[key]);
+      jump((serialMode()?r.index:edge[key])-.5);
+      field.scrollIntoView({block:'nearest'});
+    };
+    row.insertCell().append(button);
+  }
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+window.addEventListener('pagehide',pause);
+reduced.addEventListener('change',pause);
+const observer=new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)pause()});
+observer.observe(field);
+configure();
+document.fonts.ready.then(()=>requestAnimationFrame(()=>document.body.dataset.ready='true'));
+</script></html>

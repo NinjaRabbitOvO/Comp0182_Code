@@ -1,0 +1,10 @@
+release 1 B
+release 2 A
+Traceback (most recent call last):
+  File "/lab9/scripts/offline_r1/sim_executor.py", line 134, in <module>
+    node.run_plan()
+  File "/lab9/scripts/offline_r1/sim_executor.py", line 97, in run_plan
+    self.tick(enable=True)
+  File "/tmp/test/stack/run_once.py", line 129, in tick
+    if abs(w)>.035 and v<.005: raise RuntimeError(n+" turning in place at R1")
+RuntimeError: tb_lab8_a turning in place at R1

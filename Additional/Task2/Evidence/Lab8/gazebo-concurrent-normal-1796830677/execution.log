@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 254, in <module>
+    main()
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 248, in main
+    run_live(paths, radius, guard, delay, csv.writer(stream))
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 192, in run_live
+    node.preflight()
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/dispatch.py", line 153, in preflight
+    self.wait(
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/dispatch.py", line 134, in wait
+    raise RuntimeError(f"Timed out: {label}")
+RuntimeError: Timed out: lifecycle state responses

@@ -1,0 +1,20 @@
+release 1 A
+release 2 B
+release 3 A
+release 4 B
+release 5 A
+release 6 B
+release 7 A
+release 8 B
+release 9 A
+release 10 B
+release 11 A
+release 12 B
+release 13 A
+release 14 B
+Traceback (most recent call last):
+  File "/lab9/scripts/offline_r1/sim_executor.py", line 134, in <module>
+    out=Path("/out")
+  File "/lab9/scripts/offline_r1/sim_executor.py", line 108, in run_plan
+    self.zero()
+RuntimeError: FollowPath result 6

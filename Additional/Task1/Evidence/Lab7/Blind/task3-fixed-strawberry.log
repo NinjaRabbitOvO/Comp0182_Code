@@ -1,0 +1,39 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33mblind-search[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: .env)
+  ROS_DOMAIN_ID: [33m112[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+Starting >>> explore_lite_msgs
+Finished <<< explore_lite_msgs [0.89s]
+Starting >>> explore_lite
+Finished <<< explore_lite [0.31s]
+
+Summary: 2 packages finished [1.56s]
+[INFO] [1796826405.551796166] [tb_112.sim_blind_search]: Searching for strawberry; initial camera labels=['apple']
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-09-14-26-46-040301-1e03aaf072aa-5117
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [explore-1]: process started with pid [5118]
+[explore-1] [INFO] [1796826406.344926921] [tb_112.explore_node]: Waiting for costmap to become available, topic: /global_costmap/costmap
+[explore-1] [INFO] [1796826409.393671719] [tb_112.explore_node]: Waiting to connect to move_base nav2 server
+[explore-1] [INFO] [1796826409.394092909] [tb_112.explore_node]: Connected to move_base nav2 server
+[explore-1] [INFO] [1796826409.417769095] [tb_112.explore_node]: Frontier viewpoint (-2.05, 2.15), yaw 2.50, cost 0, connected path 84 cells
+[explore-1] [INFO] [1796826453.890814494] [tb_112.explore_node]: Reached frontier viewpoint (-2.05, 2.15)
+[explore-1] [INFO] [1796826453.909612418] [tb_112.explore_node]: Frontier viewpoint (1.95, -2.30), yaw -1.57, cost 0, connected path 167 cells
+[explore-1] [INFO] [1796826498.693348516] [tb_112.explore_node]: Exploration stopped.
+[INFO] [1796826499.654971460] [tb_112.sim_blind_search]: FOUND strawberry ID=42 frames_ns=[137646000000, 137712000000, 137779000000] stationary map pose=(0.647, -1.250, -0.480)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [explore-1]: sending signal 'SIGINT' to process[explore-1]
+[explore-1] [INFO] [1796826499.655884276] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[explore-1] [INFO] [1796826499.656121816] [tb_112.explore_node]: Exploration stopped.
+[explore-1] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[explore-1] [INFO] [1796826499.656721297] [tb_112.explore_node]: Exploration stopped.
+[explore-1] [INFO] [1796826499.671890724] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [explore-1]: process has finished cleanly [pid 5118]

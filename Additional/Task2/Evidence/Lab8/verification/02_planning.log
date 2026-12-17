@@ -1,0 +1,92 @@
+============================================================
+LAB 8 PLANNING GENERATION V1.0
+============================================================
+Time: 2026-12-03T07:58:28.960996
+Root: /home/msc_iot/group36_ws/Lab8
+
+============================================================
+P01: Independent Planning
+Command: make baseline
+Arena map (# = blocked, A and B = starts)
+17   #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #
+16   #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #
+15   #  #  #  #  #  #  #  #  #  .  #  #  #  #  #  #  #  #
+14   #  #  #  #  #  #  #  #  .  .  #  #  #  #  #  #  #  #
+13   #  #  #  #  #  #  #  #  #  .  #  #  #  #  #  #  #  #
+12   #  #  #  #  #  #  .  #  #  #  .  .  .  #  #  #  #  #
+11   #  #  #  #  #  #  #  .  #  #  B  .  .  .  #  #  #  #
+10   #  #  #  #  .  #  #  #  .  .  .  .  .  #  #  #  #  #
+ 9   #  #  #  .  .  .  #  #  .  .  .  #  .  #  #  .  #  #
+ 8   #  #  #  #  #  #  .  .  .  .  .  #  #  .  .  #  #  #
+ 7   #  #  #  #  #  .  .  .  .  #  .  #  #  #  #  #  #  #
+ 6   #  #  #  #  #  A  #  #  .  #  #  .  #  #  #  #  #  #
+ 5   #  #  #  #  #  #  #  #  #  .  #  #  #  #  #  #  #  #
+ 4   #  #  #  #  #  #  #  #  #  .  .  #  #  #  #  #  #  #
+ 3   #  #  #  #  #  #  #  #  .  .  #  #  #  #  #  #  #  #
+ 2   #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #
+ 1   #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #
+ 0   #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #  #
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17
+Robot A: (5, 6) -> (10, 11)
+Robot B: (10, 11) -> (5, 6)
+results/independent.html
+
+Generated: P01_independent.html (9086 bytes)
+Status: PASS
+Elapsed: 0.130117 s
+
+============================================================
+P02: Conflict Detection
+Command: make branches PART=detect
+results/independent_branches.html
+
+Generated: P02_independent_branches.html (9128 bytes)
+Status: PASS
+Elapsed: 0.126509 s
+
+============================================================
+P03: Conflict Splitting
+Command: make branches PART=split
+results/independent_branches.html
+
+Generated: P03_independent_branches.html (9942 bytes)
+Status: PASS
+Elapsed: 0.130241 s
+
+============================================================
+P04: Local Replanning
+Command: make branches
+results/independent_branches.html
+
+Generated: P04_independent_branches.html (9980 bytes)
+Status: PASS
+Elapsed: 0.130053 s
+
+============================================================
+P05: Full CBS Planning
+Command: make plan
+results/schedule.json
+results/schedule.html
+
+Generated: P05_schedule.json (761 bytes)
+Generated: P05_schedule.html (9110 bytes)
+Status: PASS
+Elapsed: 0.137218 s
+
+===== PLANNING SUMMARY =====
+P01 | Independent Planning   | PASS | 0.130117 s
+P02 | Conflict Detection     | PASS | 0.126509 s
+P03 | Conflict Splitting     | PASS | 0.130241 s
+P04 | Local Replanning       | PASS | 0.130053 s
+P05 | Full CBS Planning      | PASS | 0.137218 s
+
+===== FINAL RESULT =====
+Total tasks: 5
+Passed: 5
+Failed: 0
+Pending: 0
+CSV: /home/msc_iot/group36_ws/Lab8/results/verification/02_planning_summary.csv
+JSON: /home/msc_iot/group36_ws/Lab8/results/verification/02_planning_summary.json
+Replays: /home/msc_iot/group36_ws/Lab8/results/replays
+
+PLANNING GENERATION: PASS

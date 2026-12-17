@@ -1,0 +1,128 @@
+{
+  "controller_goal_m": 0.02,
+  "stopped_arrival_m": 0.03,
+  "required_centres_m": 0.44426406871192853,
+  "footprint_radius_m": 0.21213203435596426,
+  "swap_targets_m": {
+    "A": [
+      0.9250000000151689,
+      0.9499984764907815
+    ],
+    "B": [
+      2.274999999985049,
+      2.1250015211721274
+    ]
+  },
+  "attempts": [
+    {
+      "folder": "attempt1",
+      "confirmed_releases": 3,
+      "pass": false,
+      "paired_gazebo_samples": 2708,
+      "recorded_sim_seconds": 46.046,
+      "min_centre_m": 1.4313127821680118,
+      "closest_sim_s": 499.09,
+      "closest_poses_m": {
+        "B": [
+          0.9260190267662743,
+          1.264893182657873
+        ],
+        "A": [
+          2.276287863572062,
+          1.7396882423927864
+        ]
+      },
+      "min_centre_wall_m": 0.2249942998593224,
+      "last_truth_m": {
+        "B": [
+          0.92601833076241,
+          1.2648926880674336
+        ],
+        "A": [
+          2.2762878597809255,
+          1.7396882104689722
+        ]
+      }
+    },
+    {
+      "folder": "attempt2",
+      "confirmed_releases": 1,
+      "pass": false,
+      "paired_gazebo_samples": 2931,
+      "recorded_sim_seconds": 49.833,
+      "min_centre_m": 0.9848216954276472,
+      "closest_sim_s": 676.263,
+      "closest_poses_m": {
+        "B": [
+          1.175990752760424,
+          1.2859208023404296
+        ],
+        "A": [
+          2.041125985364568,
+          1.7564681443709202
+        ]
+      },
+      "min_centre_wall_m": 0.22604595581879638,
+      "last_truth_m": {
+        "B": [
+          1.1759922791008224,
+          1.2859255697774281
+        ],
+        "A": [
+          2.04250065611209,
+          1.7561959776754354
+        ]
+      }
+    },
+    {
+      "folder": "completed-run",
+      "confirmed_releases": 29,
+      "pass": true,
+      "paired_gazebo_samples": 9155,
+      "recorded_sim_seconds": 155.724,
+      "min_centre_m": 0.5406188963720706,
+      "closest_sim_s": 1203.596,
+      "closest_poses_m": {
+        "B": [
+          1.5839741119497597,
+          1.2294466976601548
+        ],
+        "A": [
+          1.5861332177679608,
+          1.7700612825324291
+        ]
+      },
+      "min_centre_wall_m": 0.22441760849519565,
+      "last_truth_m": {
+        "B": [
+          2.2749977081736144,
+          2.1082813069719353
+        ],
+        "A": [
+          0.9250151510502689,
+          0.9674017681964653
+        ]
+      }
+    }
+  ],
+  "final_stopped_truth_m": {
+    "A": [
+      0.925016,
+      0.967397
+    ],
+    "B": [
+      2.275,
+      2.10829
+    ]
+  },
+  "final_error_m": {
+    "A": 0.017398530866149058,
+    "B": 0.016711521172127153
+  },
+  "smallest_centre_m": 0.5406188963720706,
+  "smallest_centre_wall_m": 0.22441760849519565,
+  "wall_envelope_margin_m": 0.012285574139231398,
+  "within_stopped_arrival": true,
+  "min_centre_guard_pass": true,
+  "min_wall_guard_pass": true
+}

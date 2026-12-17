@@ -1,0 +1,25 @@
+[36m==>[0m Lab 8: Multi-agent path planning
+[36m==>[0m Command: [33mrviz[0m
+
+Configuration: /home/msc_iot/group36_ws/Lab8/.env
+Simulation robots: config/extension_robots.yaml
+Map: /home/msc_iot/group36_ws/Lab8/maps/arena.yaml
+
+[36mROS variables:[0m
+  ROS_DOMAIN_ID: [33m36[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: .env)
+  CAMERA: [33mtrue[0m (source: .env)
+  DEMO: [33mconcurrent[0m (source: Makefile default)
+
+[INFO] [launch]: All log files can be found below /home/msc_iot/.ros/log/2026-12-03-10-57-06-337355-MscIoT-6132
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rviz2-1]: process started with pid [6153]
+[rviz2-1] qt.qpa.xcb: could not connect to display 
+[rviz2-1] qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+[rviz2-1] This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+[rviz2-1] 
+[rviz2-1] Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, xcb.
+[rviz2-1] 
+[ERROR] [rviz2-1]: process has died [pid 6153, exit code -6, cmd '/opt/ros/humble/lib/rviz2/rviz2 -d /tmp/lab8_rviz_uikxhfym/lab8.rviz --ros-args --params-file /tmp/launch_params_ez5muxmf'].

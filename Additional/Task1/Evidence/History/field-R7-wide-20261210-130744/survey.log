@@ -1,0 +1,67 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33msurvey-record[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: command line)
+  ROS_DOMAIN_ID: [33m118[0m (source: command line)
+  USE_SIM_TIME: [33mtrue[0m (source: command line)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: command line)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796908077.718939215] [tb_112.room_survey]: Opposite wall faces have insufficient measured span
+[INFO] [1796908077.727950089] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796908077.738864542] [tb_112.room_survey]: Nav2 goal (0.71, -0.06)
+[INFO] [1796908089.518873620] [tb_112.room_survey]: LiDAR scale x=0.488 y=0.491, wall fit=0.80, L-wall support=1.00, orientation margin=0.220
+[INFO] [1796908089.537157627] [tb_112.room_survey]: Exploring to extend or disambiguate the measured map
+[INFO] [1796908089.551385187] [tb_112.room_survey]: Nav2 goal (0.96, -0.66)
+[INFO] [1796908103.491125358] [tb_112.room_survey]: LiDAR scale x=0.486 y=0.495, wall fit=0.79, L-wall support=1.00, orientation margin=0.214
+[INFO] [1796908103.589895849] [tb_112.room_survey]: Scanning R5
+[WARN] [1796908112.780528060] [tb_112.room_survey]: R5: forward centring could not reach a turn-safe pose
+[INFO] [1796908112.794827759] [tb_112.room_survey]: LiDAR scale x=0.486 y=0.493, wall fit=0.78, L-wall support=1.00, orientation margin=0.205
+[INFO] [1796908112.884296549] [tb_112.room_survey]: Scanning R5
+[INFO] [1796908118.540301392] [tb_112.room_survey]: R5: turn clearance 0.287 m, required 0.212 m
+[INFO] [1796908131.858513023] [tb_112.room_survey]: R5: sweep complete, no sign confirmed
+[INFO] [1796908131.910416551] [tb_112.room_survey]: Nav2 goal (1.01, -0.66)
+[INFO] [1796908145.341994642] [tb_112.room_survey]: Leaving R5 via the common aisle
+[INFO] [1796908145.355767259] [tb_112.room_survey]: Nav2 goal (1.01, -0.71)
+[INFO] [1796908145.444714230] [tb_112.room_survey]: LiDAR scale x=0.489 y=0.487, wall fit=0.79, L-wall support=1.00, orientation margin=0.209
+[INFO] [1796908145.548187437] [tb_112.room_survey]: Scanning R2
+[INFO] [1796908145.573373427] [tb_112.room_survey]: Nav2 goal (1.16, -0.01)
+[INFO] [1796908159.205700663] [tb_112.room_survey]: R2: forward adjustment obstructed, 0.627 m to viewpoint
+[WARN] [1796908159.215116565] [tb_112.room_survey]: R2: forward centring could not reach a turn-safe pose
+[INFO] [1796908159.230141762] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.494, wall fit=0.81, L-wall support=1.00, orientation margin=0.204
+[INFO] [1796908159.294572681] [tb_112.room_survey]: Scanning R7
+[INFO] [1796908159.310258629] [tb_112.room_survey]: Nav2 goal (0.76, -0.01)
+[INFO] [1796908175.756523818] [tb_112.room_survey]: Nav2 goal (0.01, -0.01)
+[INFO] [1796908189.055173303] [tb_112.room_survey]: R7: turn clearance 0.208 m, required 0.212 m
+[INFO] [1796908189.108832689] [tb_112.room_survey]: LiDAR scale x=0.487 y=0.486, wall fit=0.77, L-wall support=1.00, orientation margin=0.206
+[INFO] [1796908189.162836974] [tb_112.room_survey]: Scanning R2
+[INFO] [1796908189.177296690] [tb_112.room_survey]: Nav2 goal (1.16, -0.01)
+[WARN] [1796908195.402900846] [tb_112.room_survey]: Navigation goal did not succeed
+[INFO] [1796908196.490432883] [tb_112.room_survey]: LiDAR scale x=0.490 y=0.492, wall fit=0.74, L-wall support=1.00, orientation margin=0.209
+[INFO] [1796908196.552044358] [tb_112.room_survey]: Scanning R3
+[INFO] [1796908196.573637339] [tb_112.room_survey]: Nav2 goal (1.21, -0.66)
+[WARN] [1796908202.434920321] [tb_112.room_survey]: Navigation goal did not succeed
+[INFO] [1796908203.425786856] [tb_112.room_survey]: LiDAR scale x=0.489 y=0.491, wall fit=0.75, L-wall support=1.00, orientation margin=0.206
+[INFO] [1796908203.477132797] [tb_112.room_survey]: Scanning R3
+[INFO] [1796908203.492767617] [tb_112.room_survey]: Nav2 goal (1.26, -0.66)
+[INFO] [1796908238.103736250] [tb_112.room_survey]: R3: turn clearance 0.251 m, required 0.212 m
+[INFO] [1796908251.415219232] [tb_112.room_survey]: R3: sweep complete, strawberry
+[INFO] [1796908251.503436165] [tb_112.room_survey]: Nav2 goal (1.26, -0.66)
+[WARN] [1796908259.680017373] [tb_112.room_survey]: Navigation goal did not succeed
+[INFO] [1796908260.533848326] [tb_112.room_survey]: Nav2 goal (1.26, -0.66)
+[WARN] [1796908261.175370892] [tb_112.room_survey]: Navigation goal did not succeed
+Saved path video: /lab/survey-results/sim/field-R7-wide-20261210-130744/20261210-130755-614748/motion-6x.mp4
+Saved path video: /lab/survey-results/sim/field-R7-wide-20261210-130744/20261210-130755-614748/mapping-6x.mp4
+Traceback (most recent call last):
+  File "/lab/scripts/survey_rooms.py", line 655, in <module>
+    main()
+  File "/lab/scripts/survey_rooms.py", line 630, in main
+    node.run()
+  File "/lab/scripts/survey_rooms.py", line 559, in run
+    raise RuntimeError(f"Could not safely exit {name} through its measured doorway")
+RuntimeError: Could not safely exit R3 through its measured doorway
+make: *** [Makefile:189: survey-rooms] Error 1

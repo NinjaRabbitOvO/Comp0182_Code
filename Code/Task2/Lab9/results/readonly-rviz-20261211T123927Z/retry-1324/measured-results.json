@@ -1,0 +1,67 @@
+{
+  "manual_interventions": [
+    "111 was lifted and reoriented at the R1 exit.",
+    "116 was lifted and reoriented on entry to R1."
+  ],
+  "execution_bag_seconds": 305.648603169,
+  "outcome": "Both physical robots stopped at each other's recorded starting location within the 0.035 m stopped-arrival tolerance.",
+  "legs": [
+    {
+      "folder": "swap-execute-20261211T133004Z",
+      "bag_duration_s": 73.898389736,
+      "completed": 9,
+      "stop_reason": "RuntimeError: tb_111 misaligned at R1"
+    },
+    {
+      "folder": "swap-execute-20261211T133605Z",
+      "bag_duration_s": 206.19549149600002,
+      "completed": 30,
+      "stop_reason": "RuntimeError: tb_116 turning in place at R1"
+    },
+    {
+      "folder": "swap-execute-20261211T134425Z",
+      "bag_duration_s": 12.025144776000001,
+      "completed": 1,
+      "stop_reason": "RuntimeError: tb_116 misaligned at R1"
+    },
+    {
+      "folder": "swap-execute-20261211T134538Z",
+      "bag_duration_s": 13.529577161,
+      "completed": 1,
+      "stop_reason": null
+    }
+  ],
+  "min_centres_m": 0.530625822508491,
+  "door": {
+    "tb_111": {
+      "min_body_m": 0.0727292517760442,
+      "min_padded_m": 0.050394418431449595
+    },
+    "tb_116": {
+      "min_body_m": 0.05561323968039549,
+      "min_padded_m": 0.035442296771156956
+    }
+  },
+  "final_stopped_pose": {
+    "tb_111": {
+      "x": 2.289528345223445,
+      "y": 0.7817493866141443,
+      "yaw_deg": -87.10781513553356,
+      "max_v_mps": 0.0015211114363252393,
+      "max_w_radps": 0.004524568546812406,
+      "scan_count": 68
+    },
+    "tb_116": {
+      "x": 0.9058964170133372,
+      "y": 2.23715466120091,
+      "yaw_deg": 72.35692487924231,
+      "max_v_mps": 0.0010124792934548454,
+      "max_w_radps": 0.004176770804105201,
+      "scan_count": 69
+    }
+  },
+  "final_xy_errors_m": {
+    "tb_116": 0.01951211313194333,
+    "tb_111": 0.008588760106804883
+  }
+}

@@ -1,0 +1,23 @@
+Lab 8: repeated B / step 6 / 5 s delay trials with RViz and rosbag.
+Passing reference: gazebo-delayed-1796826925.  Nav2 xy tolerance: 0.03 m; simulation domain 116.
+Trials with motion: 5; attempts ending before motion: 4.
+Stop condition: first A hold fault, otherwise five motion trials.
+Thresholds: A linear speed > 0.015 m/s; absolute turn rate > 0.05 rad/s; target position error > 0.115 m.
+Source of step4_summary.csv: checks with A held and B executing the release-B action in step 4. Individual maxima may be from different timestamps.
+comparison.json includes maxima across all A holding checks, including stopped checks at arrival. The highest threshold fraction can occur outside the original handoff.
+Each motion trial contains execution.log, hold_checks.csv, step4_A_holding.csv, handoff_feedback.csv, analysis.json and a rosbag2 SQLite bag.
+The bag stores reception wall time; odometry header stamps and the trace sim_ns use the simulation clock.
+Original failed run did not save the trigger sample. A later failure identifies its own trigger only.
+The recorder-readiness check switched to reading a temporary copy of the bag after the first attempt ended with a SQLite lock. Executor, schedule and three hold limits were held constant.
+Run from the remote lab directory after sourcing /opt/ros/humble/setup.bash, ros2_ws/install/setup.bash and .env on the remote graphical desktop: python3 -u repeat_hold_trials.py
+Independent per-trial logs are kept for pre-motion failures. An incomplete bag in those directories does not represent robot movement.
+Runs:
+1 results/gazebo-delayed-1796827467 PRE_MOTION_FAILURE
+2 results/gazebo-delayed-1796827506 PRE_MOTION_FAILURE
+3 results/gazebo-delayed-1796827637 PASS
+4 results/gazebo-delayed-1796827935 PRE_MOTION_FAILURE
+5 results/gazebo-delayed-1796828068 PASS
+6 results/gazebo-delayed-1796828358 PASS
+7 results/gazebo-delayed-1796828650 PASS
+8 results/gazebo-delayed-1796828944 PRE_MOTION_FAILURE
+9 results/gazebo-delayed-1796829075 PASS

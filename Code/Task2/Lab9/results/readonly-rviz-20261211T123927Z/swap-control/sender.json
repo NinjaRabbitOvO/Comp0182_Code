@@ -1,0 +1,29 @@
+{
+  "plugins": {
+    "ros2dds": {
+      "domain": 184,
+      "nodename": "swap_velocity_sender",
+      "allow": {
+        "subscribers": [],
+        "publishers": [
+          "/tb_111/cmd_vel",
+          "/tb_116/cmd_vel"
+        ]
+      }
+    }
+  },
+  "listen": {
+    "endpoints": [
+      "tcp/172.21.253.9:18472"
+    ]
+  },
+  "scouting": {
+    "multicast": {
+      "enabled": false
+    },
+    "gossip": {
+      "enabled": false
+    }
+  },
+  "mode": "router"
+}

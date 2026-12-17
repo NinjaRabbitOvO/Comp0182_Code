@@ -1,0 +1,279 @@
+{
+  "version": "1.0",
+  "figures": 14,
+  "files": 28,
+  "png_dpi": 300,
+  "protected_files_unchanged": true,
+  "manifest": [
+    {
+      "figure": "Fig09_Stress_Outcome_Matrix",
+      "description": "Stress test outcomes by scenario and condition",
+      "sources": [
+        "01_stress_results.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig09_Stress_Outcome_Matrix.png",
+          "bytes": 148209,
+          "sha256": "3e2c6554ecb42d44ca1066dec3168f6e0a1799ae1a997690f919c74639efb77f"
+        },
+        {
+          "path": "results/m7/figures/Fig09_Stress_Outcome_Matrix.svg",
+          "bytes": 41212,
+          "sha256": "132651ee5f3e235419f34b9407861c44fe46042797d538baadbe9ffb135fb63d"
+        }
+      ]
+    },
+    {
+      "figure": "Fig10_Stress_Runtime",
+      "description": "Individual stress test runtimes by outcome",
+      "sources": [
+        "01_stress_results.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig10_Stress_Runtime.png",
+          "bytes": 144032,
+          "sha256": "eb56029f4768008700ac29b0de85740fc33706b563ef21b5db54ce986bf455e5"
+        },
+        {
+          "path": "results/m7/figures/Fig10_Stress_Runtime.svg",
+          "bytes": 24042,
+          "sha256": "ea277367a308f2b99ed618184b25247dde3660ef6598ef4238af4709eca106dc"
+        }
+      ]
+    },
+    {
+      "figure": "Fig11_Scalability_Runtime",
+      "description": "Planning time across robot counts",
+      "sources": [
+        "02_scalability_summary.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig11_Scalability_Runtime.png",
+          "bytes": 131446,
+          "sha256": "f09fc13c772c5cbc186acb56eacd5219d1030dd30595b5042bf91b0bb5b9c5c9"
+        },
+        {
+          "path": "results/m7/figures/Fig11_Scalability_Runtime.svg",
+          "bytes": 22482,
+          "sha256": "2f8d472df20105d47cd1644499db13e7b892e0929a457bc128ded76d1b397ce7"
+        }
+      ]
+    },
+    {
+      "figure": "Fig12_Scalability_Search_Complexity",
+      "description": "Low-level search calls and time contribution",
+      "sources": [
+        "02_scalability_summary.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig12_Scalability_Search_Complexity.png",
+          "bytes": 198823,
+          "sha256": "dd6699974f2500632b0b4792bff1f8bcf330df3772f6bd6f7bbc9363771dc1b6"
+        },
+        {
+          "path": "results/m7/figures/Fig12_Scalability_Search_Complexity.svg",
+          "bytes": 27994,
+          "sha256": "ef9ace72179498144e2d1ac024be7cce17f297c22a70e6a4339b4374cb6e6466"
+        }
+      ]
+    },
+    {
+      "figure": "Fig13_Scalability_Solution_Quality",
+      "description": "SOC, coordination overhead and separation",
+      "sources": [
+        "02_scalability_summary.csv",
+        "02_scalability_samples.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig13_Scalability_Solution_Quality.png",
+          "bytes": 309289,
+          "sha256": "3a5e967ad3850206ad590c4cae09565ccea6ec47c1e6e9f5cd3a8e9805d9975f"
+        },
+        {
+          "path": "results/m7/figures/Fig13_Scalability_Solution_Quality.svg",
+          "bytes": 40051,
+          "sha256": "4fd8bb93a36cfd2a3c3d706e257e99169c9ed49ae55284daaa65700b5ac176c3"
+        }
+      ]
+    },
+    {
+      "figure": "Fig14_Clearance_Solved_Rate",
+      "description": "Solved rate under the tested expansion budget",
+      "sources": [
+        "03_clearance_summary.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig14_Clearance_Solved_Rate.png",
+          "bytes": 155971,
+          "sha256": "e175b880c09c05cdcd2f0b413d76f3081f744f23bf87cbb73dac7225a084249b"
+        },
+        {
+          "path": "results/m7/figures/Fig14_Clearance_Solved_Rate.svg",
+          "bytes": 26288,
+          "sha256": "473207ae2aa2eebd84680d584890d4700f5537a6d96931001e71c3cd896b57f1"
+        }
+      ]
+    },
+    {
+      "figure": "Fig15_Clearance_Solution_Cost",
+      "description": "Solution cost for successfully solved cases only",
+      "sources": [
+        "03_clearance_summary.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig15_Clearance_Solution_Cost.png",
+          "bytes": 224577,
+          "sha256": "bf1be6386fac10c65f6a22b7ab737e612e295715be57cd54f8cccc70c353103b"
+        },
+        {
+          "path": "results/m7/figures/Fig15_Clearance_Solution_Cost.svg",
+          "bytes": 50002,
+          "sha256": "42a99d13daec6b174594fcc728f3bb00ca2aab1c45fe1961644a7fe33b55faac"
+        }
+      ]
+    },
+    {
+      "figure": "Fig16_Clearance_Computational_Cost",
+      "description": "Solved and search-limited computational costs",
+      "sources": [
+        "03_clearance_summary.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig16_Clearance_Computational_Cost.png",
+          "bytes": 400954,
+          "sha256": "d953b04c631c371b2c97b601a9086746106ddd9de734634988719f789a07b8bd"
+        },
+        {
+          "path": "results/m7/figures/Fig16_Clearance_Computational_Cost.svg",
+          "bytes": 86856,
+          "sha256": "c58e2f0149ce182dfb93999d7a2a1fcdb2fd777560abc34b7391fbea54ded9fe"
+        }
+      ]
+    },
+    {
+      "figure": "Fig17_Geometric_Boundary_Sensitivity",
+      "description": "Computational and solved-rate changes near thresholds",
+      "sources": [
+        "03_clearance_boundaries.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig17_Geometric_Boundary_Sensitivity.png",
+          "bytes": 231975,
+          "sha256": "058f0d6075f3d20f1ef5d174c72006d9897cba59248c8275b4ffadaa836a8773"
+        },
+        {
+          "path": "results/m7/figures/Fig17_Geometric_Boundary_Sensitivity.svg",
+          "bytes": 41105,
+          "sha256": "0cf67a3ac3ce6d5c8462d34f2c1f3f8dbc690e41272b20e018a821c004e53efe"
+        }
+      ]
+    },
+    {
+      "figure": "Fig18_Search_Budget_Outcome_Matrix",
+      "description": "Outcome matrix with consistent repeated runs",
+      "sources": [
+        "04_budget_samples.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig18_Search_Budget_Outcome_Matrix.png",
+          "bytes": 122408,
+          "sha256": "c5e6081934ea983771297b0b6e33b023e6191316bed330028c8ee0bff2501f98"
+        },
+        {
+          "path": "results/m7/figures/Fig18_Search_Budget_Outcome_Matrix.svg",
+          "bytes": 57503,
+          "sha256": "e3efa59e7f13b71387bc44cd28f4aeed243c16aa5151f415cca39b642ee1bbd5"
+        }
+      ]
+    },
+    {
+      "figure": "Fig19_Search_Budget_Solved_Rate",
+      "description": "Outcome proportions across nine tested budgets",
+      "sources": [
+        "04_budget_samples.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig19_Search_Budget_Solved_Rate.png",
+          "bytes": 158531,
+          "sha256": "5ca9acab7c7e882fee43727b3da68277c5e7f9f7f65ebbf54e3d1c5e946aeda7"
+        },
+        {
+          "path": "results/m7/figures/Fig19_Search_Budget_Solved_Rate.svg",
+          "bytes": 20187,
+          "sha256": "fa1a753dc270cce5668a3eb3d0ef3fcf91c21da59fecdfd5c66345cb84d6973b"
+        }
+      ]
+    },
+    {
+      "figure": "Fig20_First_Successful_Budget",
+      "description": "First tested budget solving all repeated runs",
+      "sources": [
+        "04_budget_thresholds.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig20_First_Successful_Budget.png",
+          "bytes": 216202,
+          "sha256": "6220575bc6f9a59c997cecc0cb2fb987ecaf21c7cf1aa99ca4f8977823b1ff5e"
+        },
+        {
+          "path": "results/m7/figures/Fig20_First_Successful_Budget.svg",
+          "bytes": 22996,
+          "sha256": "f54a3f52a55884a1db28f41d38d689aaa546f661c1324415de224d24ed0fd663"
+        }
+      ]
+    },
+    {
+      "figure": "Fig21_Budget_Runtime_Timeout",
+      "description": "Wall-clock time including timed-out runs",
+      "sources": [
+        "04_budget_samples.csv",
+        "04_budget_summary.json"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig21_Budget_Runtime_Timeout.png",
+          "bytes": 225717,
+          "sha256": "4ca05bf3d520c70c9a4813610da22317dad7048b65de189854e99f58cc1ba27e"
+        },
+        {
+          "path": "results/m7/figures/Fig21_Budget_Runtime_Timeout.svg",
+          "bytes": 61713,
+          "sha256": "422890121d34f7a5fa9c1ec09a7049b116bbeaca1afb0f707054ecfa2fe461b7"
+        }
+      ]
+    },
+    {
+      "figure": "Fig22_Unresolved_Case_Search_Growth",
+      "description": "Search growth without imputing missing timeout metrics",
+      "sources": [
+        "04_budget_samples.csv",
+        "04_budget_thresholds.csv"
+      ],
+      "files": [
+        {
+          "path": "results/m7/figures/Fig22_Unresolved_Case_Search_Growth.png",
+          "bytes": 242004,
+          "sha256": "58351cf115ca1caf5f5af6b697bd1da81060a257b8073fa4aa6af02e004521ac"
+        },
+        {
+          "path": "results/m7/figures/Fig22_Unresolved_Case_Search_Growth.svg",
+          "bytes": 48826,
+          "sha256": "0e69ed6ace9406cb85af16e24adc25677933a77f915ed601707d79e3b6cbeb06"
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,16 @@
+[36m==>[0m Lab 7: ArUco Markers and CV
+[36m==>[0m Command: [33mcheck[0m
+
+[36mROS variables: [0m
+  ROBOT_NAME: [33mtb_112[0m (source: .env)
+  ROS_DOMAIN_ID: [33m112[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mtrue[0m (source: Makefile default)
+  MAP: [33mmaps/arena.yaml[0m (source: Makefile default)
+  TURTLEBOT3_MODEL: [33mburger[0m (source: Makefile default)
+  CAMERA_TOPIC: [33m<unset>[0m (source: unset)
+
+[INFO] [1796828664.413110715] [tb_112.lab7_camera_check]: Reading /tb_112/camera/video_raw; source stamps use simulation time. Receipt timeout: 2 seconds. IDs do not identify robot pose.
+[INFO] [1796828664.469545491] [tb_112.lab7_camera_check]: STALE: waiting for an image
+PASS: three advancing image stamps; 640x480; frame tb_112/camera_optical_frame

@@ -1,0 +1,30 @@
+{
+  "inflation": {
+    "global_costmap/global_costmap": 0.2,
+    "local_costmap/local_costmap": 0.2
+  },
+  "slowdown_distance_m": 0.2,
+  "controller": {
+    "FollowPath.use_collision_detection": true,
+    "FollowPath.allow_reversing": false,
+    "FollowPath.lookahead_dist": 0.2
+  },
+  "smoother": {
+    "min_velocity": [
+      0.0,
+      0.0,
+      -0.5
+    ]
+  },
+  "collision_monitor": {
+    "Stop.action_type": "approach",
+    "cmd_vel_out_topic": "/tb_112/cmd_vel"
+  },
+  "footprint_edge_m": [
+    0.21999999880802065,
+    0.25999999046339517,
+    0.21999999880802065,
+    0.25999999046339517
+  ],
+  "verified": true
+}

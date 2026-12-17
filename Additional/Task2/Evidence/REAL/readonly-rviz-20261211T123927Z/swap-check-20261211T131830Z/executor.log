@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/view/swap-control/run_once.py", line 226, in <module>
+    if __name__=="__main__": main()
+  File "/view/swap-control/run_once.py", line 206, in main
+    node=Run(out)
+  File "/view/swap-control/run_once.py", line 44, in __init__
+    self.handle=None
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 319, in handle
+    raise AttributeError('handle cannot be modified after node creation')
+AttributeError: handle cannot be modified after node creation

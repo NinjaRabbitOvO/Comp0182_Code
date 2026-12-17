@@ -1,0 +1,167 @@
+- main [ref=e2]:
+  - heading "双机交换起点 · 串行预检" [level=1] [ref=e3]
+  - paragraph [ref=e4]: 起点来自静止仿真的定位读数。动画演示 CBS 计划的放行顺序，播放速度仅供观察。
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: A ━ R7 → R2
+        - generic [ref=e9]: B ┄ R2 → R7
+        - generic [ref=e10]: 圆圈为规划包络
+      - img "新场地等比地图、CBS 路线和两台机器人的当前位置" [ref=e11]:
+        - generic [ref=e27]: R1
+        - generic [ref=e28]: R2
+        - generic [ref=e29]: R3
+        - generic [ref=e30]: R4
+        - generic [ref=e31]: R5
+        - generic [ref=e32]: R6
+        - generic [ref=e33]: R7
+        - generic [ref=e34]: R8
+        - generic [ref=e35]: 0.50 m
+        - generic [ref=e36]: A
+        - generic [ref=e40]: B
+      - generic [ref=e44]:
+        - button "上一步" [disabled] [ref=e45]
+        - button "播放" [ref=e46] [cursor=pointer]
+        - button "下一步" [ref=e47] [cursor=pointer]
+      - slider "串行放行序号" [ref=e48]: "0"
+      - generic [ref=e49]: 起点 · 两车静止
+      - text: A (1.600, 0.550) m B (1.600, 2.450) m
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - text: 最小中心间距
+          - strong [ref=e53]: 0.500 m
+        - generic [ref=e54]:
+          - text: 最小中心到墙距离
+          - strong [ref=e55]: 0.250 m
+      - paragraph [ref=e56]: 按整段路径计算。串行中心间距阈值 0.444 m，单车规划半径 0.212 m。
+      - table "串行放行表" [ref=e58]:
+        - caption [ref=e59]: 串行放行表
+        - rowgroup [ref=e60]:
+          - row [ref=e61]:
+            - columnheader "序号" [ref=e62]
+            - columnheader "CBS 步" [ref=e63]
+            - columnheader "放行" [ref=e64]
+            - columnheader "等待" [ref=e65]
+            - columnheader "最近间距" [ref=e66]
+        - rowgroup [ref=e67]:
+          - row [ref=e68] [cursor=pointer]:
+            - cell "1" [ref=e69]
+            - cell "1" [ref=e70]
+            - cell "A" [ref=e71]
+            - cell "B" [ref=e72]
+            - cell "1.700 m" [ref=e73]
+          - row [ref=e74] [cursor=pointer]:
+            - cell "2" [ref=e75]
+            - cell "1" [ref=e76]
+            - cell "B" [ref=e77]
+            - cell "A" [ref=e78]
+            - cell "1.500 m" [ref=e79]
+          - row [ref=e80] [cursor=pointer]:
+            - cell "3" [ref=e81]
+            - cell "2" [ref=e82]
+            - cell "A" [ref=e83]
+            - cell "B" [ref=e84]
+            - cell "1.250 m" [ref=e85]
+          - row [ref=e86] [cursor=pointer]:
+            - cell "4" [ref=e87]
+            - cell "2" [ref=e88]
+            - cell "B" [ref=e89]
+            - cell "A" [ref=e90]
+            - cell "1.000 m" [ref=e91]
+          - row [ref=e92] [cursor=pointer]:
+            - cell "5" [ref=e93]
+            - cell "3" [ref=e94]
+            - cell "A" [ref=e95]
+            - cell "B" [ref=e96]
+            - cell "0.750 m" [ref=e97]
+          - row [ref=e98] [cursor=pointer]:
+            - cell "6" [ref=e99]
+            - cell "3" [ref=e100]
+            - cell "B" [ref=e101]
+            - cell "A" [ref=e102]
+            - cell "0.500 m" [ref=e103]
+          - row [ref=e104] [cursor=pointer]:
+            - cell "7" [ref=e105]
+            - cell "4" [ref=e106]
+            - cell "A" [ref=e107]
+            - cell "B" [ref=e108]
+            - cell "0.500 m" [ref=e109]
+          - row [ref=e110] [cursor=pointer]:
+            - cell "8" [ref=e111]
+            - cell "4" [ref=e112]
+            - cell "B" [ref=e113]
+            - cell "A" [ref=e114]
+            - cell "0.559 m" [ref=e115]
+          - row [ref=e116] [cursor=pointer]:
+            - cell "9" [ref=e117]
+            - cell "5" [ref=e118]
+            - cell "A" [ref=e119]
+            - cell "B" [ref=e120]
+            - cell "0.559 m" [ref=e121]
+          - row [ref=e122] [cursor=pointer]:
+            - cell "10" [ref=e123]
+            - cell "5" [ref=e124]
+            - cell "B" [ref=e125]
+            - cell "A" [ref=e126]
+            - cell "0.500 m" [ref=e127]
+          - row [ref=e128] [cursor=pointer]:
+            - cell "11" [ref=e129]
+            - cell "6" [ref=e130]
+            - cell "A" [ref=e131]
+            - cell "B" [ref=e132]
+            - cell "0.500 m" [ref=e133]
+          - row [ref=e134] [cursor=pointer]:
+            - cell "12" [ref=e135]
+            - cell "6" [ref=e136]
+            - cell "B" [ref=e137]
+            - cell "A" [ref=e138]
+            - cell "0.559 m" [ref=e139]
+          - row [ref=e140] [cursor=pointer]:
+            - cell "13" [ref=e141]
+            - cell "7" [ref=e142]
+            - cell "A" [ref=e143]
+            - cell "B" [ref=e144]
+            - cell "0.559 m" [ref=e145]
+          - row [ref=e146] [cursor=pointer]:
+            - cell "14" [ref=e147]
+            - cell "7" [ref=e148]
+            - cell "B" [ref=e149]
+            - cell "A" [ref=e150]
+            - cell "0.500 m" [ref=e151]
+          - row [ref=e152] [cursor=pointer]:
+            - cell "15" [ref=e153]
+            - cell "8" [ref=e154]
+            - cell "A" [ref=e155]
+            - cell "B" [ref=e156]
+            - cell "0.500 m" [ref=e157]
+          - row [ref=e158] [cursor=pointer]:
+            - cell "16" [ref=e159]
+            - cell "8" [ref=e160]
+            - cell "B" [ref=e161]
+            - cell "A" [ref=e162]
+            - cell "0.750 m" [ref=e163]
+          - row [ref=e164] [cursor=pointer]:
+            - cell "17" [ref=e165]
+            - cell "9" [ref=e166]
+            - cell "A" [ref=e167]
+            - cell "B" [ref=e168]
+            - cell "1.000 m" [ref=e169]
+          - row [ref=e170] [cursor=pointer]:
+            - cell "18" [ref=e171]
+            - cell "9" [ref=e172]
+            - cell "B" [ref=e173]
+            - cell "A" [ref=e174]
+            - cell "1.250 m" [ref=e175]
+          - row [ref=e176] [cursor=pointer]:
+            - cell "19" [ref=e177]
+            - cell "10" [ref=e178]
+            - cell "A" [ref=e179]
+            - cell "B" [ref=e180]
+            - cell "1.500 m" [ref=e181]
+          - row [ref=e182] [cursor=pointer]:
+            - cell "20" [ref=e183]
+            - cell "10" [ref=e184]
+            - cell "B" [ref=e185]
+            - cell "A" [ref=e186]
+            - cell "1.700 m" [ref=e187]

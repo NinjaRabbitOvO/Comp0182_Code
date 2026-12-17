@@ -1,0 +1,116 @@
+============================================================
+M7 AUTOMATED STRESS MATRIX V1.0
+============================================================
+Time: 2026-12-03T08:28:53.892620
+Root: /home/msc_iot/group36_ws/Lab8
+
+===== PROTECTED FILE CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+
+===== TEST CONFIGURATION =====
+Scenarios: 6
+Separations: [0.0, 0.4242640687119285, 0.6]
+Search budgets: [50, 200, 1000]
+Total cases: 54
+Hard timeout: 10.0 s
+
+===== STRESS TEST EXECUTION =====
+[01/54] T001 | S01 | N=2 | D=0.000 m | B=  50 | SOLVED       | 5.939 ms | PASS
+[02/54] T002 | S01 | N=2 | D=0.000 m | B= 200 | SOLVED       | 5.804 ms | PASS
+[03/54] T003 | S01 | N=2 | D=0.000 m | B=1000 | SOLVED       | 4.895 ms | PASS
+[04/54] T004 | S01 | N=2 | D=0.424 m | B=  50 | SOLVED       | 4.593 ms | PASS
+[05/54] T005 | S01 | N=2 | D=0.424 m | B= 200 | SOLVED       | 6.711 ms | PASS
+[06/54] T006 | S01 | N=2 | D=0.424 m | B=1000 | SOLVED       | 10.914 ms | PASS
+[07/54] T007 | S01 | N=2 | D=0.600 m | B=  50 | SEARCH_LIMIT | 35.659 ms | INCONCLUSIVE
+[08/54] T008 | S01 | N=2 | D=0.600 m | B= 200 | SEARCH_LIMIT | 152.534 ms | INCONCLUSIVE
+[09/54] T009 | S01 | N=2 | D=0.600 m | B=1000 | SOLVED       | 187.537 ms | PASS
+[10/54] T010 | S02 | N=3 | D=0.000 m | B=  50 | SOLVED       | 10.827 ms | PASS
+[11/54] T011 | S02 | N=3 | D=0.000 m | B= 200 | SOLVED       | 9.107 ms | PASS
+[12/54] T012 | S02 | N=3 | D=0.000 m | B=1000 | SOLVED       | 8.574 ms | PASS
+[13/54] T013 | S02 | N=3 | D=0.424 m | B=  50 | SOLVED       | 18.649 ms | PASS
+[14/54] T014 | S02 | N=3 | D=0.424 m | B= 200 | SOLVED       | 18.483 ms | PASS
+[15/54] T015 | S02 | N=3 | D=0.424 m | B=1000 | SOLVED       | 17.865 ms | PASS
+[16/54] T016 | S02 | N=3 | D=0.600 m | B=  50 | SEARCH_LIMIT | 33.113 ms | INCONCLUSIVE
+[17/54] T017 | S02 | N=3 | D=0.600 m | B= 200 | SEARCH_LIMIT | 177.078 ms | INCONCLUSIVE
+[18/54] T018 | S02 | N=3 | D=0.600 m | B=1000 | SEARCH_LIMIT | 807.222 ms | INCONCLUSIVE
+[19/54] T019 | S03 | N=4 | D=0.000 m | B=  50 | SOLVED       | 24.899 ms | PASS
+[20/54] T020 | S03 | N=4 | D=0.000 m | B= 200 | SOLVED       | 28.094 ms | PASS
+[21/54] T021 | S03 | N=4 | D=0.000 m | B=1000 | SOLVED       | 29.818 ms | PASS
+[22/54] T022 | S03 | N=4 | D=0.424 m | B=  50 | SEARCH_LIMIT | 38.259 ms | INCONCLUSIVE
+[23/54] T023 | S03 | N=4 | D=0.424 m | B= 200 | SOLVED       | 101.003 ms | PASS
+[24/54] T024 | S03 | N=4 | D=0.424 m | B=1000 | SOLVED       | 103.705 ms | PASS
+[25/54] T025 | S03 | N=4 | D=0.600 m | B=  50 | SEARCH_LIMIT | 42.860 ms | INCONCLUSIVE
+[26/54] T026 | S03 | N=4 | D=0.600 m | B= 200 | SEARCH_LIMIT | 154.582 ms | INCONCLUSIVE
+[27/54] T027 | S03 | N=4 | D=0.600 m | B=1000 | SEARCH_LIMIT | 837.677 ms | INCONCLUSIVE
+[28/54] T028 | S04 | N=4 | D=0.000 m | B=  50 | SEARCH_LIMIT | 21.150 ms | INCONCLUSIVE
+[29/54] T029 | S04 | N=4 | D=0.000 m | B= 200 | SEARCH_LIMIT | 91.168 ms | INCONCLUSIVE
+[30/54] T030 | S04 | N=4 | D=0.000 m | B=1000 | SEARCH_LIMIT | 505.361 ms | INCONCLUSIVE
+[31/54] T031 | S04 | N=4 | D=0.424 m | B=  50 | SEARCH_LIMIT | 22.742 ms | INCONCLUSIVE
+[32/54] T032 | S04 | N=4 | D=0.424 m | B= 200 | SEARCH_LIMIT | 118.054 ms | INCONCLUSIVE
+[33/54] T033 | S04 | N=4 | D=0.424 m | B=1000 | SEARCH_LIMIT | 554.973 ms | INCONCLUSIVE
+[34/54] T034 | S04 | N=4 | D=0.600 m | B=  50 | SEARCH_LIMIT | 23.457 ms | INCONCLUSIVE
+[35/54] T035 | S04 | N=4 | D=0.600 m | B= 200 | SEARCH_LIMIT | 109.143 ms | INCONCLUSIVE
+[36/54] T036 | S04 | N=4 | D=0.600 m | B=1000 | SEARCH_LIMIT | 560.195 ms | INCONCLUSIVE
+[37/54] T037 | S05 | N=2 | D=0.000 m | B=  50 | SOLVED       | 3.997 ms | PASS
+[38/54] T038 | S05 | N=2 | D=0.000 m | B= 200 | SOLVED       | 4.062 ms | PASS
+[39/54] T039 | S05 | N=2 | D=0.000 m | B=1000 | SOLVED       | 4.184 ms | PASS
+[40/54] T040 | S05 | N=2 | D=0.424 m | B=  50 | SOLVED       | 5.861 ms | PASS
+[41/54] T041 | S05 | N=2 | D=0.424 m | B= 200 | SOLVED       | 9.766 ms | PASS
+[42/54] T042 | S05 | N=2 | D=0.424 m | B=1000 | SOLVED       | 4.714 ms | PASS
+[43/54] T043 | S05 | N=2 | D=0.600 m | B=  50 | SOLVED       | 4.474 ms | PASS
+[44/54] T044 | S05 | N=2 | D=0.600 m | B= 200 | SOLVED       | 4.128 ms | PASS
+[45/54] T045 | S05 | N=2 | D=0.600 m | B=1000 | SOLVED       | 4.275 ms | PASS
+[46/54] T046 | S06 | N=2 | D=0.000 m | B=  50 | SEARCH_LIMIT | 21.726 ms | INCONCLUSIVE
+[47/54] T047 | S06 | N=2 | D=0.000 m | B= 200 | SEARCH_LIMIT | 94.608 ms | INCONCLUSIVE
+[48/54] T048 | S06 | N=2 | D=0.000 m | B=1000 | SEARCH_LIMIT | 550.844 ms | INCONCLUSIVE
+[49/54] T049 | S06 | N=2 | D=0.424 m | B=  50 | SEARCH_LIMIT | 21.259 ms | INCONCLUSIVE
+[50/54] T050 | S06 | N=2 | D=0.424 m | B= 200 | SEARCH_LIMIT | 104.424 ms | INCONCLUSIVE
+[51/54] T051 | S06 | N=2 | D=0.424 m | B=1000 | SEARCH_LIMIT | 660.713 ms | INCONCLUSIVE
+[52/54] T052 | S06 | N=2 | D=0.600 m | B=  50 | SEARCH_LIMIT | 20.017 ms | INCONCLUSIVE
+[53/54] T053 | S06 | N=2 | D=0.600 m | B= 200 | SEARCH_LIMIT | 83.443 ms | INCONCLUSIVE
+[54/54] T054 | S06 | N=2 | D=0.600 m | B=1000 | SEARCH_LIMIT | 496.137 ms | INCONCLUSIVE
+
+===== STATUS SUMMARY =====
+SOLVED          : 27
+NO_SOLUTION     : 0
+SEARCH_LIMIT    : 27
+TIMEOUT         : 0
+UNSAFE          : 0
+ERROR           : 0
+
+===== VERDICT SUMMARY =====
+PASS            : 27
+OBSERVED        : 0
+INCONCLUSIVE    : 27
+FAIL            : 0
+
+===== SCENARIO SUMMARY =====
+S01 | Open Swap | {'SOLVED': 7, 'SEARCH_LIMIT': 2}
+S02 | Open Crossing | {'SOLVED': 6, 'SEARCH_LIMIT': 3}
+S03 | Four-way Crossing | {'SOLVED': 5, 'SEARCH_LIMIT': 4}
+S04 | Cross Corridor | {'SEARCH_LIMIT': 9}
+S05 | Obstacle Detour | {'SOLVED': 9}
+S06 | Single Corridor | {'SEARCH_LIMIT': 9}
+
+===== FINAL INTEGRITY CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+
+===== FINAL RESULT =====
+Completed: 54/54
+Solved rate: 50.00%
+Unsafe solutions: 0
+Errors: 0
+Elapsed: 10.915 s
+CSV: /home/msc_iot/group36_ws/Lab8/results/m7/01_stress_results.csv
+JSON: /home/msc_iot/group36_ws/Lab8/results/m7/01_stress_results.json
+Summary: /home/msc_iot/group36_ws/Lab8/results/m7/01_stress_summary.json
+
+M7 STRESS MATRIX: PASS

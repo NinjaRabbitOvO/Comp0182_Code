@@ -1,0 +1,62 @@
+DynamicFactory(): Unable to parse descriptor set from [E:\codex\agent\tmp\gzsim\g\Library\share\gz\protos\gz-msgs10.gz_desc]
+loading
+loaded
+[32m[Msg] [m[32mLoading SDF world file[[m[32mE:\codex\agent\tmp\gzsim\cam8.sdf[m[32m].
+[m[32m[Msg] [m[32mServing entity system service on [[m[32m/[m[32mentity/system/add[m[32m][m[32m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\physics\Physics.cc:1048] [m[36mLoaded [[m[36mgz::physics::dartsim::Plugin[m[36m] from library [[m[36mE:\codex\agent\tmp\gzsim\g\Library\lib\gz-physics-7\engine-plugins\gz-physics-dartsim-plugin.dll[m[36m][m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\SystemManager.cc:80] [m[36mLoaded system [[m[36mgz::sim::systems::Physics[m[36m] for entity [[m[36m1[m[36m][m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:711] [m[36mConfiguring Sensors system[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:571] [m[36mSensorsPrivate::Run[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\SystemManager.cc:80] [m[36mLoaded system [[m[36mgz::sim::systems::Sensors[m[36m] for entity [[m[36m1[m[36m][m[36m][Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:546] [m[36m
+[m[36mSensorsPrivate::RenderThread started[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:338] [m[36mWaiting for init[m[36m
+[m[32m[Msg] [m[32mLoaded level [[m[32mdefault[m[32m][m[32m
+[m[32m[Msg] [m[32mServing world controls on [[m[32m/world/open_grid[m[32m/control], [[m[32m/world/open_grid[m[32m/control/state] and [[m[32m/world/open_grid[m[32m/playback/control][m[32m
+[m[32m[Msg] [m[32mServing GUI information on [[m[32m/world/open_grid[m[32m/[m[32mgui/info[m[32m][m[32m
+[m[32m[Msg] [m[32mWorld [[m[32mopen_grid[m[32m] initialized with [[m[32mphysics[m[32m] physics profile.[m[32m
+[m[32m[Msg] [m[32mServing world SDF generation service on [[m[32m/world/open_grid[m[32m/[m[32mgenerate_world_sdf[m[32m][m[32m
+[m[32m[Msg] [m[32mServing world names on [[m[32m/gazebo/worlds[m[32m][m[32m
+[m[32m[Msg] [m[32mResource path add service on [[m[32m/gazebo/resource_paths/add[m[32m].[m[32m
+[m[32m[Msg] [m[32mResource path get service on [[m[32m/gazebo/resource_paths/get[m[32m].[m[32m
+[m[32m[Msg] [m[32mResource path resolve service on [[m[32m/gazebo/resource_paths/resolve[m[32m].[m[32m
+[m[32m[Msg] [m[32mResource paths published on [[m[32m/gazebo/resource_paths[m[32m].[m[32m
+[m[32m[Msg] [m[32mServer control service on [[m[32m/server_control[m[32m].[m[32m
+[m[32m[Msg] [m[32mFound no publishers on /stats, adding root stats topic[m[32m
+[m[32m[Msg] [m[32mFound no publishers on /clock, adding root clock topic[m[32m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\SimulationRunner.cc:634] [m[36mCreating PostUpdate worker threads: [m[36m3[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\SimulationRunner.cc:645] [m[36mCreating postupdate worker thread ([m[36m0[m[36m)[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\SimulationRunner.cc:645] [m[36mCreating postupdate worker thread ([m[36m1[m[36m)[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-physics7_1796564341\work\dartsim\src\SimulationFeatures.cc:93] [m[36mSimulation timestep set to: [m[36m0.005[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:967] [m[36mInitialization needed[m[36m
+[Wrn] [D:\bld\bld\rattler-build_libgz-rendering8_1796564476\work\ogre2\src\Ogre2Camera.cc:423] Ogre2Camera::SetVisibilityMask: Mask bits c0000000 are set but will be ignored as they conflict with the reserved bits used internally by the ogre2 backend.
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:350] [m[36mInitializing render context[m[36m
+[m[32m[Msg] [m[32mLoading plugin [[m[32mgz-rendering-ogre2[m[32m][m[32m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\rendering\RenderUtil.cc:2649] [m[36mCreate scene [[m[36mscene[m[36m][m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:405] [m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:405] [Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:967] [m[36mRendering Thread initialized[m[36mInitialization needed[m[36m
+[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sensors8_1796637611\work\src\CameraSensor.cc:406] [m[36mCamera images for [[m[36mviewer::link::overhead[m[36m] advertised on [[m[36m/overhead[m[36m][m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sensors8_1796637611\work\src\CameraSensor.cc:728] [m[36mCamera info for [[m[36mviewer::link::overhead[m[36m] advertised on [[m[36m/camera_info[m[36m][m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sensors8_1796637611\work\src\CameraSensor.cc:505] [m[36mEnabling camera sensor: '[m[36mviewer::link::overhead[m[36m' data generation.[m[36m
+[m1 1064
+2 1681
+3 2299
+4 3117
+5 3934
+6 4552
+7 5370
+8 6188
+9 6806
+10 7624
+11 8242
+12 9060
+13 9878
+14 10696
+15 11314
+16 11932
+[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:579] [m[36mSensorsPrivate::Stop[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:565] [m[36mSensorsPrivate::RenderThread stopped[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\SimulationRunner.cc:661] [m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\SimulationRunner.cc:661] [Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\SimulationRunner.cc:661] [m[36mExiting postupdate worker thread ([m[36mExiting postupdate worker thread ([m[36m0[m[36m1[m[36m)[m[36m)[m[36m
+[m[36m
+[m[36m[Dbg] [D:\bld\bld\rattler-build_libgz-sim8_1796718980\work\src\systems\sensors\Sensors.cc:579] [m[36mSensorsPrivate::Stop[m[36m
+[m
+

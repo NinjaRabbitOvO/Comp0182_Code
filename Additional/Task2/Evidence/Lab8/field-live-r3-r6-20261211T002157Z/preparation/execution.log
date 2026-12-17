@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/lab8/scripts/execute_schedule.py", line 249, in <module>
+    main()
+  File "/lab8/scripts/execute_schedule.py", line 245, in main
+    run_live(paths, radius, required, delay, trace, field=field, trajectory=trajectory)
+  File "/lab8/scripts/execute_schedule.py", line 146, in run_live
+    node.preflight()
+  File "/lab8/scripts/dispatch.py", line 153, in preflight
+    self.wait(
+  File "/lab8/scripts/dispatch.py", line 134, in wait
+    raise RuntimeError(f"Timed out: {label}")
+RuntimeError: Timed out: lifecycle state responses

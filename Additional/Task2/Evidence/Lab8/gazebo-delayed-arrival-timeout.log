@@ -1,0 +1,24 @@
+[INFO] [1796824374.452754025] [lab8_schedule_executor]: PASS: both SIM navigation stacks ready
+[INFO] [1796824374.453611223] [lab8_schedule_executor]: step 1: release A to (-3.0, -0.7000000000000002)
+[INFO] [1796824380.413344808] [lab8_schedule_executor]: step 1: A arrival confirmed
+[INFO] [1796824380.415234186] [lab8_schedule_executor]: step 1: release B to (-0.5, 0.7999999999999998)
+[INFO] [1796824389.870409121] [lab8_schedule_executor]: step 1: B arrival confirmed
+[INFO] [1796824389.873347347] [lab8_schedule_executor]: step 2: release A to (-2.5, -0.7000000000000002)
+[INFO] [1796824402.389121684] [lab8_schedule_executor]: step 2: A arrival confirmed
+[INFO] [1796824402.391068377] [lab8_schedule_executor]: step 2: release B to (-1.0, 0.7999999999999998)
+[INFO] [1796824417.099096577] [lab8_schedule_executor]: step 2: B arrival confirmed
+[INFO] [1796824417.101810372] [lab8_schedule_executor]: step 3: release A to (-2.0, -0.7000000000000002)
+Traceback (most recent call last):
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_schedule.py", line 143, in <module>
+    main()
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_schedule.py", line 139, in main
+    run_live(paths, radius, required, delay)
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_schedule.py", line 92, in run_live
+    execute(paths, node, required, delay, node.get_logger().info)
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/schedule_motion.py", line 55, in execute
+    actual = driver.settle(expected)
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_schedule.py", line 65, in settle
+    self.wait(arrived, 8, "fresh stopped feedback at both targets", monitor=True)
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/dispatch.py", line 134, in wait
+    raise RuntimeError(f"Timed out: {label}")
+RuntimeError: Timed out: fresh stopped feedback at both targets

@@ -1,0 +1,30 @@
+release 1 A
+release 2 B
+release 3 A
+release 4 B
+release 5 A
+release 6 B
+release 7 A
+release 8 B
+release 9 A
+release 10 B
+release 11 A
+release 12 B
+release 13 A
+release 14 B
+release 15 A
+release 16 B
+release 17 A
+release 18 B
+release 19 A
+release 20 B
+Traceback (most recent call last):
+  File "/out/policy/full_alignment.py", line 17, in <module>
+    main(FullAlignment)
+  File "/out/policy/sim_executor.py", line 165, in main
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 122, in run_plan
+    self.send(k,row)
+  File "/out/policy/full_alignment.py", line 12, in send
+    raise RuntimeError("Start mismatch after stationary R4 approach check")
+RuntimeError: Start mismatch after stationary R4 approach check

@@ -1,0 +1,135 @@
+[36m==>[0m Lab 8: Multi-agent path planning
+[36m==>[0m Command: [33mlocalise[0m
+
+Configuration: /home/msc_iot/lab8-extension.X7bPrDFo/.env
+Simulation robots: config/extension_robots.yaml
+Map: /home/msc_iot/lab8-extension.X7bPrDFo/maps/arena.yaml
+
+[36mROS variables:[0m
+  ROS_DOMAIN_ID: [33m116[0m (source: .env)
+  USE_SIM_TIME: [33mtrue[0m (source: .env)
+  ROS_LOCALHOST_ONLY: [33m1[0m (source: .env)
+  GUI: [33mfalse[0m (source: command line)
+  CAMERA: [33mfalse[0m (source: command line)
+  DEMO: [33mconcurrent[0m (source: Makefile default)
+
+[INFO] [launch]: All log files can be found below /home/msc_iot/.ros/log/2026-12-09-10-11-18-934342-MscIoT-18825
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [map_server-1]: process started with pid [18836]
+[INFO] [lifecycle_manager-2]: process started with pid [18838]
+[INFO] [amcl-3]: process started with pid [18840]
+[INFO] [lifecycle_manager-4]: process started with pid [18842]
+[INFO] [amcl-5]: process started with pid [18844]
+[INFO] [lifecycle_manager-6]: process started with pid [18846]
+[lifecycle_manager-2] [INFO] [1796829078.998598581] [lifecycle_manager_map]: Creating
+[lifecycle_manager-2] [INFO] [1796829079.001358399] [lifecycle_manager_map]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-6] [INFO] [1796829079.004234999] [tb_lab8_b.lifecycle_manager_localisation]: Creating
+[lifecycle_manager-6] [INFO] [1796829079.006853170] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[amcl-3] [INFO] [1796829079.011130054] [tb_lab8_a.amcl]: 
+[amcl-3] 	amcl lifecycle node launched. 
+[amcl-3] 	Waiting on external lifecycle transitions to activate
+[amcl-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-3] [INFO] [1796829079.011912853] [tb_lab8_a.amcl]: Creating
+[amcl-5] [INFO] [1796829079.014722165] [tb_lab8_b.amcl]: 
+[amcl-5] 	amcl lifecycle node launched. 
+[amcl-5] 	Waiting on external lifecycle transitions to activate
+[amcl-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-5] [INFO] [1796829079.015434210] [tb_lab8_b.amcl]: Creating
+[lifecycle_manager-4] [INFO] [1796829079.017251175] [tb_lab8_a.lifecycle_manager_localisation]: Creating
+[map_server-1] [INFO] [1796829079.018346750] [map_server]: 
+[map_server-1] 	map_server lifecycle node launched. 
+[map_server-1] 	Waiting on external lifecycle transitions to activate
+[map_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-1] [INFO] [1796829079.018409293] [map_server]: Creating
+[lifecycle_manager-4] [INFO] [1796829079.019569958] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-4] [INFO] [1796829079.022868981] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-4] [INFO] [1796829079.022910144] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-3] [INFO] [1796829079.023326769] [tb_lab8_a.amcl]: Configuring
+[amcl-3] [INFO] [1796829079.023403849] [tb_lab8_a.amcl]: initTransforms
+[amcl-3] [INFO] [1796829079.029481747] [tb_lab8_a.amcl]: initPubSub
+[amcl-3] [INFO] [1796829079.032302847] [tb_lab8_a.amcl]: Subscribed to map topic.
+[lifecycle_manager-4] [INFO] [1796829079.033997742] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mActivating amcl[0m[0m
+[amcl-3] [INFO] [1796829079.034083972] [tb_lab8_a.amcl]: Activating
+[amcl-3] [INFO] [1796829079.034111172] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1796829079.034185896] [tb_lab8_a.amcl]: Setting pose (0.000000): -3.000 -1.200 1.571
+[amcl-3] [INFO] [1796829079.035003604] [tb_lab8_a.amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-4] [INFO] [1796829079.036287045] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-2] [INFO] [1796829079.092449313] [lifecycle_manager_map]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-2] [INFO] [1796829079.092588794] [lifecycle_manager_map]: [34m[1mConfiguring map_server[0m[0m
+[lifecycle_manager-6] [INFO] [1796829079.172581788] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-6] [INFO] [1796829079.172678003] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-5] [INFO] [1796829079.173155736] [tb_lab8_b.amcl]: Configuring
+[amcl-5] [INFO] [1796829079.173302162] [tb_lab8_b.amcl]: initTransforms
+[amcl-5] [INFO] [1796829079.184773596] [tb_lab8_b.amcl]: initPubSub
+[amcl-5] [INFO] [1796829079.189683850] [tb_lab8_b.amcl]: Subscribed to map topic.
+[lifecycle_manager-6] [INFO] [1796829079.192071285] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mActivating amcl[0m[0m
+[amcl-5] [INFO] [1796829079.192207963] [tb_lab8_b.amcl]: Activating
+[amcl-5] [INFO] [1796829079.192237377] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1796829079.192322135] [tb_lab8_b.amcl]: Setting pose (1.600000): -0.500 1.300 -1.571
+[amcl-5] [INFO] [1796829079.193071241] [tb_lab8_b.amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-6] [INFO] [1796829079.194804810] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mManaged nodes are active[0m[0m
+[map_server-1] [INFO] [1796829079.241258926] [map_server]: Configuring
+[map_server-1] [INFO] [1796829079.241466032] [map_io]: Loading yaml file: /home/msc_iot/lab8-extension.X7bPrDFo/maps/arena.yaml
+[map_server-1] [INFO] [1796829079.242393571] [map_io]: resolution: 0.05
+[map_server-1] [INFO] [1796829079.242435531] [map_io]: origin[0]: -5.75
+[map_server-1] [INFO] [1796829079.242456051] [map_io]: origin[1]: -4.45
+[map_server-1] [INFO] [1796829079.242474146] [map_io]: origin[2]: 0
+[map_server-1] [INFO] [1796829079.242493529] [map_io]: free_thresh: 0.196
+[map_server-1] [INFO] [1796829079.242533487] [map_io]: occupied_thresh: 0.65
+[map_server-1] [INFO] [1796829079.242555259] [map_io]: mode: trinary
+[map_server-1] [INFO] [1796829079.242575149] [map_io]: negate: 0
+[map_server-1] [INFO] [1796829079.243078996] [map_io]: Loading image_file: /home/msc_iot/lab8-extension.X7bPrDFo/maps/arena.pgm
+[map_server-1] [INFO] [1796829079.251087892] [map_io]: Read map /home/msc_iot/lab8-extension.X7bPrDFo/maps/arena.pgm: 186 X 186 map @ 0.05 m/cell
+[lifecycle_manager-2] [INFO] [1796829079.256195606] [lifecycle_manager_map]: [34m[1mActivating map_server[0m[0m
+[map_server-1] [INFO] [1796829079.256336456] [map_server]: Activating
+[map_server-1] [INFO] [1796829079.256533029] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-5] [INFO] [1796829079.256755389] [tb_lab8_b.amcl]: Received a 186 X 186 map @ 0.050 m/pix
+[amcl-3] [INFO] [1796829079.256754328] [tb_lab8_a.amcl]: Received a 186 X 186 map @ 0.050 m/pix
+[lifecycle_manager-2] [INFO] [1796829079.258297307] [lifecycle_manager_map]: [34m[1mManaged nodes are active[0m[0m
+[amcl-5] [INFO] [1796829079.311812232] [tb_lab8_b.amcl]: createLaserObject
+[amcl-3] [INFO] [1796829079.315827179] [tb_lab8_a.amcl]: createLaserObject
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[amcl-3] [INFO] [1796829349.436998504] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-3] [INFO] [1796829349.437287762] [tb_lab8_a.amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-3] [INFO] [1796829349.437417627] [tb_lab8_a.amcl]: Deactivating
+[amcl-3] [INFO] [1796829349.437454632] [tb_lab8_a.amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [lifecycle_manager-6]: sending signal 'SIGINT' to process[lifecycle_manager-6]
+[INFO] [amcl-5]: sending signal 'SIGINT' to process[amcl-5]
+[INFO] [lifecycle_manager-4]: sending signal 'SIGINT' to process[lifecycle_manager-4]
+[INFO] [amcl-3]: sending signal 'SIGINT' to process[amcl-3]
+[INFO] [lifecycle_manager-2]: sending signal 'SIGINT' to process[lifecycle_manager-2]
+[ERROR] [lifecycle_manager-6]: process has died [pid 18846, exit code -2, cmd '/opt/ros/humble/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args -r __node:=lifecycle_manager_localisation -r __ns:=/tb_lab8_b --params-file /tmp/launch_params_bq7wf4kw'].
+[INFO] [map_server-1]: sending signal 'SIGINT' to process[map_server-1]
+[lifecycle_manager-6] [INFO] [1796829349.437024061] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-6] [INFO] [1796829349.437267002] [tb_lab8_b.lifecycle_manager_localisation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localisation)
+[lifecycle_manager-4] [INFO] [1796829349.437141214] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-4] [INFO] [1796829349.437413579] [tb_lab8_a.lifecycle_manager_localisation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localisation)
+[ERROR] [lifecycle_manager-4]: process has died [pid 18842, exit code -2, cmd '/opt/ros/humble/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args -r __node:=lifecycle_manager_localisation -r __ns:=/tb_lab8_a --params-file /tmp/launch_params_xg82wte9'].
+[map_server-1] [INFO] [1796829349.437169808] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-1] [INFO] [1796829349.437482859] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-1] [INFO] [1796829349.437707818] [map_server]: Deactivating
+[map_server-1] [INFO] [1796829349.437777663] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[amcl-5] [INFO] [1796829349.437161295] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-5] [INFO] [1796829349.437448906] [tb_lab8_b.amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-5] [INFO] [1796829349.437725042] [tb_lab8_b.amcl]: Deactivating
+[amcl-5] [INFO] [1796829349.437823056] [tb_lab8_b.amcl]: Destroying bond (amcl) to lifecycle manager.
+[lifecycle_manager-2] [INFO] [1796829349.437205496] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-2] [INFO] [1796829349.437423434] [lifecycle_manager_map]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_map)
+[lifecycle_manager-6] [INFO] [1796829349.442803006] [tb_lab8_b.lifecycle_manager_localisation]: Destroying lifecycle_manager_localisation
+[ERROR] [lifecycle_manager-2]: process has died [pid 18838, exit code -2, cmd '/opt/ros/humble/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args -r __node:=lifecycle_manager_map --params-file /tmp/launch_params_sgtxgqze'].
+[lifecycle_manager-4] [INFO] [1796829349.443215907] [tb_lab8_a.lifecycle_manager_localisation]: Destroying lifecycle_manager_localisation
+[lifecycle_manager-2] [INFO] [1796829349.443725311] [lifecycle_manager_map]: Destroying lifecycle_manager_map
+[amcl-3] [INFO] [1796829349.447657423] [tb_lab8_a.amcl]: Cleaning up
+[amcl-5] [INFO] [1796829349.447979531] [tb_lab8_b.amcl]: Cleaning up
+[map_server-1] [INFO] [1796829349.448013979] [map_server]: Cleaning up
+[map_server-1] [INFO] [1796829349.448061123] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[amcl-3] [INFO] [1796829349.450777943] [tb_lab8_a.amcl]: Destroying bond (amcl) to lifecycle manager.
+[amcl-5] [INFO] [1796829349.450914445] [tb_lab8_b.amcl]: Destroying bond (amcl) to lifecycle manager.
+[amcl-5] [INFO] [1796829349.451587475] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-1] [INFO] [1796829349.451200126] [map_server]: Destroying
+[amcl-3] [INFO] [1796829349.451687637] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [map_server-1]: process has died [pid 18836, exit code -2, cmd '/opt/ros/humble/lib/nav2_map_server/map_server --ros-args -r __node:=map_server --params-file /tmp/launch_params_58yr0691'].
+[amcl-5] [INFO] [1796829349.453609540] [tb_lab8_b.amcl]: Destroying
+[amcl-3] [INFO] [1796829349.454557013] [tb_lab8_a.amcl]: Destroying
+[INFO] [amcl-5]: process has finished cleanly [pid 18844]
+[INFO] [amcl-3]: process has finished cleanly [pid 18840]

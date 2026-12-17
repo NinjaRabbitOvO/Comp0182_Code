@@ -1,0 +1,223 @@
+{
+  "baseline": "gazebo-delayed-1796826925",
+  "limits": {
+    "speed_mps": 0.015,
+    "turn_radps": 0.05,
+    "error_m": 0.115
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "run": "results/gazebo-delayed-1796827467",
+      "status": "PRE_MOTION_FAILURE",
+      "returncode": 1,
+      "motion_run": null
+    },
+    {
+      "attempt": 2,
+      "run": "results/gazebo-delayed-1796827506",
+      "status": "PRE_MOTION_FAILURE",
+      "returncode": 1,
+      "motion_run": null
+    },
+    {
+      "attempt": 3,
+      "run": "results/gazebo-delayed-1796827637",
+      "status": "PASS",
+      "returncode": 0,
+      "motion_run": 1,
+      "final": "GAZEBO PASS: both goals confirmed; 20 moves; minimum observed separation 0.488 m; wall time 266.7 s",
+      "arrivals": 20,
+      "step4_peak": {
+        "speed_mps": 2.175435446210879e-05,
+        "turn_radps": 0.01731683557167807,
+        "error_m": 0.014718229027874249
+      },
+      "step4_order": [
+        "release A to (-1.5, -0.7000000000000002)",
+        "A arrival confirmed",
+        "release B to (-1.5, 0.2999999999999998)",
+        "B arrival confirmed"
+      ],
+      "bag_messages": 63320,
+      "all_A_hold_peak": {
+        "speed_mps": 0.0019750648841850883,
+        "turn_radps": 0.04949466768048011,
+        "error_m": 0.04381343617555219
+      },
+      "highest_A_threshold_fraction": {
+        "metric": "turn_radps",
+        "value": 0.04949466768048011,
+        "limit": 0.05,
+        "ratio": 0.9898933536096022,
+        "step": 8,
+        "phase": "release A",
+        "active": "",
+        "offset_s": 19.303391128,
+        "odom_ns": "181318000000"
+      }
+    },
+    {
+      "attempt": 4,
+      "run": "results/gazebo-delayed-1796827935",
+      "status": "PRE_MOTION_FAILURE",
+      "returncode": 1,
+      "motion_run": null
+    },
+    {
+      "attempt": 5,
+      "run": "results/gazebo-delayed-1796828068",
+      "status": "PASS",
+      "returncode": 0,
+      "motion_run": 2,
+      "final": "GAZEBO PASS: both goals confirmed; 20 moves; minimum observed separation 0.458 m; wall time 259.5 s",
+      "arrivals": 20,
+      "step4_peak": {
+        "speed_mps": 2.9530724847105586e-05,
+        "turn_radps": 0.0012756831139382875,
+        "error_m": 0.019849677194225576
+      },
+      "step4_order": [
+        "release A to (-1.5, -0.7000000000000002)",
+        "A arrival confirmed",
+        "release B to (-1.5, 0.2999999999999998)",
+        "B arrival confirmed"
+      ],
+      "bag_messages": 61726,
+      "all_A_hold_peak": {
+        "speed_mps": 0.00012608137526999585,
+        "turn_radps": 0.048309640495980896,
+        "error_m": 0.05540716593180356
+      },
+      "highest_A_threshold_fraction": {
+        "metric": "turn_radps",
+        "value": 0.048309640495980896,
+        "limit": 0.05,
+        "ratio": 0.9661928099196179,
+        "step": 7,
+        "phase": "release A",
+        "active": "",
+        "offset_s": 15.637195543,
+        "odom_ns": "159589000000"
+      }
+    },
+    {
+      "attempt": 6,
+      "run": "results/gazebo-delayed-1796828358",
+      "status": "PASS",
+      "returncode": 0,
+      "motion_run": 3,
+      "final": "GAZEBO PASS: both goals confirmed; 20 moves; minimum observed separation 0.493 m; wall time 259.2 s",
+      "arrivals": 20,
+      "step4_peak": {
+        "speed_mps": 0.0013598496220475196,
+        "turn_radps": 0.02012259550441631,
+        "error_m": 0.01295733964393396
+      },
+      "step4_order": [
+        "release A to (-1.5, -0.7000000000000002)",
+        "A arrival confirmed",
+        "release B to (-1.5, 0.2999999999999998)",
+        "B arrival confirmed"
+      ],
+      "bag_messages": 61662,
+      "all_A_hold_peak": {
+        "speed_mps": 0.0013598496220475196,
+        "turn_radps": 0.04485706775015459,
+        "error_m": 0.04109679805415272
+      },
+      "highest_A_threshold_fraction": {
+        "metric": "turn_radps",
+        "value": 0.04485706775015459,
+        "limit": 0.05,
+        "ratio": 0.8971413550030918,
+        "step": 8,
+        "phase": "release A",
+        "active": "",
+        "offset_s": 17.880131852,
+        "odom_ns": "177270000000"
+      }
+    },
+    {
+      "attempt": 7,
+      "run": "results/gazebo-delayed-1796828650",
+      "status": "PASS",
+      "returncode": 0,
+      "motion_run": 4,
+      "final": "GAZEBO PASS: both goals confirmed; 20 moves; minimum observed separation 0.488 m; wall time 262.2 s",
+      "arrivals": 20,
+      "step4_peak": {
+        "speed_mps": 0.00015662488217971126,
+        "turn_radps": 0.0023060746506972413,
+        "error_m": 0.04799718737769548
+      },
+      "step4_order": [
+        "release A to (-1.5, -0.7000000000000002)",
+        "A arrival confirmed",
+        "release B to (-1.5, 0.2999999999999998)",
+        "B arrival confirmed"
+      ],
+      "bag_messages": 62356,
+      "all_A_hold_peak": {
+        "speed_mps": 0.013342756562949034,
+        "turn_radps": 0.048451477179713605,
+        "error_m": 0.04799718737769548
+      },
+      "highest_A_threshold_fraction": {
+        "metric": "turn_radps",
+        "value": 0.048451477179713605,
+        "limit": 0.05,
+        "ratio": 0.9690295435942721,
+        "step": 10,
+        "phase": "release A",
+        "active": "",
+        "offset_s": 16.546965099,
+        "odom_ns": "233576000000"
+      }
+    },
+    {
+      "attempt": 8,
+      "run": "results/gazebo-delayed-1796828944",
+      "status": "PRE_MOTION_FAILURE",
+      "returncode": 1,
+      "motion_run": null
+    },
+    {
+      "attempt": 9,
+      "run": "results/gazebo-delayed-1796829075",
+      "status": "PASS",
+      "returncode": 0,
+      "motion_run": 5,
+      "final": "GAZEBO PASS: both goals confirmed; 20 moves; minimum observed separation 0.471 m; wall time 259.0 s",
+      "arrivals": 20,
+      "step4_peak": {
+        "speed_mps": 0.000130531694747092,
+        "turn_radps": 0.004122429166985293,
+        "error_m": 0.02621382519286474
+      },
+      "step4_order": [
+        "release A to (-1.5, -0.7000000000000002)",
+        "A arrival confirmed",
+        "release B to (-1.5, 0.2999999999999998)",
+        "B arrival confirmed"
+      ],
+      "bag_messages": 61578,
+      "all_A_hold_peak": {
+        "speed_mps": 0.001913261700027061,
+        "turn_radps": 0.04903984037324375,
+        "error_m": 0.04108108241907968
+      },
+      "highest_A_threshold_fraction": {
+        "metric": "turn_radps",
+        "value": 0.04903984037324375,
+        "limit": 0.05,
+        "ratio": 0.980796807464875,
+        "step": 11,
+        "phase": "release A",
+        "active": "",
+        "offset_s": 8.058420261,
+        "odom_ns": "254011000000"
+      }
+    }
+  ]
+}

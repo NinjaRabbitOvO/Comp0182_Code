@@ -1,0 +1,69 @@
+=================================================================
+M8.2.1 SCHEDULE EXECUTOR CORE
+=================================================================
+Agents: ('A', 'B')
+Makespan: 12
+Phases: 13
+Total moves: 20
+Total waits: 2
+Parked actions: 2
+Sum of costs: 22
+
+===== EXECUTION PHASES =====
+
+Step 00
+  Robot A | START  | (5, 6) -> (5, 6)
+  Robot B | START  | (10, 11) -> (10, 11)
+
+Step 01
+  Robot A | MOVE   | (5, 6) -> (5, 7)
+  Robot B | MOVE   | (10, 11) -> (10, 10)
+
+Step 02
+  Robot A | MOVE   | (5, 7) -> (6, 7)
+  Robot B | MOVE   | (10, 10) -> (9, 10)
+
+Step 03
+  Robot A | MOVE   | (6, 7) -> (7, 7)
+  Robot B | MOVE   | (9, 10) -> (8, 10)
+
+Step 04
+  Robot A | MOVE   | (7, 7) -> (8, 7)
+  Robot B | MOVE   | (8, 10) -> (8, 9)
+
+Step 05
+  Robot A | WAIT   | (8, 7) -> (8, 7)
+  Robot B | MOVE   | (8, 9) -> (8, 8)
+
+Step 06
+  Robot A | WAIT   | (8, 7) -> (8, 7)
+  Robot B | MOVE   | (8, 8) -> (7, 8)
+
+Step 07
+  Robot A | MOVE   | (8, 7) -> (8, 8)
+  Robot B | MOVE   | (7, 8) -> (6, 8)
+
+Step 08
+  Robot A | MOVE   | (8, 8) -> (9, 8)
+  Robot B | MOVE   | (6, 8) -> (6, 7)
+
+Step 09
+  Robot A | MOVE   | (9, 8) -> (10, 8)
+  Robot B | MOVE   | (6, 7) -> (5, 7)
+
+Step 10
+  Robot A | MOVE   | (10, 8) -> (10, 9)
+  Robot B | MOVE   | (5, 7) -> (5, 6)
+
+Step 11
+  Robot A | MOVE   | (10, 9) -> (10, 10)
+  Robot B | PARKED | (5, 6) -> (5, 6)
+
+Step 12
+  Robot A | MOVE   | (10, 10) -> (10, 11)
+  Robot B | PARKED | (5, 6) -> (5, 6)
+
+Initial state: READY
+Robot movement commands sent: 0
+
+M8.2.1 SCHEDULE INSPECTION: PASS

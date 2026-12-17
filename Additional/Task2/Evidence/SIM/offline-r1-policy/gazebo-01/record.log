@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/opt/ros/humble/bin/ros2", line 33, in <module>
+    sys.exit(load_entry_point('ros2cli==0.18.19', 'console_scripts', 'ros2')())
+  File "/opt/ros/humble/bin/ros2", line 22, in importlib_load_entry_point
+    for entry_point in distribution(dist_name).entry_points
+  File "/usr/lib/python3.10/importlib/metadata/__init__.py", line 969, in distribution
+    return Distribution.from_name(distribution_name)
+  File "/usr/lib/python3.10/importlib/metadata/__init__.py", line 548, in from_name
+    raise PackageNotFoundError(name)
+importlib.metadata.PackageNotFoundError: No package metadata was found for ros2cli

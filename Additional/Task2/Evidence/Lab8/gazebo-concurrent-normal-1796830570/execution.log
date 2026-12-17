@@ -1,0 +1,22 @@
+[INFO] [1796830583.938934923] [lab8_concurrent_executor]: PASS: both SIM navigation stacks ready
+[INFO] [1796830583.940725939] [lab8_concurrent_executor]: step 1: release A+B, swept gap 2.915 m
+[INFO] [1796830593.517479449] [lab8_concurrent_executor]: step 1: A+B arrival confirmed
+[INFO] [1796830593.546148016] [lab8_concurrent_executor]: step 2: release A+B, swept gap 2.121 m
+Traceback (most recent call last):
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 249, in <module>
+    main()
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 243, in main
+    run_live(paths, radius, guard, delay, csv.writer(stream))
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 188, in run_live
+    execute(paths, node, guard, delay, node.get_logger().info)
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 72, in execute
+    driver.move(step, segments, held)
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 179, in move
+    self.phase(segments)
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/dispatch.py", line 241, in phase
+    self.wait(
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/dispatch.py", line 130, in wait
+    self.check_motion()
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/scripts/execute_concurrent_schedule.py", line 153, in check_motion
+    raise RuntimeError(f"{name} left its concurrent path allowance")
+RuntimeError: B left its concurrent path allowance

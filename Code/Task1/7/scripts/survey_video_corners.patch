@@ -1,0 +1,99 @@
+--- a/decoding/include/ros_video_decoder/aruco/processor.hpp
++++ b/decoding/include/ros_video_decoder/aruco/processor.hpp
+@@ -67,6 +67,7 @@
+         std::string m_lastFrameId;
+ 
+         std::vector<int> m_ids;
++        std::vector<std::vector<cv::Point2f>> m_corners;
+         std::vector<std::optional<std::string>> m_labels;
+         Image::ConstSharedPtr m_lastImage;
+ 
+--- a/decoding/src/aruco_processor.cpp
++++ b/decoding/src/aruco_processor.cpp
+@@ -130,6 +130,7 @@
+         m_reason = std::move(reason);
+         m_ids.clear();
+         m_labels.clear();
++        m_corners.clear();
+     }
+ 
+     void ArucoProcessor::updateClock(std::int64_t now_ns) {
+@@ -178,6 +179,15 @@
+         auto labels = json::array();
+         for (const auto& label : m_labels) {
+             labels.push_back(label ? json(*label) : json(nullptr));
++        }
++
++        auto marker_corners = json::array();
++        for (const auto& marker : m_corners) {
++            auto pixels = json::array();
++            for (const auto& point : marker) {
++                pixels.push_back({point.x, point.y});
++            }
++            marker_corners.push_back(std::move(pixels));
+         }
+ 
+         const auto received_age = m_arrival
+@@ -195,6 +205,7 @@
+                     {"image_height", m_height},
+                     {"ids", m_ids},
+                     {"labels", labels},
++                    {"marker_corners", marker_corners},
+                     {"status", m_status},
+                     {"reason", m_reason},
+                     {"received_count", m_receivedCount},
+@@ -227,6 +238,7 @@
+         const auto stamp = static_cast<std::int64_t>(frame->header.stamp.sec) * 1000000000
+             + frame->header.stamp.nanosec;
+         std::vector<int> ids;
++        std::vector<std::vector<cv::Point2f>> corners;
+         std::vector<std::optional<std::string>> labels;
+         Image::ConstSharedPtr annotated;
+         std::string error;
+@@ -237,7 +249,6 @@
+         } else {
+             try {
+                 const auto bgr = cv_bridge::toCvShare(frame, "bgr8");
+-                std::vector<std::vector<cv::Point2f>> corners;
+                 cv::aruco::detectMarkers(
+                     bgr->image, m_config.m_dictionary, corners, ids, m_parameters
+                 );
+@@ -300,6 +311,7 @@
+ 
+         m_ids = std::move(ids);
+         m_labels = std::move(labels);
++        m_corners = std::move(corners);
+         m_lastStamp = stamp;
+         m_lastFrameId = m_frameId;
+         m_status = m_ids.empty() ? "NO_MARKER" : "LIVE";
+--- a/decoding/test/test_aruco_processor.cpp
++++ b/decoding/test/test_aruco_processor.cpp
+@@ -139,6 +139,13 @@
+         EXPECT_EQ(observation.at("source_stamp_ns").get<std::int64_t>(), stamp);
+         EXPECT_EQ(observation.at("clock_now_ns").get<std::int64_t>(), stamp + 1);
+         EXPECT_EQ(observation.at("ids"), json::array({7}));
++        const auto& corners = observation.at("marker_corners");
++        ASSERT_EQ(corners.size(), 1u);
++        ASSERT_EQ(corners[0].size(), 4u);
++        for (const auto& point : corners[0]) {
++            ASSERT_EQ(point.size(), 2u);
++            EXPECT_TRUE(point[0].is_number() && point[1].is_number());
++        }
+         EXPECT_EQ(observation.at("labels"), json::array({"dock"}));
+ 
+         const auto unknown = processor.receive(
+@@ -177,6 +184,7 @@
+         EXPECT_EQ(cleared.at("status"), "STALE");
+         EXPECT_EQ(cleared.at("ids"), json::array());
+         EXPECT_EQ(cleared.at("labels"), json::array());
++        EXPECT_EQ(cleared.at("marker_corners"), json::array());
+         ASSERT_TRUE(stale.m_image);
+         ASSERT_EQ(stale.m_image->data.size(), first->data.size());
+         EXPECT_TRUE(std::all_of(stale.m_image->data.begin(), stale.m_image->data.end(),
+@@ -256,5 +264,6 @@
+         ASSERT_TRUE(next.m_image);
+         ASSERT_TRUE(next.m_observations);
+         EXPECT_EQ(json::parse(*next.m_observations).at("status"), "NO_MARKER");
++        EXPECT_EQ(json::parse(*next.m_observations).at("marker_corners"), json::array());
+     }
+ } // namespace ros_video_decoder

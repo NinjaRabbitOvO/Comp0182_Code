@@ -1,0 +1,22 @@
+[INFO] [1796948702.446677180] [lab8_schedule_executor]: PASS: both SIM navigation stacks ready
+[INFO] [1796948702.466634826] [lab8_schedule_executor]: step 1: A wait at (2.271770726551832, 1.7279180662681786)
+[INFO] [1796948702.479516424] [lab8_schedule_executor]: step 1: release B to (1.1500000000000001, 1.2750000000000001)
+[INFO] [1796948717.578079880] [lab8_schedule_executor]: step 1: B arrival confirmed
+[INFO] [1796948717.591505718] [lab8_schedule_executor]: step 2: B wait at (1.1500000000000001, 1.2750000000000001)
+[INFO] [1796948717.605273079] [lab8_schedule_executor]: step 2: release A to (2.0500000000000003, 1.725)
+[ERROR] [1796948747.024488383] [lab8_schedule_executor]: A target=(2.0500000000000003, 1.725), TF=(2.0513224971047226, 1.744690137233427), odometry (received, speed, stamp, turn)=(1849.726159237, 2.5052442941514013e-09, 686640000000, 6.349364958734067e-07)
+[ERROR] [1796948747.033506839] [lab8_schedule_executor]: B target=(1.1500000000000001, 1.2750000000000001), TF=(1.1476400574766665, 1.2733321505579467), odometry (received, speed, stamp, turn)=(1849.696179254, 4.6529606327426595e-08, 686610000000, 3.633534802052189e-07)
+Traceback (most recent call last):
+  File "/lab8/scripts/execute_schedule.py", line 245, in <module>
+    main()
+  File "/lab8/scripts/execute_schedule.py", line 241, in main
+    run_live(paths, radius, required, delay, trace, field=field, trajectory=trajectory)
+  File "/lab8/scripts/execute_schedule.py", line 149, in run_live
+    execute(paths, node, required, delay, node.get_logger().info)
+  File "/lab8/scripts/schedule_motion.py", line 55, in execute
+    actual = driver.settle(expected)
+  File "/lab8/scripts/execute_schedule.py", line 106, in settle
+    self.wait(arrived, 8, "fresh stopped feedback at both targets", monitor=True)
+  File "/lab8/scripts/dispatch.py", line 134, in wait
+    raise RuntimeError(f"Timed out: {label}")
+RuntimeError: Timed out: fresh stopped feedback at both targets

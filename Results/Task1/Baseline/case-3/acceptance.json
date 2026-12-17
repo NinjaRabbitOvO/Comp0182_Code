@@ -1,0 +1,100 @@
+{
+  "case": {
+    "case": 3,
+    "spawn_room": "R8",
+    "spawn_pose": [
+      2.29,
+      0.57,
+      1.5707963267948966
+    ],
+    "expected": {
+      "R3": {
+        "id": 7,
+        "fruit": "banana",
+        "wall": "N"
+      },
+      "R6": {
+        "id": 23,
+        "fruit": "apple",
+        "wall": "W"
+      },
+      "R1": {
+        "id": 42,
+        "fruit": "strawberry",
+        "wall": "W"
+      }
+    },
+    "target": "banana",
+    "target_room": "R3",
+    "domain": 83,
+    "port": 11783
+  },
+  "visits": {
+    "R7": [
+      1.64238,
+      0.798821
+    ],
+    "R8": [
+      2.74742,
+      0.450788
+    ],
+    "R5": [
+      2.68983,
+      1.8107
+    ],
+    "R3": [
+      2.27158,
+      2.22328
+    ],
+    "R2": [
+      1.56371,
+      2.19882
+    ],
+    "R4": [
+      0.528066,
+      1.81629
+    ],
+    "R1": [
+      0.696362,
+      2.48009
+    ],
+    "R6": [
+      0.689861,
+      0.59852
+    ]
+  },
+  "state": "parked",
+  "passed": false,
+  "spawn": [
+    2.29,
+    0.570004
+  ],
+  "actual": {
+    "R1": [
+      42,
+      "strawberry"
+    ],
+    "R3": [
+      7,
+      "banana"
+    ],
+    "R6": [
+      23,
+      "apple"
+    ]
+  },
+  "final_room": "R3",
+  "final_xy": [
+    2.26902,
+    2.45192
+  ],
+  "rest_xy": [
+    2.26901,
+    2.45192
+  ],
+  "displacement": 9.999999999621423e-06,
+  "parking_waits": 0,
+  "edge_retries": 0,
+  "door_probes": 0,
+  "deferred": 0
+}

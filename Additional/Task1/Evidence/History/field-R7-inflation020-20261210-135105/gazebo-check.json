@@ -1,0 +1,208 @@
+{
+  "world": "maps/field-320x300/field.world",
+  "world_sha256": "6085c37f57c1d15349e2f76ab197234dd9b37d2c9e8691e36a4ea6fc871124a7",
+  "requested_start": [
+    1.6,
+    0.57,
+    1.5707963267948966
+  ],
+  "nav_git_blob": "d9a835232098b1c15f118a8aa2b4ea7c51506658",
+  "target": "strawberry",
+  "expected": {
+    "R1": [
+      "banana",
+      7
+    ],
+    "R2": [
+      "apple",
+      23
+    ],
+    "R3": [
+      "strawberry",
+      42
+    ]
+  },
+  "visits": [
+    {
+      "room": "R5",
+      "label": "no sign confirmed",
+      "log_stamp": "1796910718.312802122",
+      "gazebo_xy": [
+        2.65163,
+        1.5004
+      ],
+      "inside": true
+    },
+    {
+      "room": "R3",
+      "label": "strawberry",
+      "log_stamp": "1796910748.681233862",
+      "gazebo_xy": [
+        2.43659,
+        2.4698
+      ],
+      "inside": true
+    },
+    {
+      "room": "R2",
+      "label": "apple",
+      "log_stamp": "1796910787.997471559",
+      "gazebo_xy": [
+        1.6013,
+        2.47106
+      ],
+      "inside": true
+    },
+    {
+      "room": "R1",
+      "label": "banana",
+      "log_stamp": "1796910824.461578040",
+      "gazebo_xy": [
+        0.868866,
+        2.42171
+      ],
+      "inside": true
+    },
+    {
+      "room": "R6",
+      "label": "no sign confirmed",
+      "log_stamp": "1796910885.913900917",
+      "gazebo_xy": [
+        0.732401,
+        0.59938
+      ],
+      "inside": true
+    },
+    {
+      "room": "R7",
+      "label": "no sign confirmed",
+      "log_stamp": "1796910923.486377983",
+      "gazebo_xy": [
+        1.58628,
+        0.608698
+      ],
+      "inside": true
+    },
+    {
+      "room": "R8",
+      "label": "no sign confirmed",
+      "log_stamp": "1796910959.906148522",
+      "gazebo_xy": [
+        2.45643,
+        0.605463
+      ],
+      "inside": true
+    },
+    {
+      "room": "R4",
+      "label": "no sign confirmed",
+      "log_stamp": "1796911008.483183748",
+      "gazebo_xy": [
+        0.476969,
+        1.81494
+      ],
+      "inside": true
+    }
+  ],
+  "passed": true,
+  "simulation_overrides": {
+    "body_radius_m": 0.09,
+    "body_half_length_m": 0.11,
+    "path_lookahead_m": 0.2,
+    "obstacle_cost_radius_m": 0.2,
+    "slowdown_distance_m": 0.2
+  },
+  "spawn_world": [
+    1.6,
+    0.570004,
+    0.008556,
+    2e-06,
+    0.000361,
+    1.5708
+  ],
+  "planning_grid_resolution_m": 0.02500000037252903,
+  "gazebo_update_rate_hz": 1600,
+  "gazebo_step_s": 0.001,
+  "survey_exit": 0,
+  "state": "parked",
+  "error": null,
+  "target_room": "R3",
+  "detected": {
+    "R1": [
+      "banana",
+      7,
+      11
+    ],
+    "R2": [
+      "apple",
+      23,
+      6
+    ],
+    "R3": [
+      "strawberry",
+      42,
+      11
+    ]
+  },
+  "scanned": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8"
+  ],
+  "final_world_xy": [
+    2.49532,
+    2.45745
+  ],
+  "one_second_later_xy": [
+    2.49532,
+    2.45745
+  ],
+  "stationary_drift_m": 0.0,
+  "final_inside_R3": true,
+  "result": "20261210-135120-934574",
+  "parking_event_order": [
+    {
+      "state": "survey_complete",
+      "stamp_ns": 549000000000,
+      "signed_rooms": {
+        "R1": "banana",
+        "R2": "apple",
+        "R3": "strawberry"
+      }
+    },
+    {
+      "state": "parked",
+      "stamp_ns": 585200000000,
+      "signed_rooms": {
+        "R1": "banana",
+        "R2": "apple",
+        "R3": "strawberry"
+      }
+    }
+  ],
+  "velocities": {
+    "/cmd_vel_nav": {
+      "messages": 4315,
+      "reverse": 0,
+      "min_mps": 0.0,
+      "max_mps": 0.18
+    },
+    "/cmd_vel_smoothed": {
+      "messages": 7060,
+      "reverse": 0,
+      "min_mps": 0.0,
+      "max_mps": 0.18
+    },
+    "/tb_112/cmd_vel": {
+      "messages": 7060,
+      "reverse": 0,
+      "min_mps": 0.0,
+      "max_mps": 0.18
+    }
+  }
+}

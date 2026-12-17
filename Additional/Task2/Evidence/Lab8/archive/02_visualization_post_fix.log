@@ -1,0 +1,87 @@
+======================================================================
+M7.5 SCIENTIFIC VISUALIZATION V1.0
+======================================================================
+Root: /home/msc_iot/group36_ws/Lab8
+NumPy: 1.21.5
+Matplotlib: 3.5.1
+
+===== INITIAL INTEGRITY CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+
+===== DATASET LOADING =====
+PASS: 01_stress_results.csv | 54 rows
+PASS: 02_scalability_samples.csv | 70 rows
+PASS: 02_scalability_summary.csv | 7 rows
+PASS: 03_clearance_samples.csv | 240 rows
+PASS: 03_clearance_summary.csv | 80 rows
+PASS: 03_clearance_boundaries.csv | 12 rows
+PASS: 04_budget_samples.csv | 270 rows
+PASS: 04_budget_summary.csv | 90 rows
+PASS: 04_budget_thresholds.csv | 10 rows
+PASS: 04_budget_recovery.csv | 10 rows
+
+===== STATUS VALIDATION =====
+PASS: stress | {'SOLVED': 27, 'SEARCH_LIMIT': 27}
+PASS: scale_samples | {'SOLVED': 70}
+PASS: clearance_samples | {'SOLVED': 201, 'SEARCH_LIMIT': 39}
+PASS: budget_samples | {'SOLVED': 123, 'SEARCH_LIMIT': 135, 'TIMEOUT': 12}
+
+===== M7.1 STRESS FIGURES =====
+PASS: Fig09_Stress_Outcome_Matrix | PNG + SVG
+PASS: Fig10_Stress_Runtime | PNG + SVG
+
+===== M7.2 SCALABILITY FIGURES =====
+PASS: Fig11_Scalability_Runtime | PNG + SVG
+PASS: Fig12_Scalability_Search_Complexity | PNG + SVG
+PASS: Fig13_Scalability_Solution_Quality | PNG + SVG
+
+===== M7.3 CLEARANCE FIGURES =====
+PASS: Fig14_Clearance_Solved_Rate | PNG + SVG
+PASS: Fig15_Clearance_Solution_Cost | PNG + SVG
+PASS: Fig16_Clearance_Computational_Cost | PNG + SVG
+PASS: Fig17_Geometric_Boundary_Sensitivity | PNG + SVG
+
+===== M7.4 SEARCH BUDGET FIGURES =====
+PASS: Fig18_Search_Budget_Outcome_Matrix | PNG + SVG
+PASS: Fig19_Search_Budget_Solved_Rate | PNG + SVG
+PASS: Fig20_First_Successful_Budget | PNG + SVG
+PASS: Fig21_Budget_Runtime_Timeout | PNG + SVG
+PASS: Fig22_Unresolved_Case_Search_Growth | PNG + SVG
+
+===== FIGURE INTEGRITY CHECK =====
+PASS: Fig09_Stress_Outcome_Matrix
+PASS: Fig10_Stress_Runtime
+PASS: Fig11_Scalability_Runtime
+PASS: Fig12_Scalability_Search_Complexity
+PASS: Fig13_Scalability_Solution_Quality
+PASS: Fig14_Clearance_Solved_Rate
+PASS: Fig15_Clearance_Solution_Cost
+PASS: Fig16_Clearance_Computational_Cost
+PASS: Fig17_Geometric_Boundary_Sensitivity
+PASS: Fig18_Search_Budget_Outcome_Matrix
+PASS: Fig19_Search_Budget_Solved_Rate
+PASS: Fig20_First_Successful_Budget
+PASS: Fig21_Budget_Runtime_Timeout
+PASS: Fig22_Unresolved_Case_Search_Growth
+
+===== PROTECTED FILE CHECK =====
+PASS: exercises/space_time_astar.py
+PASS: exercises/conflicts.py
+PASS: exercises/cbs.py
+PASS: results/schedule.json
+PASS: results/verification/04_performance_summary.json
+PASS: Protected files unchanged
+
+===== FINAL SUMMARY =====
+Figures: 14
+PNG files: 14
+SVG files: 14
+Total files: 28
+Output: /home/msc_iot/group36_ws/Lab8/results/m7/figures
+Manifest: /home/msc_iot/group36_ws/Lab8/results/m7/05_figure_manifest.json
+
+M7 SCIENTIFIC VISUALIZATION: PASS

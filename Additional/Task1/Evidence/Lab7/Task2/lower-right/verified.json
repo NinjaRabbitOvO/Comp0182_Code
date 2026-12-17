@@ -1,0 +1,80 @@
+{
+  "case": "lower-right",
+  "measured_start": {
+    "tf_map_pose": [
+      1.8971472134690148,
+      0.1516736563354733,
+      -2.8870845159081453
+    ],
+    "odom_sim_s": 12.275
+  },
+  "stops": [
+    {
+      "room": "room_1",
+      "id": 23,
+      "label": "apple",
+      "tf_map_pose": [
+        -2.518,
+        -0.234,
+        2.506
+      ],
+      "frames_ns": [
+        58988000000,
+        59056000000,
+        59255000000
+      ]
+    },
+    {
+      "room": "room_2",
+      "id": 7,
+      "label": "banana",
+      "tf_map_pose": [
+        -1.456,
+        0.497,
+        2.244
+      ],
+      "frames_ns": [
+        86056000000,
+        86188000000,
+        86255000000
+      ]
+    },
+    {
+      "room": "room_3",
+      "id": 42,
+      "label": "strawberry",
+      "tf_map_pose": [
+        -0.577,
+        1.562,
+        2.227
+      ],
+      "frames_ns": [
+        115588000000,
+        115655000000,
+        115722000000
+      ]
+    }
+  ],
+  "parking": {
+    "room": "room_2",
+    "tf_map_pose": [
+      -2.386,
+      1.567,
+      2.226
+    ],
+    "position_error_m": 0.089,
+    "heading_error_rad": 0.148
+  },
+  "stationary": {
+    "tf_map_pose": [
+      -2.3861310180983684,
+      1.5667615466282925,
+      2.229563551892407
+    ],
+    "odom_start_s": 144.739,
+    "odom_end_s": 144.977,
+    "max_linear_mps": 1.3168651880339695e-05,
+    "max_angular_radps": 0.0010404117692397138
+  },
+  "elapsed_wall_s": 137.6
+}

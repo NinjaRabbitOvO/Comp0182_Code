@@ -1,0 +1,118 @@
+{
+  "localization": "AMCL only",
+  "tf_authority_ok": true,
+  "map_to_odom_publishers": {
+    "A": {
+      "/tb_lab8_a/amcl": 233
+    },
+    "B": {
+      "/tb_lab8_b/amcl": 234
+    }
+  },
+  "resumed": false,
+  "replans_after_start": 0,
+  "executor_exit": 1,
+  "planned_releases": 6,
+  "confirmed_releases": 1,
+  "last_release": {
+    "index": 2,
+    "phase": "CBS route section",
+    "move": "A",
+    "hold": "B",
+    "start": [
+      2.2750000000000004,
+      1.23
+    ],
+    "end": [
+      0.9250000000000003,
+      1.23
+    ],
+    "parked": [
+      0.9250000000000372,
+      2.4450000735795667
+    ],
+    "gap_m": 1.2150000735795667,
+    "wall_m": 0.2250000000000003
+  },
+  "exchange_completed_by_executor": false,
+  "both_true_ends_within_tolerance": false,
+  "both_ends_within_peer_true_start_tolerance": false,
+  "stop_reason": "RuntimeError: Map TF centre/wall clearance 0.2119 m below 0.2121 m",
+  "hold_violation": null,
+  "limits": {
+    "stopped_goal_m": 0.055,
+    "nav2_goal_m": 0.03,
+    "final_nav_goal_m": 0.02,
+    "stopped_turn_radps": 0.08,
+    "settle_duration_s": 0.4,
+    "centre_guard_m": 0.44426406871192853,
+    "footprint_radius_m": 0.21213203435596426,
+    "cbs_tracking_margin_m": 0.06
+  },
+  "planned_min_centre_m": 0.54,
+  "truth_min_centre_m": 1.7128893473339548,
+  "truth_min_at_sim_s": 49.673,
+  "truth_closest_poses_m": {
+    "A": [
+      2.115550593047875,
+      1.2134407783480732
+    ],
+    "B": [
+      0.9249953535478639,
+      2.444930988584928
+    ]
+  },
+  "truth_synchronized_samples": 2057,
+  "truth_max_paired_sample_gap_s": 0.01899999999999835,
+  "recorded_execution_sim_s": 28.0,
+  "amcl_min_centre_m": 1.7411797324438032,
+  "truth_guard_met": true,
+  "robots": {
+    "A": {
+      "target_m": [
+        0.9250000000000372,
+        2.4450000735795667
+      ],
+      "amcl_end_m": [
+        2.123981041485389,
+        1.195369364741839
+      ],
+      "gazebo_end_m": [
+        2.1156376509402377,
+        1.2134384345589808
+      ],
+      "amcl_target_error_m": 1.7318003482825557,
+      "gazebo_target_error_m": 1.7129979820605368,
+      "gazebo_error_to_peer_true_start_m": 1.7129570363160647,
+      "end_localization_error_m": 0.019902347847569717,
+      "stop_samples": 60,
+      "max_stopped_speed_mps": 7.420977992310564e-08,
+      "gazebo_min_centre_to_wall_m": 0.22327974854598762,
+      "min_sampled_footprint_wall_clearance_lower_bound_m": 0.03394839465896926,
+      "truth_yaw_samples": 2057
+    },
+    "B": {
+      "target_m": [
+        2.2750000000001807,
+        0.689999915025321
+      ],
+      "amcl_end_m": [
+        0.9249999999993849,
+        2.445000326141901
+      ],
+      "gazebo_end_m": [
+        0.924995335722727,
+        2.4449294525942133
+      ],
+      "amcl_target_error_m": 2.2141649538870207,
+      "gazebo_target_error_m": 2.214111622164214,
+      "gazebo_error_to_peer_true_start_m": 2.214065725370214,
+      "end_localization_error_m": 7.102686279541386e-05,
+      "stop_samples": 60,
+      "max_stopped_speed_mps": 7.188940205810076e-08,
+      "gazebo_min_centre_to_wall_m": 0.22500457007794739,
+      "min_sampled_footprint_wall_clearance_lower_bound_m": 0.07500381633364397,
+      "truth_yaw_samples": 2057
+    }
+  }
+}

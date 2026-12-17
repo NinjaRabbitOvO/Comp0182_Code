@@ -1,0 +1,63 @@
+============================================================
+M7 STRESS TEST PREFLIGHT V1.0
+============================================================
+Time: 2026-12-03T08:26:59.549977
+Root: /home/msc_iot/group36_ws/Lab8
+Python: 3.10.12
+Platform: Linux-6.8.0-149-generic-x86_64-with-glibc2.35
+
+===== CORE FILE INTEGRITY =====
+PASS: File exists: exercises/space_time_astar.py
+PASS: File exists: exercises/conflicts.py
+PASS: File exists: exercises/cbs.py
+PASS: File exists: results/schedule.json
+PASS: File exists: results/verification/04_performance_summary.json
+
+===== API SIGNATURES =====
+Grid(width: 'int', height: 'int', costs: 'tuple[int, ...]', resolution: 'float' = 1.0, origin: 'object' = <factory>, frame_id: 'str' = 'planning_grid', allow_diagonals: 'bool' = False) -> None
+Grid.as_costmap(self, resolution=None, origin=None)
+checked_grid(costmap)
+CBS(nav2_cost_map: 'Costmap', starts: 'dict[str, Cell]', goals: 'dict[str, Cell]', low_level: 'Callable[..., Path]', max_expansions: 'int' = 10000, min_separation_m: 'float' = 0.0) -> None
+CBS.plan(self) -> 'dict[str, Path] | None'
+CBS.root_node(self) -> 'CBSNode | None'
+CBS.replan_child(self, parent: 'CBSNode', alternative: 'AgentRule') -> 'CBSNode | None'
+space_time_a_star(*, nav2_cost_map: 'Costmap', start_point: 'Cell', goal_point: 'Cell', vertex_constraints: 'tuple[VertexConstraint, ...]' = (), edge_constraints: 'tuple[EdgeConstraint, ...]' = ()) -> 'list[Cell]'
+detect_conflict(paths: 'dict[str, Path]', *, step_m: 'float', min_separation_m: 'float' = 0.0) -> 'Conflict | None'
+validate_path(grid, start, goal, path, *, allow_wait=False, vertices=(), edges=())
+load_case(map_file=PosixPath('/home/msc_iot/group36_ws/Lab8/maps/arena.yaml'), case_file=PosixPath('/home/msc_iot/group36_ws/Lab8/config/endpoints.yaml'))
+read_schedule(filename, scenario, *, independent=False)
+PASS: API signature inspection
+
+===== OFFICIAL PLANNING CASE =====
+PASS: Official costmap metadata
+PASS: Official costmap data
+PASS: Costmap dimensions
+  18 x 18
+PASS: Official grid resolution
+  0.5 m
+Free cells: 47
+Robots: 2
+
+===== COSTMAP ROUND-TRIP CHECK =====
+PASS: Round-trip dimensions
+PASS: Round-trip resolution
+PASS: Round-trip free cells
+PASS: Round-trip costmap data
+
+===== BASELINE REPRODUCTION =====
+PASS: CBS solution exists
+PASS: CBS solution is conflict-free
+PASS: Baseline SOC
+  22
+PASS: Baseline makespan
+  12
+PASS: Saved schedule reproduced
+
+===== PREFLIGHT SUMMARY =====
+Total checks: 19
+Passed: 19
+Failed: 0
+JSON: /home/msc_iot/group36_ws/Lab8/results/m7/00_preflight_summary.json
+Hashes: /home/msc_iot/group36_ws/Lab8/results/m7/00_protected_files.sha256
+
+M7 PREFLIGHT: PASS

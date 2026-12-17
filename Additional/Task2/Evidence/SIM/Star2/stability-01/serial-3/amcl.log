@@ -1,0 +1,246 @@
+[INFO] [launch]: All log files can be found below /home/student/.ros/log/2026-12-12-03-37-37-944299-de7a2938a402-183
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [map_server-1]: process started with pid [302]
+[INFO] [lifecycle_manager-2]: process started with pid [304]
+[INFO] [amcl-3]: process started with pid [306]
+[INFO] [lifecycle_manager-4]: process started with pid [308]
+[INFO] [amcl-5]: process started with pid [310]
+[INFO] [lifecycle_manager-6]: process started with pid [312]
+[lifecycle_manager-6] [INFO] [1797046658.221346321] [tb_lab8_b.lifecycle_manager_localisation]: Creating
+[lifecycle_manager-4] [INFO] [1797046658.224969869] [tb_lab8_a.lifecycle_manager_localisation]: Creating
+[lifecycle_manager-6] [INFO] [1797046658.227600831] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-4] [INFO] [1797046658.230832213] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[amcl-3] [INFO] [1797046658.237012668] [tb_lab8_a.amcl]: 
+[amcl-3] 	amcl lifecycle node launched. 
+[amcl-3] 	Waiting on external lifecycle transitions to activate
+[amcl-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-3] [INFO] [1797046658.237580019] [tb_lab8_a.amcl]: Creating
+[lifecycle_manager-2] [INFO] [1797046658.238984627] [lifecycle_manager_map]: Creating
+[lifecycle_manager-2] [INFO] [1797046658.243373765] [lifecycle_manager_map]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[map_server-1] [INFO] [1797046658.243074207] [map_server]: 
+[map_server-1] 	map_server lifecycle node launched. 
+[map_server-1] 	Waiting on external lifecycle transitions to activate
+[map_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-1] [INFO] [1797046658.243189781] [map_server]: Creating
+[amcl-5] [INFO] [1797046658.256580304] [tb_lab8_b.amcl]: 
+[amcl-5] 	amcl lifecycle node launched. 
+[amcl-5] 	Waiting on external lifecycle transitions to activate
+[amcl-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-5] [INFO] [1797046658.256880923] [tb_lab8_b.amcl]: Creating
+[lifecycle_manager-4] [INFO] [1797046658.286412412] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-4] [INFO] [1797046658.286452679] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mConfiguring amcl[0m[0m
+[lifecycle_manager-6] [INFO] [1797046658.294577366] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-6] [INFO] [1797046658.294656916] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mConfiguring amcl[0m[0m
+[lifecycle_manager-2] [INFO] [1797046658.297509689] [lifecycle_manager_map]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-2] [INFO] [1797046658.297545856] [lifecycle_manager_map]: [34m[1mConfiguring map_server[0m[0m
+[amcl-3] [INFO] [1797046659.284893188] [tb_lab8_a.amcl]: Configuring
+[amcl-3] [INFO] [1797046659.284964023] [tb_lab8_a.amcl]: initTransforms
+[amcl-5] [INFO] [1797046659.289241084] [tb_lab8_b.amcl]: Configuring
+[amcl-5] [INFO] [1797046659.289304512] [tb_lab8_b.amcl]: initTransforms
+[map_server-1] [INFO] [1797046659.292440418] [map_server]: Configuring
+[map_server-1] [INFO] [1797046659.292482332] [map_io]: Loading yaml file: /lab8/maps/field-320x300/field.yaml
+[amcl-3] [INFO] [1797046659.298047033] [tb_lab8_a.amcl]: initPubSub
+[amcl-3] [INFO] [1797046659.301939842] [tb_lab8_a.amcl]: Subscribed to map topic.
+[amcl-5] [INFO] [1797046659.301131029] [tb_lab8_b.amcl]: initPubSub
+[map_server-1] [INFO] [1797046659.306944920] [map_io]: resolution: 0.025
+[map_server-1] [INFO] [1797046659.306972000] [map_io]: origin[0]: -0.15
+[map_server-1] [INFO] [1797046659.306975051] [map_io]: origin[1]: -0.15
+[map_server-1] [INFO] [1797046659.306977275] [map_io]: origin[2]: 0
+[map_server-1] [INFO] [1797046659.306993289] [map_io]: free_thresh: 0.196
+[map_server-1] [INFO] [1797046659.306996908] [map_io]: occupied_thresh: 0.65
+[map_server-1] [INFO] [1797046659.306999702] [map_io]: mode: trinary
+[map_server-1] [INFO] [1797046659.307002644] [map_io]: negate: 0
+[lifecycle_manager-4] [INFO] [1797046659.307098540] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mActivating amcl[0m[0m
+[lifecycle_manager-4] [INFO] [1797046659.310364096] [tb_lab8_a.lifecycle_manager_localisation]: [34m[1mManaged nodes are active[0m[0m
+[map_server-1] [INFO] [1797046659.307174085] [map_io]: Loading image_file: /lab8/maps/field-320x300/field.pgm
+[amcl-3] [INFO] [1797046659.307470708] [tb_lab8_a.amcl]: Activating
+[amcl-3] [INFO] [1797046659.307494767] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046659.307536337] [tb_lab8_a.amcl]: Setting pose (2.000000): 2.298 0.784 1.498
+[amcl-3] [INFO] [1797046659.307772989] [tb_lab8_a.amcl]: Creating bond (amcl) to lifecycle manager.
+[amcl-5] [INFO] [1797046659.312712001] [tb_lab8_b.amcl]: Subscribed to map topic.
+[lifecycle_manager-6] [INFO] [1797046659.318043954] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mActivating amcl[0m[0m
+[amcl-5] [INFO] [1797046659.318232257] [tb_lab8_b.amcl]: Activating
+[amcl-5] [INFO] [1797046659.318290847] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046659.318334559] [tb_lab8_b.amcl]: Setting pose (2.000000): 0.925 2.265 -1.676
+[amcl-5] [INFO] [1797046659.318577724] [tb_lab8_b.amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-6] [INFO] [1797046659.321609559] [tb_lab8_b.lifecycle_manager_localisation]: [34m[1mManaged nodes are active[0m[0m
+[map_server-1] [INFO] [1797046659.330875451] [map_io]: Read map /lab8/maps/field-320x300/field.pgm: 140 X 132 map @ 0.025 m/cell
+[lifecycle_manager-2] [INFO] [1797046659.335374885] [lifecycle_manager_map]: [34m[1mActivating map_server[0m[0m
+[map_server-1] [INFO] [1797046659.335495220] [map_server]: Activating
+[map_server-1] [INFO] [1797046659.335635998] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-5] [INFO] [1797046659.335719295] [tb_lab8_b.amcl]: Received a 140 X 132 map @ 0.025 m/pix
+[amcl-3] [INFO] [1797046659.335728598] [tb_lab8_a.amcl]: Received a 140 X 132 map @ 0.025 m/pix
+[lifecycle_manager-2] [INFO] [1797046659.339316629] [lifecycle_manager_map]: [34m[1mManaged nodes are active[0m[0m
+[amcl-5] [INFO] [1797046659.422297721] [tb_lab8_b.amcl]: createLaserObject
+[amcl-3] [INFO] [1797046659.426299825] [tb_lab8_a.amcl]: createLaserObject
+[amcl-3] [INFO] [1797046668.092776001] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046668.092852529] [tb_lab8_a.amcl]: Setting pose (10.800000): 2.286 0.775 1.550
+[amcl-3] [INFO] [1797046671.504272012] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046671.504346105] [tb_lab8_a.amcl]: Setting pose (14.200000): 2.286 0.775 1.550
+[amcl-5] [INFO] [1797046678.100575106] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [WARN] [1797046678.100742706] [tb_lab8_b.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 20.800000 but the latest data is at time 20.799000, when looking up transform from frame [tb_lab8_b/base_footprint] to frame [tb_lab8_b/odom])
+[amcl-5] [INFO] [1797046678.100759057] [tb_lab8_b.amcl]: Setting pose (20.800000): 0.913 2.254 -1.623
+[amcl-3] [INFO] [1797046698.911897014] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [WARN] [1797046698.911983337] [tb_lab8_a.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 41.600000 but the latest data is at time 41.577000, when looking up transform from frame [tb_lab8_a/base_footprint] to frame [tb_lab8_a/odom])
+[amcl-3] [INFO] [1797046698.911992947] [tb_lab8_a.amcl]: Setting pose (41.600000): 2.274 1.008 1.559
+[amcl-5] [INFO] [1797046705.770450481] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046705.770559725] [tb_lab8_b.amcl]: Setting pose (48.400000): 0.914 1.981 -1.569
+[amcl-3] [INFO] [1797046725.780134225] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046725.780192044] [tb_lab8_a.amcl]: Setting pose (68.200000): 2.275 1.259 1.574
+[amcl-5] [INFO] [1797046732.453740094] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046732.453797806] [tb_lab8_b.amcl]: Setting pose (74.800000): 0.916 1.744 -1.565
+[amcl-3] [INFO] [1797046752.907456866] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [WARN] [1797046752.907534291] [tb_lab8_a.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 95.200000 but the latest data is at time 95.195000, when looking up transform from frame [tb_lab8_a/base_footprint] to frame [tb_lab8_a/odom])
+[amcl-3] [INFO] [1797046752.907543139] [tb_lab8_a.amcl]: Setting pose (95.200000): 2.276 1.501 1.572
+[amcl-3] [INFO] [1797046759.340522567] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046759.340570885] [tb_lab8_a.amcl]: Setting pose (101.600000): 2.276 1.501 2.019
+[amcl-3] [INFO] [1797046765.993084503] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046765.993203960] [tb_lab8_a.amcl]: Setting pose (108.200000): 2.276 1.500 2.495
+[amcl-3] [INFO] [1797046772.843085137] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046772.843132255] [tb_lab8_a.amcl]: Setting pose (115.000000): 2.277 1.500 2.991
+[amcl-3] [INFO] [1797046777.842029633] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046777.842148257] [tb_lab8_a.amcl]: Setting pose (120.000000): 2.278 1.500 3.127
+[amcl-5] [INFO] [1797046784.503473302] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046784.503548105] [tb_lab8_b.amcl]: Setting pose (126.600000): 0.987 1.506 -1.229
+[amcl-5] [INFO] [1797046791.307237747] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046791.307317404] [tb_lab8_b.amcl]: Setting pose (133.400000): 0.987 1.507 -0.735
+[amcl-5] [INFO] [1797046797.931070349] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046797.931121086] [tb_lab8_b.amcl]: Setting pose (140.000000): 0.985 1.508 -0.246
+[amcl-5] [INFO] [1797046803.522100237] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046803.522147823] [tb_lab8_b.amcl]: Setting pose (145.600000): 0.985 1.507 -0.009
+[amcl-3] [INFO] [1797046821.934294767] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046821.934355977] [tb_lab8_a.amcl]: Setting pose (164.000000): 2.036 1.497 -3.121
+[amcl-5] [INFO] [1797046834.751332834] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [WARN] [1797046834.751413951] [tb_lab8_b.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 176.800000 but the latest data is at time 176.791000, when looking up transform from frame [tb_lab8_b/base_footprint] to frame [tb_lab8_b/odom])
+[amcl-5] [INFO] [1797046834.751422563] [tb_lab8_b.amcl]: Setting pose (176.800000): 1.242 1.502 0.009
+[amcl-3] [INFO] [1797046840.964461464] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046840.964533352] [tb_lab8_a.amcl]: Setting pose (183.000000): 1.878 1.500 3.128
+[amcl-3] [INFO] [1797046847.384879682] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046847.384926502] [tb_lab8_a.amcl]: Setting pose (189.400000): 1.877 1.499 2.679
+[amcl-3] [INFO] [1797046854.179883859] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046854.179953422] [tb_lab8_a.amcl]: Setting pose (196.200000): 1.877 1.500 2.192
+[amcl-3] [INFO] [1797046860.823177682] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046860.823225044] [tb_lab8_a.amcl]: Setting pose (202.800000): 1.877 1.503 1.721
+[amcl-3] [INFO] [1797046866.020899443] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046866.020948585] [tb_lab8_a.amcl]: Setting pose (208.000000): 1.877 1.503 1.585
+[amcl-5] [INFO] [1797046872.426266704] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046872.426471000] [tb_lab8_b.amcl]: Setting pose (214.400000): 1.311 1.502 -0.013
+[amcl-5] [INFO] [1797046879.056021369] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046879.056070243] [tb_lab8_b.amcl]: Setting pose (221.000000): 1.312 1.501 -0.493
+[amcl-5] [INFO] [1797046885.063054541] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046885.063137034] [tb_lab8_b.amcl]: Setting pose (227.000000): 1.313 1.501 -0.865
+[amcl-5] [INFO] [1797046891.741989140] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046891.742164085] [tb_lab8_b.amcl]: Setting pose (233.600000): 1.312 1.499 -1.347
+[amcl-5] [INFO] [1797046897.126545214] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046897.126725705] [tb_lab8_b.amcl]: Setting pose (239.000000): 1.313 1.498 -1.556
+[amcl-3] [INFO] [1797046917.052797055] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046917.052863260] [tb_lab8_a.amcl]: Setting pose (258.800000): 1.875 1.742 1.566
+[amcl-3] [INFO] [1797046923.655273473] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046923.655348128] [tb_lab8_a.amcl]: Setting pose (265.400000): 1.875 1.741 2.048
+[amcl-3] [INFO] [1797046930.314611436] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046930.314661334] [tb_lab8_a.amcl]: Setting pose (272.000000): 1.876 1.740 2.534
+[amcl-3] [INFO] [1797046936.529189218] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046936.529239437] [tb_lab8_a.amcl]: Setting pose (278.200000): 1.877 1.739 2.950
+[amcl-3] [INFO] [1797046941.973684703] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046941.973762682] [tb_lab8_a.amcl]: Setting pose (283.600000): 1.877 1.740 3.129
+[amcl-5] [INFO] [1797046948.423650260] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046948.423712715] [tb_lab8_b.amcl]: Setting pose (290.000000): 1.316 1.267 -1.565
+[amcl-5] [INFO] [1797046955.085087508] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046955.085190456] [tb_lab8_b.amcl]: Setting pose (296.600000): 1.316 1.268 -1.085
+[amcl-5] [INFO] [1797046961.701278112] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046961.701336552] [tb_lab8_b.amcl]: Setting pose (303.200000): 1.315 1.269 -0.602
+[amcl-5] [INFO] [1797046968.282593557] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [WARN] [1797046968.282678641] [tb_lab8_b.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 309.800000 but the latest data is at time 309.799000, when looking up transform from frame [tb_lab8_b/base_footprint] to frame [tb_lab8_b/odom])
+[amcl-5] [INFO] [1797046968.282689344] [tb_lab8_b.amcl]: Setting pose (309.800000): 1.313 1.268 -0.113
+[amcl-5] [INFO] [1797046973.085928840] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [WARN] [1797046973.086000386] [tb_lab8_b.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 314.600000 but the latest data is at time 314.593000, when looking up transform from frame [tb_lab8_b/base_footprint] to frame [tb_lab8_b/odom])
+[amcl-5] [INFO] [1797046973.086008228] [tb_lab8_b.amcl]: Setting pose (314.600000): 1.313 1.269 -0.017
+[amcl-3] [INFO] [1797046993.009506356] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797046993.009570741] [tb_lab8_a.amcl]: Setting pose (334.400000): 1.642 1.739 3.139
+[amcl-5] [INFO] [1797046999.626326428] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797046999.626486283] [tb_lab8_b.amcl]: Setting pose (341.000000): 1.552 1.260 -0.011
+[amcl-3] [INFO] [1797047019.504032798] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047019.504153880] [tb_lab8_a.amcl]: Setting pose (360.800000): 1.402 1.740 -3.136
+[amcl-5] [INFO] [1797047026.100002508] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047026.100070465] [tb_lab8_b.amcl]: Setting pose (367.400000): 1.790 1.261 0.005
+[amcl-3] [INFO] [1797047032.922025712] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047032.922141339] [tb_lab8_a.amcl]: Setting pose (374.200000): 1.322 1.740 -3.140
+[amcl-3] [INFO] [1797047039.703892492] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [WARN] [1797047039.703978262] [tb_lab8_a.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 381.000000 but the latest data is at time 380.999000, when looking up transform from frame [tb_lab8_a/base_footprint] to frame [tb_lab8_a/odom])
+[amcl-3] [INFO] [1797047039.703988095] [tb_lab8_a.amcl]: Setting pose (381.000000): 1.323 1.740 -2.660
+[amcl-3] [INFO] [1797047046.321462631] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047046.321509628] [tb_lab8_a.amcl]: Setting pose (387.600000): 1.324 1.740 -2.176
+[amcl-3] [INFO] [1797047053.157224308] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047053.157279139] [tb_lab8_a.amcl]: Setting pose (394.400000): 1.324 1.743 -1.685
+[amcl-3] [INFO] [1797047058.123249469] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [WARN] [1797047058.123351418] [tb_lab8_a.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 399.400000 but the latest data is at time 399.393000, when looking up transform from frame [tb_lab8_a/base_footprint] to frame [tb_lab8_a/odom])
+[amcl-3] [INFO] [1797047058.123369273] [tb_lab8_a.amcl]: Setting pose (399.400000): 1.325 1.742 -1.587
+[amcl-5] [INFO] [1797047064.734223583] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [WARN] [1797047064.734335239] [tb_lab8_b.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 406.000000 but the latest data is at time 405.985000, when looking up transform from frame [tb_lab8_b/base_footprint] to frame [tb_lab8_b/odom])
+[amcl-5] [INFO] [1797047064.734349516] [tb_lab8_b.amcl]: Setting pose (406.000000): 1.871 1.261 -0.008
+[amcl-5] [INFO] [1797047071.405478131] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047071.405557163] [tb_lab8_b.amcl]: Setting pose (412.600000): 1.870 1.260 0.469
+[amcl-5] [INFO] [1797047078.236518529] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047078.236566977] [tb_lab8_b.amcl]: Setting pose (419.400000): 1.869 1.259 0.955
+[amcl-5] [INFO] [1797047084.846312587] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047084.846423372] [tb_lab8_b.amcl]: Setting pose (426.000000): 1.869 1.258 1.450
+[amcl-5] [INFO] [1797047089.882866436] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047089.882942209] [tb_lab8_b.amcl]: Setting pose (431.000000): 1.869 1.258 1.557
+[amcl-3] [INFO] [1797047109.806820231] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047109.806938763] [tb_lab8_a.amcl]: Setting pose (450.800000): 1.316 1.504 -1.576
+[amcl-3] [INFO] [1797047116.600305605] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047116.600387206] [tb_lab8_a.amcl]: Setting pose (457.600000): 1.316 1.502 -2.065
+[amcl-3] [INFO] [1797047123.210861596] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [WARN] [1797047123.210931949] [tb_lab8_a.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 464.200000 but the latest data is at time 464.197000, when looking up transform from frame [tb_lab8_a/base_footprint] to frame [tb_lab8_a/odom])
+[amcl-3] [INFO] [1797047123.210939361] [tb_lab8_a.amcl]: Setting pose (464.200000): 1.314 1.502 -2.547
+[amcl-3] [INFO] [1797047129.659671461] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047129.659726329] [tb_lab8_a.amcl]: Setting pose (470.600000): 1.313 1.502 -2.975
+[amcl-3] [INFO] [1797047134.875398896] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047134.875466219] [tb_lab8_a.amcl]: Setting pose (475.800000): 1.312 1.503 -3.125
+[amcl-5] [INFO] [1797047140.883675706] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047140.883746715] [tb_lab8_b.amcl]: Setting pose (481.800000): 1.874 1.496 1.570
+[amcl-5] [INFO] [1797047147.561686492] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047147.561747499] [tb_lab8_b.amcl]: Setting pose (488.400000): 1.875 1.496 1.077
+[amcl-5] [INFO] [1797047154.418746915] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047154.418798302] [tb_lab8_b.amcl]: Setting pose (495.200000): 1.876 1.498 0.589
+[amcl-5] [INFO] [1797047161.077002263] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047161.077050035] [tb_lab8_b.amcl]: Setting pose (501.800000): 1.878 1.497 0.103
+[amcl-5] [INFO] [1797047166.110878852] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047166.110991622] [tb_lab8_b.amcl]: Setting pose (506.800000): 1.878 1.497 0.016
+[amcl-5] [INFO] [1797047187.387347454] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047187.387420573] [tb_lab8_b.amcl]: Setting pose (528.000000): 2.109 1.499 0.004
+[amcl-3] [INFO] [1797047193.999668601] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047193.999900555] [tb_lab8_a.amcl]: Setting pose (534.600000): 1.067 1.500 3.132
+[amcl-3] [INFO] [1797047203.583643862] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047203.583724173] [tb_lab8_a.amcl]: Setting pose (544.200000): 0.996 1.501 -3.142
+[amcl-3] [INFO] [1797047210.206028481] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047210.206077175] [tb_lab8_a.amcl]: Setting pose (550.800000): 0.994 1.501 2.662
+[amcl-3] [INFO] [1797047216.814871504] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047216.814950631] [tb_lab8_a.amcl]: Setting pose (557.400000): 0.994 1.503 2.175
+[amcl-3] [INFO] [1797047222.814227896] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047222.814295546] [tb_lab8_a.amcl]: Setting pose (563.400000): 0.994 1.503 1.886
+[amcl-5] [INFO] [1797047229.435031022] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047229.435136045] [tb_lab8_b.amcl]: Setting pose (570.000000): 2.266 1.501 0.006
+[amcl-5] [INFO] [1797047236.021867400] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [WARN] [1797047236.021934203] [tb_lab8_b.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 576.600000 but the latest data is at time 576.597000, when looking up transform from frame [tb_lab8_b/base_footprint] to frame [tb_lab8_b/odom])
+[amcl-5] [INFO] [1797047236.021941480] [tb_lab8_b.amcl]: Setting pose (576.600000): 2.268 1.501 -0.483
+[amcl-5] [INFO] [1797047242.646386568] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047242.646444560] [tb_lab8_b.amcl]: Setting pose (583.200000): 2.268 1.500 -0.967
+[amcl-5] [INFO] [1797047249.264744479] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047249.264828012] [tb_lab8_b.amcl]: Setting pose (589.800000): 2.268 1.497 -1.451
+[amcl-5] [INFO] [1797047254.262032656] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047254.262080735] [tb_lab8_b.amcl]: Setting pose (594.800000): 2.268 1.497 -1.555
+[amcl-3] [INFO] [1797047273.909859252] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047273.909970834] [tb_lab8_a.amcl]: Setting pose (614.400000): 0.918 1.736 1.875
+[amcl-3] [INFO] [1797047277.283704305] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047277.283756696] [tb_lab8_a.amcl]: Setting pose (617.800000): 0.917 1.736 1.875
+[amcl-3] [INFO] [1797047283.104031451] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [INFO] [1797047283.104075556] [tb_lab8_a.amcl]: Setting pose (623.600000): 0.917 1.736 1.592
+[amcl-5] [INFO] [1797047289.706637184] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [INFO] [1797047289.706777819] [tb_lab8_b.amcl]: Setting pose (630.200000): 2.274 1.267 -1.566
+[amcl-3] [INFO] [1797047309.694316414] [tb_lab8_a.amcl]: initialPoseReceived
+[amcl-3] [WARN] [1797047309.694394220] [tb_lab8_a.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 650.200000 but the latest data is at time 650.177000, when looking up transform from frame [tb_lab8_a/base_footprint] to frame [tb_lab8_a/odom])
+[amcl-3] [INFO] [1797047309.694402639] [tb_lab8_a.amcl]: Setting pose (650.200000): 0.917 1.981 1.571
+[amcl-5] [INFO] [1797047316.109601460] [tb_lab8_b.amcl]: initialPoseReceived
+[amcl-5] [WARN] [1797047316.109689616] [tb_lab8_b.amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 656.600000 but the latest data is at time 656.599000, when looking up transform from frame [tb_lab8_b/base_footprint] to frame [tb_lab8_b/odom])
+[amcl-5] [INFO] [1797047316.109698105] [tb_lab8_b.amcl]: Setting pose (656.600000): 2.275 1.026 -1.571

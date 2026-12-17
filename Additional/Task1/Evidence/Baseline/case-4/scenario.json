@@ -1,0 +1,30 @@
+{
+  "case": 4,
+  "spawn_room": "R2",
+  "spawn_pose": [
+    1.6,
+    2.46,
+    -1.5707963267948966
+  ],
+  "expected": {
+    "R7": {
+      "id": 7,
+      "fruit": "banana",
+      "wall": "S"
+    },
+    "R5": {
+      "id": 23,
+      "fruit": "apple",
+      "wall": "E"
+    },
+    "R6": {
+      "id": 42,
+      "fruit": "strawberry",
+      "wall": "S"
+    }
+  },
+  "target": "strawberry",
+  "target_room": "R6",
+  "domain": 84,
+  "port": 11784
+}

@@ -1,0 +1,24 @@
+2026-12-11T12:47:21.615196Z  INFO tokio-rt-worker ThreadId(29) zenoh_plugin_ros2dds: ROS2 plugin Config { namespace: "/", nodename: "joint_view_reader_111", domain: 111, ros_localhost_only: false, ros_automatic_discovery_range: None, ros_static_peers: None, allowance: Some(Allow(ROS2InterfacesRegex { publishers: Some(Regex("^/tb_(111|116)/(scan|odom)$|^/tf$|^/tf_static$|^/map$|^/tb_(111|116)/map$")), subscribers: None, service_servers: None, service_clients: None, action_servers: None, action_clients: None })), pub_max_frequencies: [], transient_local_cache_multiplier: 10, queries_timeout: Some(QueriesTimeouts { default: 5.0, transient_local_subscribers: [], services: [], actions: Some(ActionsTimeouts { send_goal: [], cancel_goal: [], get_result: [(Regex(".*"), 300.0)] }) }), reliable_routes_blocking: true, pub_priorities: [], work_thread_num: 2, max_block_thread_num: 50, __required__: None, __path__: None }
+2026-12-11T12:47:21.666734Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_111/odom - Allowed
+2026-12-11T12:47:21.666956Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_111/odom -> Zenoh:tb_111/odom) created
+2026-12-11T12:47:21.667116Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_111/map - Allowed
+2026-12-11T12:47:21.667368Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_111/map -> Zenoh:tb_111/map) created
+2026-12-11T12:47:21.667505Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tf - Allowed
+2026-12-11T12:47:21.667653Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tf -> Zenoh:tf) created
+2026-12-11T12:47:21.667766Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tf_static - Allowed
+2026-12-11T12:47:21.667995Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tf_static -> Zenoh:tf_static) created
+2026-12-11T12:47:21.668163Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber map - Allowed
+2026-12-11T12:47:21.668315Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/map -> Zenoh:map) created
+2026-12-11T12:47:21.668480Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_111/scan - Allowed
+2026-12-11T12:47:21.668659Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_111/scan -> Zenoh:tb_111/scan) created
+2026-12-11T12:47:21.668839Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_116/odom - Allowed
+2026-12-11T12:47:21.669012Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_116/odom -> Zenoh:tb_116/odom) created
+2026-12-11T12:47:21.669115Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: New ROS 2 bridge detected: 5e0c41a44575169d50695e79bf1bb224
+2026-12-11T12:47:21.669269Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: New ROS 2 bridge detected: 7d17bd5f6255904ef5dac4e2134e57e7
+2026-12-11T12:47:21.669452Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_116/scan - Allowed
+2026-12-11T12:47:21.669589Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_116/scan -> Zenoh:tb_116/scan) created
+2026-12-11T12:47:21.669682Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_116/map - Allowed
+2026-12-11T12:47:21.669823Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_116/map -> Zenoh:tb_116/map) created
+2026-12-11T12:47:21.746375Z  INFO tokio-rt-worker ThreadId(26) zenoh_plugin_ros2dds::discovered_entities: Discovered ROS Node /lab7_windows_111
+2026-12-11T12:47:23.836740Z  INFO tokio-rt-worker ThreadId(03) zenoh_plugin_ros2dds: Remote ROS 2 bridge left: 5e0c41a44575169d50695e79bf1bb224
+2026-12-11T12:47:23.944788Z  INFO tokio-rt-worker ThreadId(29) zenoh_plugin_ros2dds: New ROS 2 bridge detected: fd76d4533f9a0cfcb2a352ad2f927e1c

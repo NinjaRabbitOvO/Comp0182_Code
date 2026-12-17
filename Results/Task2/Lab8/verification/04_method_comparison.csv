@@ -1,0 +1,3 @@
+method,total_cost,makespan,total_moves,total_waits,total_distance_m,minimum_separation_m,minimum_safety_margin_m,minimum_separation_step,vertex_conflicts,edge_conflicts,cross_conflicts,clearance_conflicts,unsafe_pair_intervals,first_conflict,safety_status
+Independent A*,20,10,20,0,10.0,0.0,-0.4242640687119285,5,1,0,0,2,2,"Conflict(kind='vertex', agents=('A', 'B'), step=5, cells=((8, 8),))",FAIL
+CBS,22,12,20,2,10.0,0.5,0.07573593128807149,5,0,0,0,0,0,,PASS

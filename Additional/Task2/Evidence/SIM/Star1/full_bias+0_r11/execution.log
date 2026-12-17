@@ -1,0 +1,22 @@
+release 1 A
+release 2 B
+release 3 A
+release 4 B
+release 5 A
+release 6 B
+release 7 A
+release 8 B
+release 9 A
+release 10 B
+Traceback (most recent call last):
+  File "/out/policy/full_alignment.py", line 17, in <module>
+    main(FullAlignment)
+  File "/out/policy/sim_executor.py", line 165, in main
+    node.run_plan()
+  File "/out/policy/sim_executor.py", line 128, in run_plan
+    self.tick(enable=True)
+  File "/tmp/test/stack/run_once.py", line 105, in tick
+    sep=self.sample()
+  File "/out/policy/sim_executor.py", line 53, in sample
+    raise RuntimeError("Exit turn has insufficient setback")
+RuntimeError: Exit turn has insufficient setback

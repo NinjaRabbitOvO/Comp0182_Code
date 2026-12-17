@@ -1,0 +1,72 @@
+============================================================
+LAB 8 SCHEDULE VALIDATION V1.0
+============================================================
+Time: 2026-12-03T08:02:59.684902
+Root: /home/msc_iot/group36_ws/Lab8
+Grid resolution: 0.500000 m
+Required separation: 0.424264 m
+
+===== OFFICIAL VALIDATION =====
+PASS: Official schedule validation
+
+===== ROBOT PATH STATISTICS =====
+
+Robot: A
+  Start: (5, 6)
+  Goal: (10, 11)
+  Steps: 12
+  Moves: 10
+  Waits: 2
+  Distance: 5.000000 m
+  Path: (5, 6) -> (5, 7) -> (6, 7) -> (7, 7) -> (8, 7) -> (8, 7) -> (8, 7) -> (8, 8) -> (9, 8) -> (10, 8) -> (10, 9) -> (10, 10) -> (10, 11)
+
+Robot: B
+  Start: (10, 11)
+  Goal: (5, 6)
+  Steps: 10
+  Moves: 10
+  Waits: 0
+  Distance: 5.000000 m
+  Path: (10, 11) -> (10, 10) -> (9, 10) -> (8, 10) -> (8, 9) -> (8, 8) -> (7, 8) -> (6, 8) -> (6, 7) -> (5, 7) -> (5, 6)
+
+===== CONTINUOUS SAFETY ANALYSIS =====
+Step 00 | A / B | Distance: 3.535534 m | Margin: +3.111270 m | PASS
+Step 01 | A / B | Distance: 2.915476 m | Margin: +2.491212 m | PASS
+Step 02 | A / B | Distance: 2.121320 m | Margin: +1.697056 m | PASS
+Step 03 | A / B | Distance: 1.581139 m | Margin: +1.156875 m | PASS
+Step 04 | A / B | Distance: 1.000000 m | Margin: +0.575736 m | PASS
+Step 05 | A / B | Distance: 0.500000 m | Margin: +0.075736 m | PASS
+Step 06 | A / B | Distance: 0.500000 m | Margin: +0.075736 m | PASS
+Step 07 | A / B | Distance: 0.707107 m | Margin: +0.282843 m | PASS
+Step 08 | A / B | Distance: 1.000000 m | Margin: +0.575736 m | PASS
+Step 09 | A / B | Distance: 1.581139 m | Margin: +1.156875 m | PASS
+Step 10 | A / B | Distance: 2.549510 m | Margin: +2.125246 m | PASS
+Step 11 | A / B | Distance: 2.915476 m | Margin: +2.491212 m | PASS
+Step 12 | A / B | Distance: 3.201562 m | Margin: +2.777298 m | PASS
+
+===== CONFLICT DETECTOR CROSS-CHECK =====
+PASS: No remaining conflict
+
+===== FINAL VALIDATION SUMMARY =====
+Robots: 2
+Total cost (SOC): 22
+Makespan: 12
+Total moves: 20
+Total waits: 2
+Total distance: 10.000000 m
+Required separation: 0.424264 m
+Minimum separation: 0.500000 m
+Minimum safety margin: +0.075736 m
+Minimum separation step: 5
+Minimum separation pair: ('A', 'B')
+Vertex conflicts: 0
+Edge conflicts: 0
+Cross conflicts: 0
+Clearance conflicts: 0
+
+===== OUTPUT FILES =====
+/home/msc_iot/group36_ws/Lab8/results/verification/03_robot_statistics.csv
+/home/msc_iot/group36_ws/Lab8/results/verification/03_safety_timeline.csv
+/home/msc_iot/group36_ws/Lab8/results/verification/03_validation_summary.json
+
+SCHEDULE SAFETY VALIDATION: PASS

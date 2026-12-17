@@ -1,0 +1,33 @@
+2026-12-11T12:43:50.002862Z  INFO tokio-rt-worker ThreadId(29) zenoh_plugin_ros2dds: ROS2 plugin Config { namespace: "/", nodename: "joint_view_reader_116", domain: 116, ros_localhost_only: false, ros_automatic_discovery_range: None, ros_static_peers: None, allowance: Some(Allow(ROS2InterfacesRegex { publishers: Some(Regex("^/tb_(111|116)/(scan|odom)$|^/tf$|^/tf_static$|^/map$|^/tb_(111|116)/map$")), subscribers: None, service_servers: None, service_clients: None, action_servers: None, action_clients: None })), pub_max_frequencies: [], transient_local_cache_multiplier: 10, queries_timeout: Some(QueriesTimeouts { default: 5.0, transient_local_subscribers: [], services: [], actions: Some(ActionsTimeouts { send_goal: [], cancel_goal: [], get_result: [(Regex(".*"), 300.0)] }) }), reliable_routes_blocking: true, pub_priorities: [], work_thread_num: 2, max_block_thread_num: 50, __required__: None, __path__: None }
+2026-12-11T12:43:50.056673Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_116/map - Allowed
+2026-12-11T12:43:50.056977Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_116/map -> Zenoh:tb_116/map) created
+2026-12-11T12:43:50.057123Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: New ROS 2 bridge detected: ffb91e649c46ca081574663a31e897ef
+2026-12-11T12:43:50.057357Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: New ROS 2 bridge detected: 7d17bd5f6255904ef5dac4e2134e57e7
+2026-12-11T12:43:50.057779Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_111/map - Allowed
+2026-12-11T12:43:50.058144Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_111/map -> Zenoh:tb_111/map) created
+2026-12-11T12:43:50.058378Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tf - Allowed
+2026-12-11T12:43:50.058774Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tf -> Zenoh:tf) created
+2026-12-11T12:43:50.058983Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_111/odom - Allowed
+2026-12-11T12:43:50.059312Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_111/odom -> Zenoh:tb_111/odom) created
+2026-12-11T12:43:50.059556Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tf_static - Allowed
+2026-12-11T12:43:50.059812Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tf_static -> Zenoh:tf_static) created
+2026-12-11T12:43:50.060032Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_116/scan - Allowed
+2026-12-11T12:43:50.060231Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_116/scan -> Zenoh:tb_116/scan) created
+2026-12-11T12:43:50.060450Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber map - Allowed
+2026-12-11T12:43:50.060746Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/map -> Zenoh:map) created
+2026-12-11T12:43:50.060985Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_116/odom - Allowed
+2026-12-11T12:43:50.061260Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_116/odom -> Zenoh:tb_116/odom) created
+2026-12-11T12:43:50.061580Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Remote bridge 7d17bd5f6255904ef5dac4e2134e57e7 announces Subscriber tb_111/scan - Allowed
+2026-12-11T12:43:50.061816Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::routes_mgr: Route Publisher (ROS:/tb_111/scan -> Zenoh:tb_111/scan) created
+2026-12-11T12:43:50.142523Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::discovered_entities: Discovered ROS Node /tb_116/diff_drive_controller
+2026-12-11T12:43:50.144239Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::discovered_entities: Discovered ROS Node /tb_116/turtlebot3_node
+2026-12-11T12:43:50.144675Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds::discovered_entities: Discovered ROS Node /tb_116/robot_state_publisher
+2026-12-11T12:43:50.145028Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Node /tb_116/diff_drive_controller declares Publisher /tb_116/odom: nav_msgs/msg/Odometry - Allowed
+2026-12-11T12:43:50.145270Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Node /tb_116/diff_drive_controller declares Publisher /tf: tf2_msgs/msg/TFMessage - Allowed
+2026-12-11T12:43:50.145528Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Node /tb_116/robot_state_publisher declares Publisher /tf_static: tf2_msgs/msg/TFMessage - Allowed
+2026-12-11T12:43:50.145793Z  INFO tokio-rt-worker ThreadId(16) zenoh_plugin_ros2dds: Node /tb_116/robot_state_publisher declares Publisher /tf: tf2_msgs/msg/TFMessage - Allowed
+2026-12-11T12:43:53.175740Z  INFO tokio-rt-worker ThreadId(02) zenoh_plugin_ros2dds::discovered_entities: Discovered ROS Node /tb_116/ld08_driver
+2026-12-11T12:43:53.188570Z  INFO tokio-rt-worker ThreadId(02) zenoh_plugin_ros2dds::discovered_entities: Discovered ROS Node /tb_116/camera
+2026-12-11T12:43:53.188763Z  INFO tokio-rt-worker ThreadId(02) zenoh_plugin_ros2dds: Node /tb_116/ld08_driver declares Publisher /tb_116/scan: sensor_msgs/msg/LaserScan - Allowed
+2026-12-11T12:47:21.543787Z  INFO tokio-rt-worker ThreadId(29) zenoh_plugin_ros2dds: Remote ROS 2 bridge left: ffb91e649c46ca081574663a31e897ef
+2026-12-11T12:47:21.658497Z  INFO tokio-rt-worker ThreadId(02) zenoh_plugin_ros2dds: New ROS 2 bridge detected: 1983bc97466e54b006653507d6f7f2e9

@@ -1,0 +1,17 @@
+results/gazebo-delayed-1796827935
+Traceback (most recent call last):
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/run_gazebo_check.py", line 105, in <module>
+    stage("nav", ["tb_lab8_a.lifecycle_manager_navigation]: Managed nodes are active",
+  File "/home/msc_iot/lab8-extension.X7bPrDFo/run_gazebo_check.py", line 44, in stage
+    raise RuntimeError(f"{label} readiness timeout: {content[-1200:]}")
+RuntimeError: nav readiness timeout: fecycle_manager-18] [INFO] [1796827944.048800377] [tb_lab8_b.lifecycle_manager_navigation]: Activating bt_navigator
+[bt_navigator-16] [INFO] [1796827944.049597971] [tb_lab8_b.bt_navigator]: Activating
+[bt_navigator-16] [INFO] [1796827944.145775449] [tb_lab8_b.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796827944.256173589] [tb_lab8_b.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-18] [INFO] [1796827944.256281566] [tb_lab8_b.lifecycle_manager_navigation]: Activating waypoint_follower
+[waypoint_follower-17] [INFO] [1796827944.257223429] [tb_lab8_b.waypoint_follower]: Activating
+[waypoint_follower-17] [INFO] [1796827944.257320915] [tb_lab8_b.waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-18] [INFO] [1796827944.367727722] [tb_lab8_b.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-18] [INFO] [1796827944.367856722] [tb_lab8_b.lifecycle_manager_navigation]: Managed nodes are active
+[lifecycle_manager-18] [INFO] [1796827944.367954453] [tb_lab8_b.lifecycle_manager_navigation]: Creating bond timer...
+
